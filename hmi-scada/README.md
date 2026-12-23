@@ -1,0 +1,15 @@
+# HMI and SCADA
+
+Operator-interface and supervisory-control design knowledge.
+
+## Planned coverage
+
+- ISA 101 HMI design
+- Alarm philosophy and rationalization
+- Screen hierarchy and navigation
+- Trends, faceplates and abnormal-situation displays
+- SCADA architecture and historian integration
+- AI-generated HMI screens and human review
+- Prompt-based SCADA views and their governance
+
+The goal is one clear operational truth, even when different users need different views.

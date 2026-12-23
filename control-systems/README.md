@@ -1,0 +1,16 @@
+# Control systems
+
+Engineering knowledge for instrumentation, control loops, process control and control-system lifecycle.
+
+## Planned coverage
+
+- Control-loop dynamics and tuning
+- Instrumentation selection and installation checks
+- Safety instrumented systems and interlocks
+- Changes, bypasses and management of change
+- Documentation, tagging and drawings
+- Obsolescence, migration and modernization
+- Factory acceptance tests and site acceptance tests
+- Troubleshooting methods
+
+Guidance must state its process and equipment scope. A rule that is safe in one plant may be unsafe in another.
