@@ -372,6 +372,13 @@
       "title": "Alarm philosophy and rationalization template",
       "section": "templates",
       "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "ot-security-program-priorities",
+      "path": "ot-cybersecurity/ot-security-program-priorities.md",
+      "title": "OT security program priorities",
+      "section": "ot-cybersecurity",
+      "last_reviewed": "2026-12-23"
     }
   ]
 }

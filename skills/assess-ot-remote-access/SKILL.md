@@ -66,6 +66,8 @@ Missing information: <unknowns that limit the verdict>
 - Remote sessions with no logging, so nobody can reconstruct what changed.
 - Access granted for a project and never revoked after commissioning.
 - MFA on the VPN but a shared, always-logged-in jump host behind it.
+- Cloud vendor platform adopted for convenience without data classification, exit plan or loss-of-connectivity behaviour.
+- Remote path approved with no monitoring coverage at its landing conduit, so sessions are authenticated but invisible.
 
 ## Worked example
 

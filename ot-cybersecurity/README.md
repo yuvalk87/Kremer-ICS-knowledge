@@ -21,3 +21,4 @@ This section is defensive. Do not add exploit instructions, real site details or
 - [`remote-access-and-vendors.md`](remote-access-and-vendors.md): named, time-bound and logged remote access
 - [`backup-restore-recovery.md`](backup-restore-recovery.md): backups that have actually been restored in a drill
 - [`ot-asset-inventory.md`](ot-asset-inventory.md): OT asset inventory as the foundation of defense
+- [`ot-security-program-priorities.md`](ot-security-program-priorities.md): response readiness, defensible architecture, ICS monitoring, secure access and risk-based vulnerability work

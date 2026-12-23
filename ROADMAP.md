@@ -22,6 +22,7 @@
 - [x] Industrial communications comparison
 - [x] Physical layer and network design: RS-232/RS-485, Ethernet copper and fibre, addressing, managed switches, serial migration
 - [x] Stuxnet defensive-lessons case study from public sources
+- [x] OT security program priorities: response readiness, defensible architecture, monitoring, secure access, cloud and AI boundaries
 
 ## Phase 3: Engineering workflows
 

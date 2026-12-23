@@ -41,6 +41,7 @@ Never request credentials, real addresses, or raw logs containing site identifie
 5. **Frame containment options.** For each option (isolate a zone, disable remote access, disconnect a workstation, keep running with monitoring) state: what it protects, what production or safety function it affects, and who must approve. Containment that blinds operators or defeats protection needs the responsible engineer's explicit decision.
 6. **Plan recovery from known-good.** Restore from verified backups, change credentials that may have been exposed, verify controller logic against known-good copies before restart, and define heightened monitoring for the first days back. See [`backup-restore-recovery.md`](../../ot-cybersecurity/backup-restore-recovery.md).
 7. **Record decisions and lessons.** Who decided what, when, on what evidence. Lessons learned become changes: inventory gaps, logging gaps, remote-access weaknesses, backup gaps, each with an owner.
+8. **Check response readiness gaps exposed by the incident.** Was there an OT-specific plan, named decision-makers for isolation and manual operation, working out-of-band contacts, and exercised restore? Record each missing capability as a program action, not as individual blame. See [`ot-security-program-priorities.md`](../../ot-cybersecurity/ot-security-program-priorities.md).
 
 ## Output format
 
@@ -66,6 +67,8 @@ Open questions
 - Changing passwords on one system while shared accounts remain valid elsewhere.
 - Containment that disconnects operators from view or control of a running process.
 - Incident closed with no lessons, so the same path stays open.
+- Detection treated as response: alert received quickly, but no exercised OT decision path for isolation, manual operation or recovery.
+- IT compromise assumed irrelevant to OT, without tracing shared identity, remote access and historian or jump-host paths.
 - Trusting the operator display as ground truth when the supervisory layer itself may be deceived; cross-check against independent indication and physical behaviour.
 - Never comparing running controller logic against the approved known-good copy, so an unauthorized logic change stays invisible.
 - Forgetting removable-media and engineering-laptop paths when scoping how a separated network was reached.
@@ -99,3 +102,4 @@ Expected output summary: scope limited to one HMI station, controllers and safet
 - [`ot-asset-inventory.md`](../../ot-cybersecurity/ot-asset-inventory.md): scoping what is affected requires knowing what exists
 - [`iec-62443.md`](../../standards/iec-62443.md): zones and conduits as containment boundaries
 - [`stuxnet-defensive-lessons.md`](../../case-studies/stuxnet-defensive-lessons.md): removable media, engineering-station trust, deceived displays and logic verification
+- [`ot-security-program-priorities.md`](../../ot-cybersecurity/ot-security-program-priorities.md): response readiness, defensible architecture and monitoring coverage
