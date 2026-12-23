@@ -20,6 +20,8 @@
 - [x] Process-control core set: sensors and measurement, sampling and filtering, PID tuning criteria and derivative action, control valves, advanced regulatory control (cascade/ratio/feedforward/RGA), loop performance and common mistakes
 - [x] Backup, restore and recovery guidance for OT
 - [x] Industrial communications comparison
+- [x] Physical layer and network design: RS-232/RS-485, Ethernet copper and fibre, addressing, managed switches, serial migration
+- [x] Stuxnet defensive-lessons case study from public sources
 
 ## Phase 3: Engineering workflows
 
@@ -31,6 +33,7 @@
 - [x] HMI style guide template (hierarchy, template zones, colour, navigation, faceplates, acceptance testing)
 - [x] Reviewed control-engineering prompts
 - [x] Agent Skills library: first 8 skills (loop review, HMI review, alarm rationalization, remote-access assessment, migration planning, FAT/SAT review, incident investigation, control narrative)
+- [x] Industrial-communications troubleshooting skill (layered physical/parameters/protocol/application diagnosis)
 - [ ] More skills: code review, historian analysis, obsolescence assessment
 
 ## Phase 4: Community

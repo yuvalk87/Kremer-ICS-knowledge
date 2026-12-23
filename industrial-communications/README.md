@@ -18,3 +18,4 @@ Entries should distinguish protocol facts from vendor-specific implementation gu
 ## Entries
 
 - [`protocol-comparison.md`](protocol-comparison.md): PROFIBUS, PROFINET, Modbus, EtherNet/IP, OPC UA and HART compared
+- [`physical-layer-and-network-design.md`](physical-layer-and-network-design.md): RS-232, RS-485, Ethernet copper and fibre, addressing, managed switches and serial-to-Ethernet migration

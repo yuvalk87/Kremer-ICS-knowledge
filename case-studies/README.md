@@ -7,3 +7,4 @@ Use [`../templates/case-study.md`](../templates/case-study.md). Every factual cl
 ## Entries
 
 - [`yokogawa-eneos-ai-control.md`](yokogawa-eneos-ai-control.md): autonomous AI control of a distillation column, company-reported results
+- [`stuxnet-defensive-lessons.md`](stuxnet-defensive-lessons.md): removable media, engineering-station trust, deceived displays and logic verification, from public sources

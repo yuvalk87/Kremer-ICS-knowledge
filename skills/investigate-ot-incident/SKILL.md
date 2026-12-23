@@ -66,6 +66,9 @@ Open questions
 - Changing passwords on one system while shared accounts remain valid elsewhere.
 - Containment that disconnects operators from view or control of a running process.
 - Incident closed with no lessons, so the same path stays open.
+- Trusting the operator display as ground truth when the supervisory layer itself may be deceived; cross-check against independent indication and physical behaviour.
+- Never comparing running controller logic against the approved known-good copy, so an unauthorized logic change stays invisible.
+- Forgetting removable-media and engineering-laptop paths when scoping how a separated network was reached.
 
 ## Worked example
 
@@ -95,3 +98,4 @@ Expected output summary: scope limited to one HMI station, controllers and safet
 - [`remote-access-and-vendors.md`](../../ot-cybersecurity/remote-access-and-vendors.md): reviewing vendor sessions and closing access paths
 - [`ot-asset-inventory.md`](../../ot-cybersecurity/ot-asset-inventory.md): scoping what is affected requires knowing what exists
 - [`iec-62443.md`](../../standards/iec-62443.md): zones and conduits as containment boundaries
+- [`stuxnet-defensive-lessons.md`](../../case-studies/stuxnet-defensive-lessons.md): removable media, engineering-station trust, deceived displays and logic verification

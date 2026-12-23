@@ -57,7 +57,7 @@ Numbers deliberately omitted: data rates, node counts, cable lengths and cycle t
 
 ### Diagnostics and troubleshooting discipline 
 
-- Maintain an as-built network drawing with segments, terminations, couplers, switches, addresses/names and cable routes; most fieldbus faults are physical-layer or configuration faults.
+- Maintain an as-built network drawing with segments, terminations, couplers, switches, addresses/names and cable routes; most fieldbus faults are physical-layer or configuration faults. See [`physical-layer-and-network-design.md`](physical-layer-and-network-design.md) for media, topology, termination and addressing rules.
 - Use protocol-appropriate test tools (physical-layer analyser for PROFIBUS, managed-switch diagnostics and capture for Ethernet protocols, register-map verification for Modbus, certificate/endpoint checks for OPC UA, loop and device-status checks for HART).
 - Baseline a healthy network (error counters, signal quality, cycle behaviour) so degradation is visible before failure.
 - Treat intermittent faults as physical until proven otherwise: connectors, shielding/earthing, water ingress, vibration and ageing cable cause more outages than protocol defects.

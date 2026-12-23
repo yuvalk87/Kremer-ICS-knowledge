@@ -329,6 +329,28 @@
       "title": "Loop performance assessment and common configuration mistakes",
       "section": "control-systems",
       "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "physical-layer-and-network-design",
+      "path": "industrial-communications/physical-layer-and-network-design.md",
+      "title": "Industrial communications: physical layer and network design",
+      "section": "industrial-communications",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "skill-troubleshoot-industrial-communications",
+      "path": "skills/troubleshoot-industrial-communications/SKILL.md",
+      "title": "Troubleshoot industrial communications",
+      "section": "skills",
+      "type": "agent-skill",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "stuxnet-defensive-lessons",
+      "path": "case-studies/stuxnet-defensive-lessons.md",
+      "title": "Stuxnet: defensive lessons for control engineers",
+      "section": "case-studies",
+      "last_reviewed": "2026-12-23"
     }
   ]
 }

@@ -41,6 +41,7 @@ Skill names are lowercase with hyphens, verb-first where possible, and describe 
 | [`review-fat-sat-plan`](review-fat-sat-plan/SKILL.md) | Preparing or reviewing FAT/SAT procedures | Test-plan review with coverage gaps and punch-list rules |
 | [`investigate-ot-incident`](investigate-ot-incident/SKILL.md) | Suspected OT cyber incident or unexplained system behavior | Defensive incident timeline, containment and recovery record |
 | [`write-control-narrative`](write-control-narrative/SKILL.md) | Writing a control philosophy or functional description | Structured control narrative ready for engineering review |
+| [`troubleshoot-industrial-communications`](troubleshoot-industrial-communications/SKILL.md) | Devices drop offline, data freezes, serial or Ethernet link intermittent | Layered fault report: physical, parameters, protocol, application, with ranked causes |
 
 ## Quality rules
 
