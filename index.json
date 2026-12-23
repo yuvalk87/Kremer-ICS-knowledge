@@ -351,6 +351,13 @@
       "title": "Stuxnet: defensive lessons for control engineers",
       "section": "case-studies",
       "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "modbus-rtu-and-tcp",
+      "path": "industrial-communications/modbus-rtu-and-tcp.md",
+      "title": "Modbus RTU and Modbus/TCP in practice",
+      "section": "industrial-communications",
+      "last_reviewed": "2026-12-23"
     }
   ]
 }

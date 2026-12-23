@@ -103,6 +103,7 @@ Expected output summary: symptom shape points at the far end of the segment plus
 
 - [`physical-layer-and-network-design.md`](../../industrial-communications/physical-layer-and-network-design.md): media, topology, termination, addressing and migration principles
 - [`protocol-comparison.md`](../../industrial-communications/protocol-comparison.md): protocol roles, diagnostics and security posture
+- [`modbus-rtu-and-tcp.md`](../../industrial-communications/modbus-rtu-and-tcp.md): addressing offsets, word order, polling timing, exception versus silence
 - [`iec-62443.md`](../../standards/iec-62443.md): zones and conduits for segmentation decisions
 - Modbus Organization, *MODBUS over Serial Line Specification and Implementation Guide*, V1.02. https://www.modbus.org/file/secure/modbusoverserial.pdf
 - PROFIBUS & PROFINET International (PI), "PI Technology PROFIBUS". https://www.profibus.com/technologies/profibus
