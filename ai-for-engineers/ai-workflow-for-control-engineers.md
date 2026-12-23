@@ -9,7 +9,7 @@
 
 ## Summary
 
-AI is most useful to a control engineer (מהנדס בקרה) as a fast, fallible junior colleague: it drafts, enumerates, translates and checks, while the engineer defines the boundaries, supplies verified inputs and remains accountable for every result. The safe pattern is the same across design, code, testing, HMI work and troubleshooting:
+AI is most useful to a control engineer as a fast, fallible junior colleague: it drafts, enumerates, translates and checks, while the engineer defines the boundaries, supplies verified inputs and remains accountable for every result. The safe pattern is the same across design, code, testing, HMI work and troubleshooting:
 
 1. Give the AI a bounded task with explicit inputs, constraints and acceptance criteria.
 2. Require it to show its assumptions and to separate fact, interpretation and guess.
@@ -21,17 +21,17 @@ A smart system without boundaries is a smart risk. AI may propose; only an indep
 ## Key concepts
 
 - **Generative AI / large language model (LLM):** a model that produces plausible text or code by statistical prediction. NIST's Generative AI Profile names *confabulation* — confidently stated but erroneous content — as a characteristic risk of this technology, alongside information-security and data-privacy risks. In control engineering, a confabulated standard clause, function-block parameter or alarm limit looks exactly like a correct one. Treat every AI statement about a standard, a product or a limit as unverified until checked in the source.
-- **Grounding (ביסוס במקורות):** supplying the AI with the actual documents it must work from — the project specification, the cause-and-effect chart, the tag list, the relevant standard edition — and requiring citations to them, instead of letting it answer from general training data.
+- **Grounding:** supplying the AI with the actual documents it must work from — the project specification, the cause-and-effect chart, the tag list, the relevant standard edition — and requiring citations to them, instead of letting it answer from general training data.
 - **Human accountability:** NIST AI RMF 1.0 organises AI risk management into Govern, Map, Measure and Manage functions and stresses accountability and transparency as trustworthiness characteristics. Translated to engineering practice: a named engineer owns each deliverable, and "the AI wrote it" is never an acceptable design record.
-- **Deterministic safeguard:** protection that does not depend on the AI being right — hardwired trips, safety instrumented functions (SIFs) designed under IEC 61511, interlocks (חסימות בטיחות) in the basic process control system (BPCS), mechanical relief, and operating procedures. AI output must never be the only barrier between a hazard and its consequence.
+- **Deterministic safeguard:** protection that does not depend on the AI being right — hardwired trips, safety instrumented functions (SIFs) designed under IEC 61511, interlocks in the basic process control system (BPCS), mechanical relief, and operating procedures. AI output must never be the only barrier between a hazard and its consequence.
 - **Data boundary:** the line between information that may leave the site (generic questions, anonymised examples) and information that must not (network diagrams, addresses, credentials, asset inventories, process recipes, setpoints that reveal production know-how). ISA/IEC 62443 and CISA OT guidance both rest on segmentation and least-privilege access; pasting site detail into an external AI service crosses that boundary in a way no firewall can undo.
 
 ## Practical guidance
 
 ### 1. Planning and design
 
-- Use AI to enumerate options, draft a functional design specification (FDS) outline, build a control narrative (תיאור בקרה) skeleton from a P&ID description, and generate a checklist of interfaces, failure modes and open questions.
-- Require a table of assumptions. Every assumption the AI makes about ranges, fail states (מצב כשל), materials, area classification or operating modes must be visible so the engineer can strike the wrong ones.
+- Use AI to enumerate options, draft a functional design specification (FDS) outline, build a control narrative skeleton from a P&ID description, and generate a checklist of interfaces, failure modes and open questions.
+- Require a table of assumptions. Every assumption the AI makes about ranges, fail states, materials, area classification or operating modes must be visible so the engineer can strike the wrong ones.
 - Ask for alternatives with trade-offs, not a single answer. A single confident answer hides the decision; a comparison exposes it.
 - Keep the hazard analysis (HAZOP, LOPA) human-led. AI can prepare worksheets and suggest deviation prompts, but risk ranking, safeguard adequacy and SIL determination are engineering judgements with legal weight.
 
@@ -45,7 +45,7 @@ A smart system without boundaries is a smart risk. AI may propose; only an indep
 ### 3. Code generation
 
 - Generate code against a written specification: inputs, outputs, execution period, initial and retentive behaviour, fail state, alarm behaviour and test cases. Code generated from a vague prompt encodes the AI's guesses about all of these.
-- Prefer small, reviewable units: one function block (בלוק פונקציה), one sequence step, one calculation. Review AI code line by line as you would a contractor's code — because that is what it is.
+- Prefer small, reviewable units: one function block, one sequence step, one calculation. Review AI code line by line as you would a contractor's code — because that is what it is.
 - Watch the classic silent errors: direct- versus reverse-acting PID, engineering-unit scaling, integer overflow and truncation, timer behaviour on restart, first-scan initialisation, divide-by-zero, and outputs that hold last value when the design requires a defined fail state.
 - Keep generated code under the same version control, naming convention and change management as hand-written code. No unreviewed AI code reaches a controller, and none reaches a safety system outside the IEC 61511 lifecycle.
 
@@ -59,7 +59,7 @@ A smart system without boundaries is a smart risk. AI may propose; only an indep
 ### 5. HMI and SCADA
 
 - Generate display drafts from the HMI philosophy and style guide, not from taste. ANSI/ISA-101.01-2015 covers the HMI lifecycle — philosophy, design, implementation, operation and maintenance — and consistency across displays is what reduces operator error. AI-generated screens that ignore the site style guide create a second, competing interface language.
-- Alarms are a designed system, not a by-product of tag creation. ANSI/ISA-18.2-2016 defines an alarm lifecycle (identification, rationalisation, design, implementation, operation, monitoring, management of change, audit) and the principle that an alarm requires a timely operator response. Use AI to draft rationalisation tables, then have operations and process engineering approve priority, limit, deadband and response procedure for each alarm (התראה).
+- Alarms are a designed system, not a by-product of tag creation. ANSI/ISA-18.2-2016 defines an alarm lifecycle (identification, rationalisation, design, implementation, operation, monitoring, management of change, audit) and the principle that an alarm requires a timely operator response. Use AI to draft rationalisation tables, then have operations and process engineering approve priority, limit, deadband and response procedure for each alarm.
 - Prompt-based SCADA and historian queries ("show me every time this loop was in manual last month") are useful only with a defined tag list, engineering units, time range and data-quality handling. Require the AI to show the query it ran and the tags it used, so the result can be reproduced without it.
 - Never let an AI assistant write directly to a live SCADA system, change a setpoint or acknowledge alarms on the operator's behalf outside an approved, risk-assessed design. Read-only analysis and write access are different risk classes.
 
@@ -67,9 +67,9 @@ A smart system without boundaries is a smart risk. AI may propose; only an indep
 
 - Draft as you go: control narratives, loop descriptions, test records and operating notes generated during engineering, then corrected by the engineer, are far better than documentation reconstructed at handover.
 - Require traceability: each documented claim should point to its source — P&ID revision, datasheet, standard edition, test record. AI text without traceability is decoration.
-- Keep Hebrew and English terminology consistent with the site glossary. Standard technical Hebrew (for example חוג בקרה for control loop, ערך רצוי for setpoint, מעקף for bypass) should be defined once and reused, not re-invented per document.
+- Keep terminology consistent with the site glossary. Define each term once and use it consistently across displays, procedures and training material.
 
-### 7. Troubleshooting (איתור תקלות)
+### 7. Troubleshooting 
 
 - Give the AI structured facts: symptoms, timestamps, what changed recently, trend descriptions, alarm sequence, and what has already been ruled out. Structured input produces structured hypotheses; a vague complaint produces a vague list.
 - Require ranked hypotheses with the test that would confirm or refute each one, cheapest and safest test first. The engineer chooses and performs the test; the AI does not direct work on live equipment.
@@ -79,7 +79,7 @@ A smart system without boundaries is a smart risk. AI may propose; only an indep
 ### 8. Safety and cybersecurity boundaries
 
 - AI advice never overrides site procedures, permit-to-work, lockout/tagout, or the responsible engineer's judgement.
-- Do not use AI to design bypasses (מעקפים) of safety functions, defeat interlocks, or silence alarms to keep production running. If a safeguard is a nuisance, the answer is management of change, not a workaround.
+- Do not use AI to design bypasses of safety functions, defeat interlocks, or silence alarms to keep production running. If a safeguard is a nuisance, the answer is management of change, not a workaround.
 - Treat AI tools as part of the OT attack surface: know where prompts and uploaded files go, who can access them, and how long they are retained. Apply the same least-privilege thinking ISA/IEC 62443 requires for any other external connection, and follow CISA's baseline OT mitigations — no direct internet exposure of OT, segmented IT/OT networks, secured remote access, and maintained ability to operate manually.
 - Beware prompt injection and poisoned inputs: text inside documents, web pages or tag descriptions that an AI agent reads can contain instructions. An agent with tool access must treat retrieved content as data, not as commands, and state-changing actions need human approval.
 
@@ -95,7 +95,7 @@ A bounded engineering prompt contains: role and task; the governing specificatio
 - **Asking about a standard without naming the edition**, then designing to a mixture of two revisions.
 - **Pasting site detail into an external AI service** — drawings, addresses, credentials, recipes — because it was faster than sanitising.
 - **Generating code and its tests from the same prompt**, so the tests certify the code's assumptions instead of the specification.
-- **Letting AI create alarms tag by tag** with no rationalisation, producing alarm floods (מבול התראות) that operators learn to ignore.
+- **Letting AI create alarms tag by tag** with no rationalisation, producing alarm floods that operators learn to ignore.
 - **Using AI to justify bypassing a safeguard** or extending operation beyond a proven limit.
 - **Losing the record.** Decisions made in a chat window, with no entry in the design file or management-of-change system, do not exist for the next engineer or for an incident investigation.
 - **Confusing assistance with autonomy.** An assistant that drafts well has not demonstrated that it can control a process; direct AI control needs its own validation, constraints and independent safeguards.

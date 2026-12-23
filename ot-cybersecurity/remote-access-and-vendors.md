@@ -1,7 +1,7 @@
 # Defensive Remote Access and Vendor Access to OT
 
 - **Area:** OT cybersecurity
-- **Scope:** Interactive remote access (גישה מרחוק) by employees, integrators, equipment vendors and managed service providers into OT / IACS environments, including access from enterprise IT into OT. Covers architecture, identity, session control and vendor governance. It does not cover product-specific configuration steps.
+- **Scope:** Interactive remote access by employees, integrators, equipment vendors and managed service providers into OT / IACS environments, including access from enterprise IT into OT. Covers architecture, identity, session control and vendor governance. It does not cover product-specific configuration steps.
 - **Standard or source edition:** NIST SP 800-82 Rev. 3 (2023); CISA joint guidance on primary OT mitigations (2025), internet exposure reduction and secure connectivity principles for OT; ISA/IEC 62443 concepts for zones, conduits and service providers (parts 2-4, 3-2, 3-3). Guidance is paraphrased; contractual requirements should cite the exact document and edition adopted by the site.
 - **Last reviewed:** 2026-12-23
 - **Confidence:** high
@@ -9,13 +9,13 @@
 
 ## Summary
 
-Remote access is often the shortest path from the internet or enterprise IT into a control system, and vendor access is frequently the least governed part of it. The defensive pattern on which CISA, NIST and ISA/IEC 62443 converge is consistent: know every path in, remove what is not needed, route what remains through one centrally managed, monitored entry point in an industrial DMZ (אזור מפורז תעשייתי), require a named individual identity with phishing-resistant multi-factor authentication (MFA, אימות רב־שלבי), grant least-privilege access to a specific asset for a limited time, record the session, and be able to cut it off immediately. A remote session that can change a running process is an operational act, not only an IT login: the control room must know who is connected, why, and how to stop it.
+Remote access is often the shortest path from the internet or enterprise IT into a control system, and vendor access is frequently the least governed part of it. The defensive pattern on which CISA, NIST and ISA/IEC 62443 converge is consistent: know every path in, remove what is not needed, route what remains through one centrally managed, monitored entry point in an industrial DMZ, require a named individual identity with phishing-resistant multi-factor authentication (MFA), grant least-privilege access to a specific asset for a limited time, record the session, and be able to cut it off immediately. A remote session that can change a running process is an operational act, not only an IT login: the control room must know who is connected, why, and how to stop it.
 
 ## Key concepts
 
 ### Inventory every path in
 
-You cannot protect a path you do not know exists. The connectivity inventory (מיפוי חיבורים) should cover, at minimum:
+You cannot protect a path you do not know exists. The connectivity inventory should cover, at minimum:
 
 - VPN and remote-desktop services, including tools installed by staff or vendors outside the approved design
 - Vendor support links, cellular modems and routers inside panels or package units, and cloud-connected machines that "phone home"
@@ -28,23 +28,23 @@ For each path record owner, business justification, source, destination zone and
 
 - **No direct internet exposure of OT assets.** Controllers, HMIs and engineering workstations should not be reachable directly from the public internet. CISA's primary OT mitigations start with removing OT connections to the public internet and securing necessary remote access instead.
 - **Terminate remote access in an industrial DMZ**, not inside the control zone. A virtual private network (VPN) or access broker authenticates the user and lands the session in the DMZ.
-- **Jump host / bastion host** (שרת קפיצה / תחנת מעבר מבוקרת): a hardened, patched, monitored intermediate system in the DMZ from which approved work is done. Firewall rules allow only the jump host to reach the agreed target assets on the agreed protocols. The user's own laptop never joins the OT network.
-- **Least privilege per session** (הרשאה מינימלית): access is scoped to the specific asset, function and role needed for the task — view-only where viewing is enough, engineering rights only where a change is approved.
+- **Jump host / bastion host**: a hardened, patched, monitored intermediate system in the DMZ from which approved work is done. Firewall rules allow only the jump host to reach the agreed target assets on the agreed protocols. The user's own laptop never joins the OT network.
+- **Least privilege per session**: access is scoped to the specific asset, function and role needed for the task — view-only where viewing is enough, engineering rights only where a change is approved.
 - In 62443 terms, each remote-access path is a **conduit** between zones and needs the same justification, target level and review as any other conduit.
 
 ### Named identity and strong authentication
 
-- **Individual accounts only** (זהות אישית): no shared "vendor", "maintenance" or "operator" remote accounts. Accountability, revocation and session review all depend on knowing which person connected.
+- **Individual accounts only**: no shared "vendor", "maintenance" or "operator" remote accounts. Accountability, revocation and session review all depend on knowing which person connected.
 - **Phishing-resistant MFA** for every remote session, including vendors — preferably at the broker or jump host, so legacy assets behind it do not each need to support MFA. Where MFA genuinely cannot be applied, remove the remote path or add segmentation and compensating controls, and record the exception with an expiry date.
 - **Separate OT credentials** from enterprise credentials where feasible, so one stolen enterprise password does not reach the control zone.
 - Change default passwords, use strong unique passwords, and disable dormant accounts promptly — especially vendor accounts after a project or contract ends.
 
 ### Time-limited, approved and observable sessions
 
-- **Off by default, on by approval:** vendor access is enabled for an approved window (חלון גישה מוגבל בזמן) tied to a work order or change record, then disabled automatically or by procedure. Always-on vendor tunnels should be the documented exception, not the default.
+- **Off by default, on by approval:** vendor access is enabled for an approved window tied to a work order or change record, then disabled automatically or by procedure. Always-on vendor tunnels should be the documented exception, not the default.
 - **Operator awareness:** the control room is notified before and during sessions that can affect the process, and can terminate a session without needing the vendor's cooperation. A labelled "off switch" — a tested way to sever all remote access quickly — should exist and be drilled.
-- **Logging and recording** (תיעוד ורישום): log who connected, from where, when, to which asset, and what changed. Session recording on the jump host, forwarded to protected central storage, supports both incident investigation and vendor accountability. Protect logs from modification by the people they record.
-- **Change discipline:** remote changes follow the same management-of-change (MOC, ניהול שינויים) rules as local changes — approved scope, backup before change, verification after, and an updated record. "The vendor just logged in and fixed it" is not a change record.
+- **Logging and recording**: log who connected, from where, when, to which asset, and what changed. Session recording on the jump host, forwarded to protected central storage, supports both incident investigation and vendor accountability. Protect logs from modification by the people they record.
+- **Change discipline:** remote changes follow the same management-of-change (MOC) rules as local changes — approved scope, backup before change, verification after, and an updated record. "The vendor just logged in and fixed it" is not a change record.
 
 ### Vendors and service providers as part of the attack surface
 
@@ -96,7 +96,7 @@ Minimum acceptance checklist for a new vendor connection:
 - This entry is defensive architecture and governance guidance. It does not provide product configuration instructions, and site implementation must follow vendor documentation, hazard analysis and local regulation.
 - Legacy assets may not support modern authentication, logging or patching. The compensating pattern is to place those controls on the broker, jump host and surrounding segmentation, and to document residual risk — not to expose the asset directly.
 - Cloud-based remote access and vendor platforms shift part of the trust to the provider; evaluate data location, provider security practices and exit options before adoption.
-- Emergency access (גישת חירום) needs a designed break-glass procedure that is fast, alarmed and reviewed afterwards; an undocumented back door is not an emergency procedure.
+- Emergency access needs a designed break-glass procedure that is fast, alarmed and reviewed afterwards; an undocumented back door is not an emergency procedure.
 
 ## Sources
 

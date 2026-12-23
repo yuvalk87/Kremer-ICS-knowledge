@@ -11,3 +11,7 @@ Each prompt must state:
 - How a human reviews the result
 
 A prompt is not a substitute for engineering judgment, site procedures or primary sources.
+
+## Entries
+
+- [`control-engineering-prompts.md`](control-engineering-prompts.md): reviewed prompts for PLC review, cause and effect, HMI, FAT, alarms and migration

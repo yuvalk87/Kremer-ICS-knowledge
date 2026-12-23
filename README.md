@@ -2,7 +2,7 @@
 
 **Control systems, OT and industrial cybersecurity knowledge, curated for engineers and AI agents.**
 
-בקרה בסטנדרט אחר · Kremer ICS Academy, האקדמיה לבקרה
+Control at a different standard · Kremer ICS Academy
 
 ## Why this repository exists
 
@@ -20,7 +20,7 @@ This repository turns that repeated work into cumulative, reviewed knowledge. An
 - AI workflows for control engineers
 - Public case studies with sources
 - Reusable templates and prompts
-- A technical glossary in English and Hebrew
+- A technical glossary of control and OT terms
 
 ## What does not belong here
 
@@ -43,12 +43,14 @@ This repository turns that repeated work into cumulative, reviewed knowledge. An
 | [`templates/`](templates/) | Reusable engineering documents and checklists |
 | [`case-studies/`](case-studies/) | Public incidents and projects, with sources |
 | [`prompts/`](prompts/) | Reviewed prompts for engineering work |
-| [`glossary/`](glossary/) | English and Hebrew technical terms |
+| [`glossary/`](glossary/) | Technical terms and definitions |
 | [`resources/`](resources/) | Credited links to related external repositories and resources |
 
 ## Quality rule
 
 Every knowledge entry must state its sources, last review date, applicable scope and confidence level. Field experience is welcome, but it must be clearly separated from standards and verified facts.
+
+**Language rule: English only.** All repository content, including the glossary, is written in English.
 
 See [`CONTRIBUTING.md`](CONTRIBUTING.md) before adding material. AI agents should also read [`AGENTS.md`](AGENTS.md).
 

@@ -1,7 +1,7 @@
 # OT Backup, Restore and Recovery
 
 - **Area:** OT cybersecurity
-- **Scope:** Backup (גיבוי), restore (שחזור) and recovery (התאוששות) for OT / IACS assets: controllers, safety-related systems where applicable, HMI and SCADA servers and clients, historians, engineering workstations, network and security devices, and the documentation needed to rebuild them. Covers destructive malware and ransomware, hardware failure, accidental change and site loss. It does not replace site disaster-recovery, safety or incident-response plans.
+- **Scope:** Backup, restore and recovery for OT / IACS assets: controllers, safety-related systems where applicable, HMI and SCADA servers and clients, historians, engineering workstations, network and security devices, and the documentation needed to rebuild them. Covers destructive malware and ransomware, hardware failure, accidental change and site loss. It does not replace site disaster-recovery, safety or incident-response plans.
 - **Standard or source edition:** NIST SP 800-82 Rev. 3 (2023); CISA Cross-Sector Cybersecurity Performance Goals 2.0, goal 3.O on backups and restoration; CISA joint OT mitigations (2025); NIST SP 1800-11 on recovering from ransomware and other destructive events (2020); ISA/IEC 62443 FR7 resource-availability concepts (parts 3-3 and 4-2). Guidance is paraphrased.
 - **Last reviewed:** 2026-12-23
 - **Confidence:** high
@@ -9,7 +9,7 @@
 
 ## Summary
 
-In OT, a backup is not a folder of files; it is the proven ability to return a physical process to a known, safe and correct state. That requires more than controller logic: configurations, firmware and software versions, licences, network settings, engineering tools, drawings and the change record that explains what was running and why. Copies must survive the event that destroys production — including an attacker who deliberately deletes reachable backups — so at least one copy is offline or immutable and stored separately. Above all, restore must be rehearsed (שחזור מתורגל): an untested backup is an assumption, and the first real restore should not happen during an incident, at night, under production pressure.
+In OT, a backup is not a folder of files; it is the proven ability to return a physical process to a known, safe and correct state. That requires more than controller logic: configurations, firmware and software versions, licences, network settings, engineering tools, drawings and the change record that explains what was running and why. Copies must survive the event that destroys production — including an attacker who deliberately deletes reachable backups — so at least one copy is offline or immutable and stored separately. Above all, restore must be rehearsed: an untested backup is an assumption, and the first real restore should not happen during an incident, at night, under production pressure.
 
 ## Key concepts
 
@@ -31,33 +31,33 @@ CISA's performance goals state that stored information for OT assets includes, a
 ### Copies that survive the incident
 
 - **Separation:** backups are stored separately from source systems, so one failure or compromise does not take both.
-- **Offline copy** (עותק מנותק): disconnected from the network — for example rotated removable media or an air-gapped repository — so network-borne malware cannot reach it.
-- **Immutable copy** (עותק בלתי ניתן לשינוי): storage that prevents alteration or deletion for a defined retention period, even by an administrator account. Immutability protects integrity; it complements, and does not fully replace, an offline or offsite copy.
-- **Offsite copy** (עותק מחוץ לאתר): far enough away that fire, flood or site loss cannot destroy production and backup together.
+- **Offline copy**: disconnected from the network — for example rotated removable media or an air-gapped repository — so network-borne malware cannot reach it.
+- **Immutable copy**: storage that prevents alteration or deletion for a defined retention period, even by an administrator account. Immutability protects integrity; it complements, and does not fully replace, an offline or offsite copy.
+- **Offsite copy**: far enough away that fire, flood or site loss cannot destroy production and backup together.
 - **Encryption and access control:** backups contain the plant's logic and configuration. Protect them with restricted, named access and encryption appropriate to the storage, and manage keys so recovery is possible when normal identity services are down.
 - A hardened 3-2-1 pattern — multiple copies, on different media or storage types, with at least one isolated copy — is a useful starting point, adapted to OT constraints such as manual capture from legacy devices.
 
 ### Capture on change, not only on schedule
 
 - Back up **before and after every approved change**, including online changes, and on a periodic schedule that detects drift between the stored project and what is actually running.
-- Integrate backup into management of change (MOC, ניהול שינויים): a change is not closed until the new known-good backup and its record exist.
+- Integrate backup into management of change (MOC): a change is not closed until the new known-good backup and its record exist.
 - CISA's goals call for backups of systems necessary for operations on a regular schedule, secure offsite and offline storage, and testing of backups and recovery no less than once per year. Treat yearly as a floor, not a target: a system that changes monthly needs capture per change and more frequent restore tests.
 
 ### Integrity and the last known good state
 
-- Record a cryptographic hash or equivalent integrity check (בדיקת שלמות) at capture time and verify it before restore, so silent corruption or tampering is detected.
+- Record a cryptographic hash or equivalent integrity check at capture time and verify it before restore, so silent corruption or tampering is detected.
 - Where the engineering tool supports it, compare the stored project semantically with the running logic; a hash proves the file did not change, a compare proves it matches the process.
 - After a destructive or ransomware event, the newest backup is not automatically the right one. Establish the earliest credible time of compromise from logs and evidence, choose a restore point before it, and check restoration assets for indicators of compromise and corruption before use, as CISA goal 3.O directs. Restoring an attacker's persistence along with the logic re-creates the incident.
 
 ### RTO and RPO in operational terms
 
-- **Recovery time objective (RTO, יעד זמן התאוששות):** how long the process can tolerate loss of this system or function. In OT it is set by safety, environmental, quality and production consequences — and by how long manual operation (הפעלה ידנית) can be sustained safely — not by IT convenience.
-- **Recovery point objective (RPO, יעד נקודת התאוששות):** how much change or data loss is tolerable — for logic, how many approved changes may need re-creation; for historian data, how much history may be missing.
+- **Recovery time objective (RTO):** how long the process can tolerate loss of this system or function. In OT it is set by safety, environmental, quality and production consequences not by IT convenience.
+- **Recovery point objective (RPO):** how much change or data loss is tolerable — for logic, how many approved changes may need re-creation; for historian data, how much history may be missing.
 - State both per system or zone, then design capture frequency, copy location and restore staffing to meet them. A four-hour RTO with the only offline copy in a locked room whose key holder is unreachable is not a plan.
 
 ### Restoration order and dependencies
 
-Recovery is sequenced (סדר שחזור), because systems depend on each other. A typical order, adapted per site, is:
+Recovery is sequenced, because systems depend on each other. A typical order, adapted per site, is:
 
 1. Safety and protective functions verified first, under the site's safety procedures; never let schedule pressure bypass them.
 2. Core infrastructure: power, network segmentation and firewall configurations, time synchronisation, and identity services needed for controlled access.
@@ -70,8 +70,8 @@ Document dependencies explicitly: which licence server, domain controller, file 
 
 ### Evidence and rehearsal
 
-- **Restore tests** (תרגול שחזור) on spare or representative hardware prove the backup opens, loads, runs and matches. Test a representative sample regularly and the full chain periodically; record duration against RTO.
-- Keep **evidence** (ראיות): backup inventory, capture logs, hash verification, restore-test records with date, tester, scope and result, and lessons learned. Evidence is what turns "we have backups" into an auditable claim.
+- **Restore tests** on spare or representative hardware prove the backup opens, loads, runs and matches. Test a representative sample regularly and the full chain periodically; record duration against RTO.
+- Keep **evidence**: backup inventory, capture logs, hash verification, restore-test records with date, tester, scope and result, and lessons learned. Evidence is what turns "we have backups" into an auditable claim.
 - Exercise the human side: who declares recovery, who may approve restoring an older logic version, who operates manually meanwhile, and how vendors are engaged. CISA's OT mitigations emphasise practising manual operation and routinely testing backups, standby systems and disaster-recovery plans together.
 
 ## Practical guidance
@@ -82,7 +82,7 @@ Document dependencies explicitly: which licence server, domain controller, file 
 4. **Apply separation:** local copy for speed, isolated or immutable copy for destructive events, offsite copy for site loss. Restrict and log access to backup storage; backup administrators should not be the same unrestricted accounts used everywhere else.
 5. **Tie capture to MOC** and verify drift periodically by comparing stored projects with running systems.
 6. **Rehearse restore** at least yearly per CISA's floor, more often for critical or fast-changing systems, and after major changes. Time the exercise and fix what made it slow.
-7. **Write the recovery runbook** (נוהל התאוששות): restoration order, dependencies, safe-state checks, decision points for choosing a restore point, manual-operation arrangements, vendor contacts and communication duties.
+7. **Write the recovery runbook**: restoration order, dependencies, safe-state checks, decision points for choosing a restore point, manual-operation arrangements, vendor contacts and communication duties.
 8. **Protect the recovery path itself:** recovery media, spare hardware, licence keys and credentials needed during an incident must be reachable when normal networks and identity services are unavailable, without being reachable by an attacker.
 
 Pre-incident checklist:

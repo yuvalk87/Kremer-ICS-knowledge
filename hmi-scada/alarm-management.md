@@ -9,11 +9,11 @@
 
 ## Summary
 
-An alarm (התראה) is a demand for operator action, not a log entry. ISA-18.2 defines an alarm as an audible and/or visible indication of an equipment malfunction, process deviation or abnormal condition requiring a response. If no defined operator action exists, the indication is not an alarm: it belongs in an event log, a status display or a maintenance notification. Alarm management is the lifecycle discipline — philosophy, identification, rationalisation, design, implementation, operation, maintenance, monitoring, management of change and audit — that keeps the alarm system meaningful under both normal operation and major upsets, when it is needed most.
+An alarm is a demand for operator action, not a log entry. ISA-18.2 defines an alarm as an audible and/or visible indication of an equipment malfunction, process deviation or abnormal condition requiring a response. If no defined operator action exists, the indication is not an alarm: it belongs in an event log, a status display or a maintenance notification. Alarm management is the lifecycle discipline — philosophy, identification, rationalisation, design, implementation, operation, maintenance, monitoring, management of change and audit — that keeps the alarm system meaningful under both normal operation and major upsets, when it is needed most.
 
 ## Key concepts
 
-### The alarm lifecycle (מחזור חיי ההתראות)
+### The alarm lifecycle 
 
 ISA-18.2 organises the work into ten stages:
 
@@ -32,7 +32,7 @@ ISA-18.2 organises the work into ten stages:
 
 Existing plants usually enter the cycle at monitoring/assessment to establish the current state, then rationalise. New plants should start at philosophy before configuration begins.
 
-### Rationalisation (רציונליזציה, הצדקת התראות)
+### Rationalisation 
 
 Rationalisation is a multidisciplinary review (operations, process, control, safety) of every alarm, answering:
 
@@ -45,28 +45,28 @@ Rationalisation is a multidisciplinary review (operations, process, control, saf
 
 Alarms without a defined, feasible operator action are removed, reclassified as events/alerts, or redesigned. Results are recorded in a master alarm database that becomes the controlled source for configuration.
 
-### Priority (עדיפות)
+### Priority 
 
 Priority expresses urgency of response, derived from consequence severity and time available — not from how interesting the variable is. ISA guidance describes an approximate distribution of configured alarm priorities of about 5% high, 15% medium and 80% low, so that high priority retains meaning. A system where everything is high priority has no priorities. Priority must be presented consistently in alarm lists and on graphics, coordinated with the HMI philosophy (ISA-101).
 
-### Nuisance alarm patterns (התראות מטרידות)
+### Nuisance alarm patterns 
 
-- **Flood (מבול התראות):** alarm rate during an upset exceeds what an operator can process; the list becomes noise precisely when guidance is needed. Causes include consequential alarms with no suppression design, overly tight setpoints and un-rationalised package alarms.
-- **Chattering / fleeting (ריצוד):** rapid repeated activation and return to normal, usually from noise, a setpoint too close to the operating value, or missing deadband/delay.
-- **Stale / standing (התראה תקועה):** an alarm remains active for an extended period, training operators to ignore the list. Standing alarms indicate an unresolved process problem, a wrong setpoint or a failed instrument.
+- **Flood:** alarm rate during an upset exceeds what an operator can process; the list becomes noise precisely when guidance is needed. Causes include consequential alarms with no suppression design, overly tight setpoints and un-rationalised package alarms.
+- **Chattering / fleeting:** rapid repeated activation and return to normal, usually from noise, a setpoint too close to the operating value, or missing deadband/delay.
+- **Stale / standing:** an alarm remains active for an extended period, training operators to ignore the list. Standing alarms indicate an unresolved process problem, a wrong setpoint or a failed instrument.
 - **Bad actors:** the small set of alarms contributing a large share of total activations. Fixing them, in order, is usually the fastest performance improvement available.
 
-### Shelving, suppression by design and out-of-service (השהיה, דיכוי, הוצאה משירות)
+### Shelving, suppression by design and out-of-service 
 
 These are three different mechanisms and must not be confused:
 
-- **Shelving (השהיית התראה):** a deliberate, temporary operator action to remove a known, non-actionable alarm from presentation, with a recorded reason and automatic expiry/return. Shelving is visible, auditable and time-limited; it is not deletion.
-- **Suppression by design (דיכוי מתוכנן):** engineered, state-based logic that prevents annunciation when the alarm is not meaningful in the current operating state (for example a low-flow alarm when the pump is stopped). It is designed, documented in rationalisation and tested — not improvised by operators.
-- **Out-of-service (הוצאה משירות):** removal of an alarm from service for maintenance or because the equipment is out of operation, under authorisation and management of change, with a defined return-to-service process. Long-term out-of-service alarms require periodic review; they must never become a silent graveyard for inconvenient alarms.
+- **Shelving:** a deliberate, temporary operator action to remove a known, non-actionable alarm from presentation, with a recorded reason and automatic expiry/return. Shelving is visible, auditable and time-limited; it is not deletion.
+- **Suppression by design:** engineered, state-based logic that prevents annunciation when the alarm is not meaningful in the current operating state (for example a low-flow alarm when the pump is stopped). It is designed, documented in rationalisation and tested — not improvised by operators.
+- **Out-of-service:** removal of an alarm from service for maintenance or because the equipment is out of operation, under authorisation and management of change, with a defined return-to-service process. Long-term out-of-service alarms require periodic review; they must never become a silent graveyard for inconvenient alarms.
 
 All three states must be visible to the operator and reported in monitoring. An alarm that disappears without trace is a defect, whatever the mechanism.
 
-### Performance metrics (מדדי ביצוע)
+### Performance metrics 
 
 Measure per operator position/console, against targets set in the alarm philosophy. ISA-18.2 recommends key performance indicators (KPIs) such as:
 

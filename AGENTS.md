@@ -19,6 +19,7 @@ This repository is a curated knowledge base for control systems, OT and industri
 4. Do not add confidential site information, credentials, real network details or exploit instructions.
 5. Keep changes focused. Do not rewrite unrelated entries.
 6. Update `index.json` when adding a major section or entry.
+7. Write in English only. Never add text in any other language, including glossary translations.
 
 ## Engineering safety
 

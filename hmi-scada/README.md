@@ -18,3 +18,4 @@ The goal is one clear operational truth, even when different users need differen
 
 - [`isa-101-hmi-design.md`](isa-101-hmi-design.md): operator-centered HMI design
 - [`alarm-management.md`](alarm-management.md): ISA 18.2 alarm lifecycle and rationalization
+- [`historian-data-quality.md`](historian-data-quality.md): historian data quality, compression and trust

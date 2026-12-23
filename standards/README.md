@@ -18,3 +18,7 @@ Each entry must identify the standard edition it discusses and link to the publi
 ## Entries
 
 - [`iec-62443.md`](iec-62443.md): IEC 62443 zones, conduits and security levels in practice
+- [`isa-5-1-instrumentation-symbols.md`](isa-5-1-instrumentation-symbols.md): ISA 5.1 tags, symbols and P&ID identification
+- [`isa-88-batch-control.md`](isa-88-batch-control.md): ISA 88 physical and procedural models, recipes and states
+- [`isa-95-plant-integration.md`](isa-95-plant-integration.md): ISA 95 levels 0-4 and enterprise-control integration
+- [`iec-61511-functional-safety.md`](iec-61511-functional-safety.md): IEC 61511 SIS, SIL, LOPA and proof testing

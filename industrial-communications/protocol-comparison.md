@@ -13,7 +13,7 @@ These protocols are not interchangeable alternatives at one level of the plant. 
 
 ## Key concepts
 
-### Compare by role first (תפקיד בארכיטקטורה)
+### Compare by role first 
 
 Ask what the link must do: deterministic cyclic I/O, device configuration and diagnostics, asset-management data, controller-to-controller exchange, or integration to supervisory and enterprise systems. A protocol excellent for integration (OPC UA) is not automatically the right fieldbus, and a fieldbus excellent for I/O does not provide an information model for the plant.
 
@@ -21,11 +21,11 @@ Ask what the link must do: deterministic cyclic I/O, device configuration and di
 
 Control I/O is normally cyclic and time-bounded. Configuration, diagnostics and asset data are acyclic and can tolerate more delay. Protocols differ in how cleanly they separate these classes and whether engineering traffic can disturb control traffic. Design and test both paths.
 
-### Diagnostics are part of the protocol choice (אבחון)
+### Diagnostics are part of the protocol choice 
 
 The value of a digital link is largely in diagnostics: device health, communication quality, topology discovery and time-stamped events. If diagnostics are not mapped into the control system, alarmed rationally and maintained, the plant pays for digital communication and keeps analogue-era visibility.
 
-### Security is a property of the deployment (אבטחה)
+### Security is a property of the deployment 
 
 Classic fieldbus and early Ethernet protocols were designed for isolated networks. Where secure variants exist (for example CIP Security for EtherNet/IP, Modbus/TCP Security, PROFINET security classes, OPC UA security profiles), protection depends on device support, certificate management and configuration. Network segmentation, access control and monitoring remain necessary in all cases, consistent with NIST SP 800-82 Rev. 3 guidance for operational technology (OT).
 
@@ -35,7 +35,7 @@ Classic fieldbus and early Ethernet protocols were designed for isolated network
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Primary role | Controller to remote I/O, drives and field devices, mainly factory and hybrid automation | Process instruments on a bus-powered segment, including hazardous areas | Industrial Ethernet for I/O, drives, safety and process devices | Simple data exchange with PLCs, drives, meters and packaged equipment | Controller to I/O, drives and devices, mainly discrete and hybrid automation | Interoperable information exchange between systems and levels | Digital device data with 4–20 mA instruments; also WirelessHART and HART-IP variants |
 | Physical layer / medium | RS-485 serial or fibre | Manchester-encoded bus-powered (MBP) segment; power and data on the same pair | Ethernet; copper, fibre, wireless and Ethernet-APL for process field devices | RTU: serial, typically RS-485. TCP: Ethernet/IP | Standard Ethernet and TCP/IP / UDP | Transport-independent; commonly TCP/IP, also publish/subscribe variants | Frequency-shift keying superimposed on 4–20 mA; wireless mesh (WirelessHART) and IP (HART-IP) variants exist |
-| Topology (טופולוגיה) | Line segments with repeaters; termination is critical | Trunk-and-spur segment via coupler or link to DP/PROFINET | Line, star and ring with redundancy options; switch infrastructure is part of the design | RTU: single-client serial bus. TCP: client/server over routed or switched Ethernet | Star, linear and device-level ring topologies | Client/server sessions and publish/subscribe; routed IP networks | Point-to-point loop per instrument, or multidrop; wireless mesh for WirelessHART |
+| Topology | Line segments with repeaters; termination is critical | Trunk-and-spur segment via coupler or link to DP/PROFINET | Line, star and ring with redundancy options; switch infrastructure is part of the design | RTU: single-client serial bus. TCP: client/server over routed or switched Ethernet | Star, linear and device-level ring topologies | Client/server sessions and publish/subscribe; routed IP networks | Point-to-point loop per instrument, or multidrop; wireless mesh for WirelessHART |
 | Data model | Cyclic I/O image plus acyclic diagnostics and parameterisation; device profiles (for example PA devices, PROFIdrive) | Same PROFIBUS DP protocol over the PA physical layer; PA device profile | Cyclic real-time I/O plus acyclic services; profiles shared with PROFIBUS; device description files (GSDML) | Register/coil tables addressed by function codes; meaning defined only by each device's register map | Common Industrial Protocol (CIP) object model; explicit messaging and implicit (cyclic) I/O | Address space of nodes with types, semantics, methods, alarms and history; companion specifications define domain models | Command set: universal, common-practice and device-specific commands; device descriptions (DD) describe device data |
 | Diagnostics | Device and bus diagnostics; physical-layer testing tools are important | Device diagnostics plus segment power/quality checks | Integrated network and device diagnostics, topology information | Limited: exception responses and communication statistics; semantics are vendor-defined | CIP diagnostics and device objects; network diagnostics via switches | Structured status, events, alarms and audit information where implemented | Rich device diagnostics and additional variables, if the host actually reads them |
 | Built-in security | No cryptographic authentication in classic PROFIBUS; protect by segmentation and physical access | Same as DP; intrinsic-safety design is a safety property, not cybersecurity | Defence-in-depth concept; security classes add progressively stronger mechanisms in current specifications; support is device-dependent | Classic Modbus has no authentication or encryption. Modbus/TCP Security adds TLS with X.509 certificates and role information on a separate port | Legacy CIP has no user authentication. CIP Security adds device/user authentication, integrity and confidentiality using TLS/DTLS where supported and enabled | Designed-in security model: application and user authentication, signing and encryption via security policies/profiles; must be configured, not left at "None" | Wired HART security is limited; protect access to loops and hosts. WirelessHART and HART-IP include stronger security mechanisms; verify implementation |
@@ -55,7 +55,7 @@ Numbers deliberately omitted: data rates, node counts, cable lengths and cycle t
 5. Specify security explicitly: segmentation, allowed clients, write permissions, certificate management where applicable, engineering-station access, and how legacy unauthenticated segments are isolated and monitored.
 6. Plan obsolescence at purchase: firmware support, configuration tool availability, proxy/gateway migration path and spare strategy.
 
-### Diagnostics and troubleshooting discipline (אבחון תקלות)
+### Diagnostics and troubleshooting discipline 
 
 - Maintain an as-built network drawing with segments, terminations, couplers, switches, addresses/names and cable routes; most fieldbus faults are physical-layer or configuration faults.
 - Use protocol-appropriate test tools (physical-layer analyser for PROFIBUS, managed-switch diagnostics and capture for Ethernet protocols, register-map verification for Modbus, certificate/endpoint checks for OPC UA, loop and device-status checks for HART).

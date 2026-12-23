@@ -18,3 +18,5 @@ Guidance must state its process and equipment scope. A rule that is safe in one 
 ## Entries
 
 - [`control-loop-dynamics.md`](control-loop-dynamics.md): dead time, lag, gain and practical PID checks
+- [`management-of-change-and-bypasses.md`](management-of-change-and-bypasses.md): MOC discipline and controlled bypasses
+- [`smart-instrumentation-and-hart-diagnostics.md`](smart-instrumentation-and-hart-diagnostics.md): smart instruments, HART diagnostics and NAMUR NE 107

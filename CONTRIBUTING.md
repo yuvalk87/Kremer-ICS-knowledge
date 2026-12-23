@@ -28,7 +28,7 @@ General defensive knowledge, public case studies and anonymized lessons are welc
 - Be practical. Explain what an engineer should do, check or decide.
 - Prefer short sections, tables and checklists over long essays.
 - Define abbreviations on first use.
-- Use standard technical Hebrew when writing in Hebrew.
+- Write in English only. All repository content, including the glossary, is English.
 - Do not present AI-generated text as reviewed knowledge. A human contributor is responsible for every claim.
 
 ## Pull requests

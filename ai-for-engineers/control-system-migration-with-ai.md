@@ -13,11 +13,11 @@ Migration fails when it is treated as translation. Two vendors' blocks with the 
 
 ## Key concepts
 
-- **Logic mapping (מיפוי לוגיקה):** a complete, reviewable table from every source element — function block, rung, sequence step, alarm, totaliser, communication link — to its target implementation, with behaviour differences noted per row. If an element is not in the map, it does not exist in the migration.
-- **Semantic equivalence (שקילות התנהגותית):** the target produces the same outputs for the same input history, within stated tolerances and timing, including edge cases: restart, bad-quality input, mode change, limit saturation. Syntactic similarity of code is not equivalence.
+- **Logic mapping:** a complete, reviewable table from every source element — function block, rung, sequence step, alarm, totaliser, communication link — to its target implementation, with behaviour differences noted per row. If an element is not in the map, it does not exist in the migration.
+- **Semantic equivalence:** the target produces the same outputs for the same input history, within stated tolerances and timing, including edge cases: restart, bad-quality input, mode change, limit saturation. Syntactic similarity of code is not equivalence.
 - **Golden reference:** a recorded set of input sequences and the source system's outputs, captured by simulation or historian replay, against which the target is tested. Without a golden reference, "equivalent" is an opinion.
 - **Undocumented behaviour:** logic that exists because of a past incident, a workaround, or a quirk of the old platform. Migration is often the first time anyone reads it. Deleting it because it looks redundant can delete the reason the plant runs.
-- **Cutover (הסבה / מעבר):** the planned moment control passes from old to new, including rollback criteria. AI has no role in deciding to cut over; it can prepare checklists and compare live values during parallel running.
+- **Cutover:** the planned moment control passes from old to new, including rollback criteria. AI has no role in deciding to cut over; it can prepare checklists and compare live values during parallel running.
 
 ## Practical guidance
 
@@ -35,7 +35,7 @@ For each recurring block type, write a behaviour sheet comparing source and targ
 | Element | Behaviour to compare explicitly |
 | --- | --- |
 | PID controller | Algorithm form (parallel / series / ISA), direct vs reverse action, anti-windup method, bumpless transfer, setpoint tracking in manual, output limits and rate limits, behaviour on bad PV quality |
-| Motor / valve blocks | Start permissives (תנאי התנעה), interlock (חסימה) priority vs operator command, feedback timeout and discrepancy alarm, restart after power loss, maintenance override (מעקף תחזוקה) handling |
+| Motor / valve blocks | Start permissives, interlock priority vs operator command, feedback timeout and discrepancy alarm, restart after power loss, maintenance override handling |
 | Timers and counters | Retentive vs non-retentive, behaviour on scan overrun and restart, preset change while running, reset priority |
 | Totalisers | Integration method, rollover, reset conditions, behaviour during bad quality or communication loss |
 | Selectors and calculations | Bad-quality propagation, divide-by-zero, overflow and data-type truncation, engineering-unit scaling |

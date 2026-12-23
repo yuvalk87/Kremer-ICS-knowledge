@@ -3,8 +3,7 @@
   "contribution_rules": "CONTRIBUTING.md",
   "description": "Curated knowledge base for control systems, OT and industrial cybersecurity.",
   "languages": [
-    "en",
-    "he"
+    "en"
   ],
   "maintainer": "Kremer ICS Academy",
   "name": "Kremer ICS Knowledge",
@@ -141,6 +140,76 @@
       "path": "resources/external-repositories.md",
       "title": "External repositories",
       "section": "resources",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "isa-5-1-instrumentation-symbols",
+      "path": "standards/isa-5-1-instrumentation-symbols.md",
+      "title": "ISA 5.1 instrumentation symbols and identification",
+      "section": "standards",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "isa-88-batch-control",
+      "path": "standards/isa-88-batch-control.md",
+      "title": "ISA 88 batch control",
+      "section": "standards",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "isa-95-plant-integration",
+      "path": "standards/isa-95-plant-integration.md",
+      "title": "ISA 95 plant integration",
+      "section": "standards",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "iec-61511-functional-safety",
+      "path": "standards/iec-61511-functional-safety.md",
+      "title": "IEC 61511 functional safety",
+      "section": "standards",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "management-of-change-and-bypasses",
+      "path": "control-systems/management-of-change-and-bypasses.md",
+      "title": "Management of change and bypasses",
+      "section": "control-systems",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "smart-instrumentation-and-hart-diagnostics",
+      "path": "control-systems/smart-instrumentation-and-hart-diagnostics.md",
+      "title": "Smart instrumentation and HART diagnostics",
+      "section": "control-systems",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "historian-data-quality",
+      "path": "hmi-scada/historian-data-quality.md",
+      "title": "Historian data quality",
+      "section": "hmi-scada",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "fat-sat-checklist",
+      "path": "templates/fat-sat-checklist.md",
+      "title": "FAT and SAT checklist",
+      "section": "templates",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "control-engineering-prompts",
+      "path": "prompts/control-engineering-prompts.md",
+      "title": "Control engineering prompts",
+      "section": "prompts",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "ot-asset-inventory",
+      "path": "ot-cybersecurity/ot-asset-inventory.md",
+      "title": "OT asset inventory",
+      "section": "ot-cybersecurity",
       "last_reviewed": "2026-12-23"
     }
   ]

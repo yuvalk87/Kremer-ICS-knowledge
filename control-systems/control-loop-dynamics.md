@@ -9,7 +9,7 @@
 
 ## Summary
 
-A control loop (חוג בקרה) fails for physical reasons before it fails for mathematical ones. The measured response to a controller move is shaped by process gain, lag (time constant), dead time, and the dynamics added by the sensor, transmitter, final element and signal processing. Tuning a proportional-integral-derivative (PID) controller before verifying the measurement and the final element usually hides a hardware problem behind aggressive settings. This entry explains how to read loop dynamics and in which order to check a loop before tuning.
+A control loop fails for physical reasons before it fails for mathematical ones. The measured response to a controller move is shaped by process gain, lag (time constant), dead time, and the dynamics added by the sensor, transmitter, final element and signal processing. Tuning a proportional-integral-derivative (PID) controller before verifying the measurement and the final element usually hides a hardware problem behind aggressive settings. This entry explains how to read loop dynamics and in which order to check a loop before tuning.
 
 ## Key concepts
 
@@ -17,19 +17,19 @@ A control loop (חוג בקרה) fails for physical reasons before it fails for 
 
 The open-loop dynamics seen by the controller are the product and sum of every element in the chain: final element (valve, drive, heater), process, sensor and thermowell or impulse lines, transmitter damping and filtering, controller scan and output update. A slow sensor or a heavily damped transmitter can dominate a fast process. Diagnose the whole chain, not only the vessel or pipe.
 
-### Gain (הגבר)
+### Gain 
 
-Process gain is the steady-state change in the process variable (PV, משתנה מבוקר) per unit change in controller output (CO), in consistent engineering or percent units. Gain sets how much output movement a given correction needs. High-gain loops need small controller gain; low-gain loops tolerate, and often need, larger moves. Gain is rarely constant: valve installed characteristic, operating point, throughput and composition all change it. A loop that is stable at one rate and oscillates at another often has gain variation, not a "bad controller".
+Process gain is the steady-state change in the process variable (PV) per unit change in controller output (CO), in consistent engineering or percent units. Gain sets how much output movement a given correction needs. High-gain loops need small controller gain; low-gain loops tolerate, and often need, larger moves. Gain is rarely constant: valve installed characteristic, operating point, throughput and composition all change it. A loop that is stable at one rate and oscillates at another often has gain variation, not a "bad controller".
 
-### Lag / time constant (קבוע זמן, פיגור)
+### Lag / time constant 
 
 Lag is the gradual part of the response. For a first-order approximation, the time constant τ is the time to reach about 63% of the final change after a step, once the response has started. Lag filters disturbances and gives the controller time to react. Large vessels, heat-transfer surfaces and mixing volumes add useful lag; sensor wells and transmitter damping add lag that only delays information.
 
-### Dead time (זמן מת)
+### Dead time 
 
 Dead time θ is the interval between a change at the input and the first detectable response at the measurement. Sources include transport delay in piping, analyser sample systems, sensor location far from the manipulated stream, scan and communication delays, and valve dead band that must be crossed before flow actually changes. During dead time the controller is effectively blind: integral action keeps accumulating on an error it cannot yet see corrected. Dead-time-dominant loops (θ comparable to or larger than τ) therefore need restrained integral action and cannot be made fast by tuning alone. Reducing dead time — relocating a sensor, shortening a sample line, removing unnecessary filtering — improves control more reliably than any algorithm.
 
-### Self-regulating versus integrating (מווסת עצמית מול אינטגרטיבי)
+### Self-regulating versus integrating 
 
 - **Self-regulating:** after a step in output, the PV moves to a new steady state. Most flow, pressure and temperature loops behave this way over their normal range.
 - **Integrating (non-self-regulating):** after a step, the PV keeps ramping until input and output balance again. Liquid level in a tank with a pumped or fixed outflow is the classic case; some pressure and composition loops are near-integrating.
@@ -45,11 +45,11 @@ The distinction matters because tuning rules, expected output behaviour and test
 
 PID form and units differ between platforms (ISA standard form, series form, parallel/independent form; integral as time per repeat or repeats per time; gain versus proportional band). Convert settings explicitly when moving between systems; copying numbers between forms is a known source of unstable loops.
 
-### Final element behaviour (אלמנט סופי, שסתום)
+### Final element behaviour 
 
-Valve dead band, stiction (חיכוך סטטי), hysteresis, poor positioner tuning, undersized or oversized trim and air-supply problems all appear in trend data as loop problems: limit cycles with a characteristic sawtooth PV, output moving with no PV response followed by a jump, or good control in one direction and poor control in the other. No PID setting fixes stiction; at best it masks it while increasing valve travel and wear.
+Valve dead band, stiction, hysteresis, poor positioner tuning, undersized or oversized trim and air-supply problems all appear in trend data as loop problems: limit cycles with a characteristic sawtooth PV, output moving with no PV response followed by a jump, or good control in one direction and poor control in the other. No PID setting fixes stiction; at best it masks it while increasing valve travel and wear.
 
-### Measurement behaviour (מדידה, משדר)
+### Measurement behaviour 
 
 Check range and scaling, damping/filter settings, sensor installation (immersion, thermowell fit, impulse-line slope and blockage, tapping location), grounding and noise, and whether the PV used for control is the value operators think it is. Excessive damping converts a measurable process into an artificially dead-time-dominant loop. Noise invites derivative problems and valve dithering; filtering should be the minimum that makes the signal usable, and its effect belongs in the loop dynamics assessment.
 

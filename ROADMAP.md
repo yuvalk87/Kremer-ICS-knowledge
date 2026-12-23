@@ -7,12 +7,14 @@
 - [x] AI-agent instructions
 - [x] Entry, case-study and checklist templates
 - [x] First reviewed standards entries
-- [x] English and Hebrew glossary seed
+- [x] English glossary seed (English only)
 
 ## Phase 2: Core knowledge
 
 - [x] IEC 62443 practical guide
-- [ ] ISA 5.1 documentation and tagging guide
+- [x] ISA 5.1 documentation and tagging guide
+- [x] ISA 88 batch control and ISA 95 plant integration guides
+- [x] IEC 61511 functional safety guide
 - [x] ISA 101 HMI and ISA 18.2 alarm-management guides
 - [x] Control-loop dynamics and practical PID checks
 - [x] Backup, restore and recovery guidance for OT
@@ -24,7 +26,8 @@
 - [ ] AI-assisted code generation and review workflow
 - [x] Control-system migration workflow with AI
 - [x] HMI generation and review workflow (in ISA 101 and AI workflow entries)
-- [ ] FAT and SAT templates
+- [x] FAT and SAT checklist template
+- [x] Reviewed control-engineering prompts
 
 ## Phase 4: Community
 

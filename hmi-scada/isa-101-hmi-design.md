@@ -9,11 +9,11 @@
 
 ## Summary
 
-ISA-101 is a lifecycle standard, not a colour palette. It requires an HMI philosophy, a style guide and a toolkit from which displays are built consistently, maintained under change control and tested with operators. The practical goal is situational awareness (מודעות מצבית): an operator should see at a glance what is normal, what is abnormal (מצב חריג), and where to go next — especially during an upset, when there is no time to hunt through decorative graphics. A quiet normal state is what makes the abnormal state visible.
+ISA-101 is a lifecycle standard, not a colour palette. It requires an HMI philosophy, a style guide and a toolkit from which displays are built consistently, maintained under change control and tested with operators. The practical goal is situational awareness: an operator should see at a glance what is normal, what is abnormal, and where to go next — especially during an upset, when there is no time to hunt through decorative graphics. A quiet normal state is what makes the abnormal state visible.
 
 ## Key concepts
 
-### Philosophy, style guide, toolkit (פילוסופיה, מדריך סגנון, ערכת רכיבים)
+### Philosophy, style guide, toolkit 
 
 - **HMI philosophy:** the owner's principles — who operates what, display hierarchy, colour and alarm presentation rules, navigation model, performance expectations and roles.
 - **Style guide:** the philosophy made concrete — colours, fonts, symbols, faceplates, trend conventions, naming and layout rules.
@@ -21,7 +21,7 @@ ISA-101 is a lifecycle standard, not a colour palette. It requires an HMI philos
 
 Without these three, each engineer draws a personal HMI and operators must relearn every unit. With them, consistency itself becomes a safety feature.
 
-### Display hierarchy (היררכיית מסכים)
+### Display hierarchy 
 
 Displays are organised by progressive disclosure, commonly in four levels:
 
@@ -34,11 +34,11 @@ Displays are organised by progressive disclosure, commonly in four levels:
 
 Every value should have a defined home level. Duplicating everything everywhere destroys the hierarchy; hiding operating-critical information at level 4 forces hunting during upsets.
 
-### Colour discipline (משמעת צבע)
+### Colour discipline 
 
 Colour is a scarce signalling resource. Reserve saturated colour, especially red and yellow, for abnormal and alarm conditions according to the site philosophy, coordinated with ISA-18.2 priority presentation. Normal operation should be visually quiet: muted backgrounds, consistent equipment rendering, and values that stand out by position and context rather than decoration. Do not use colour as the only carrier of meaning — combine it with text, shape, position or flashing rules defined in the philosophy, and consider colour-vision deficiency. A display that is colourful when everything is normal has no visual headroom left for an emergency.
 
-### Navigation (ניווט)
+### Navigation 
 
 Operators navigate under time pressure, often from an alarm to the affected equipment. Provide:
 
@@ -49,11 +49,11 @@ Operators navigate under time pressure, often from an alarm to the affected equi
 
 Measure navigation performance in testing: time and clicks from alarm annunciation to the display needed for the first correct action.
 
-### Trends as operating tools (מגמות)
+### Trends as operating tools 
 
 Trends (trend displays) are for decision-making, not decoration. Embed relevant trends in unit displays where operators judge direction and rate of change, with sensible default time spans and scales, setpoint and limit references where useful, and consistent colours per variable type. Provide easy access to longer history without leaving the operating context. A value without its recent history forces the operator to guess whether the process is recovering or deteriorating.
 
-### Abnormal-state design (תכנון למצב חריג)
+### Abnormal-state design 
 
 Design and test for the upset, not only for steady operation:
 
@@ -79,7 +79,7 @@ Consistent symbol behaviour, faceplate layout, engineering units, decimal places
 7. Train operators on the hierarchy and navigation model; an untaught HMI is an untested HMI.
 8. Maintain under management of change: display changes, toolkit changes and philosophy changes are reviewed, versioned and communicated like other control-system changes.
 
-### AI-generated HMI content (תוכן HMI שנוצר בידי AI)
+### AI-generated HMI content 
 
 AI tools can draft layouts, generate graphic objects, convert P&IDs to display skeletons, check style-guide compliance and summarise tag lists. Used well, this accelerates engineering. The boundary is accountability:
 
