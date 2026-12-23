@@ -31,6 +31,22 @@ General defensive knowledge, public case studies and anonymized lessons are welc
 - Write in English only. All repository content, including the glossary, is English.
 - Do not present AI-generated text as reviewed knowledge. A human contributor is responsible for every claim.
 
+## Contributing an Agent Skill
+
+Skills live in [`skills/`](skills/), one folder per skill with a `SKILL.md` file. Copy the template from [`templates/skill/SKILL.md`](templates/skill/SKILL.md).
+
+A skill is accepted only if it is a real engineering tool:
+
+- Precise trigger: when to use it and when not to
+- Mandatory and desirable inputs, with a stop-and-ask rule for missing critical data
+- Workflow with decision points and practical acceptance criteria
+- Fixed output format with evidence, uncertainty, risks and owned follow-up actions
+- Common failure modes the skill must catch
+- At least one worked example with anonymized data
+- Sharp safety and confidentiality boundaries, with stop and escalation conditions
+
+Generic advice lists are rejected. Test the skill on a realistic example and describe the test in the pull request.
+
 ## Pull requests
 
 A pull request should explain:

@@ -28,6 +28,8 @@
 - [x] HMI generation and review workflow (in ISA 101 and AI workflow entries)
 - [x] FAT and SAT checklist template
 - [x] Reviewed control-engineering prompts
+- [x] Agent Skills library: first 8 skills (loop review, HMI review, alarm rationalization, remote-access assessment, migration planning, FAT/SAT review, incident investigation, control narrative)
+- [ ] More skills: code review, historian analysis, obsolescence assessment
 
 ## Phase 4: Community
 

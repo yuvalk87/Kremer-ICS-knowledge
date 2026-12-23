@@ -10,6 +10,7 @@ This repository is a curated knowledge base for control systems, OT and industri
 4. Do not treat field experience as a standard requirement.
 5. If repository material conflicts with a current primary source, flag the conflict instead of silently choosing one.
 6. Cite the repository file and the original source when producing engineering work.
+7. For recurring engineering tasks, check `skills/` first and follow the matching skill's workflow, output format and safety boundaries.
 
 ## When adding or editing material
 
@@ -19,7 +20,8 @@ This repository is a curated knowledge base for control systems, OT and industri
 4. Do not add confidential site information, credentials, real network details or exploit instructions.
 5. Keep changes focused. Do not rewrite unrelated entries.
 6. Update `index.json` when adding a major section or entry.
-7. Write in English only. Never add text in any other language, including glossary translations.
+7. New skills follow `templates/skill/SKILL.md` and the quality bar in `CONTRIBUTING.md`: precise trigger, mandatory inputs, decision points, fixed output format, failure modes, a worked example, and stop/escalation conditions. Generic advice is not a skill.
+8. Write in English only. Never add text in any other language, including glossary translations.
 
 ## Engineering safety
 

@@ -20,6 +20,7 @@ This repository turns that repeated work into cumulative, reviewed knowledge. An
 - AI workflows for control engineers
 - Public case studies with sources
 - Reusable templates and prompts
+- Agent Skills: packaged workflows AI tools can execute for engineering tasks
 - A technical glossary of control and OT terms
 
 ## What does not belong here
@@ -43,6 +44,7 @@ This repository turns that repeated work into cumulative, reviewed knowledge. An
 | [`templates/`](templates/) | Reusable engineering documents and checklists |
 | [`case-studies/`](case-studies/) | Public incidents and projects, with sources |
 | [`prompts/`](prompts/) | Reviewed prompts for engineering work |
+| [`skills/`](skills/) | Agent Skills: reusable AI workflows for control and OT engineering tasks |
 | [`glossary/`](glossary/) | Technical terms and definitions |
 | [`resources/`](resources/) | Credited links to related external repositories and resources |
 

@@ -62,6 +62,11 @@
       "id": "resources",
       "path": "resources/",
       "title": "Resources"
+    },
+    {
+      "id": "skills",
+      "path": "skills/",
+      "title": "Agent Skills"
     }
   ],
   "entries": [
@@ -210,6 +215,70 @@
       "path": "ot-cybersecurity/ot-asset-inventory.md",
       "title": "OT asset inventory",
       "section": "ot-cybersecurity",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "skill-review-control-loop",
+      "path": "skills/review-control-loop/SKILL.md",
+      "title": "Review a control loop",
+      "section": "skills",
+      "type": "agent-skill",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "skill-review-hmi-screen",
+      "path": "skills/review-hmi-screen/SKILL.md",
+      "title": "Review an HMI screen",
+      "section": "skills",
+      "type": "agent-skill",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "skill-rationalize-alarms",
+      "path": "skills/rationalize-alarms/SKILL.md",
+      "title": "Rationalize alarms",
+      "section": "skills",
+      "type": "agent-skill",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "skill-assess-ot-remote-access",
+      "path": "skills/assess-ot-remote-access/SKILL.md",
+      "title": "Assess OT remote access",
+      "section": "skills",
+      "type": "agent-skill",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "skill-plan-control-system-migration",
+      "path": "skills/plan-control-system-migration/SKILL.md",
+      "title": "Plan a control-system migration",
+      "section": "skills",
+      "type": "agent-skill",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "skill-review-fat-sat-plan",
+      "path": "skills/review-fat-sat-plan/SKILL.md",
+      "title": "Review a FAT/SAT plan",
+      "section": "skills",
+      "type": "agent-skill",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "skill-investigate-ot-incident",
+      "path": "skills/investigate-ot-incident/SKILL.md",
+      "title": "Investigate an OT incident (defensive)",
+      "section": "skills",
+      "type": "agent-skill",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "skill-write-control-narrative",
+      "path": "skills/write-control-narrative/SKILL.md",
+      "title": "Write a control narrative",
+      "section": "skills",
+      "type": "agent-skill",
       "last_reviewed": "2026-12-23"
     }
   ]
