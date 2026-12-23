@@ -18,5 +18,11 @@ Guidance must state its process and equipment scope. A rule that is safe in one 
 ## Entries
 
 - [`control-loop-dynamics.md`](control-loop-dynamics.md): dead time, lag, gain and practical PID checks
+- [`sensors-transmitters-and-measurement.md`](sensors-transmitters-and-measurement.md): measurement chain, accuracy, selection, installation and verification
+- [`sampling-filtering-and-signal-quality.md`](sampling-filtering-and-signal-quality.md): sampling, aliasing, damping and filter trade-offs
+- [`pid-tuning-and-derivative-action.md`](pid-tuning-and-derivative-action.md): tuning criteria, robustness, identification and when derivative helps or harms
+- [`control-valves-and-final-elements.md`](control-valves-and-final-elements.md): installed characteristic, stiction, dead band, positioners and field tests
+- [`advanced-regulatory-control.md`](advanced-regulatory-control.md): cascade, ratio, feedforward, override, split-range and multivariable interaction (RGA)
+- [`loop-performance-and-common-mistakes.md`](loop-performance-and-common-mistakes.md): performance metrics, oscillation detection and common configuration mistakes
 - [`management-of-change-and-bypasses.md`](management-of-change-and-bypasses.md): MOC discipline and controlled bypasses
 - [`smart-instrumentation-and-hart-diagnostics.md`](smart-instrumentation-and-hart-diagnostics.md): smart instruments, HART diagnostics and NAMUR NE 107

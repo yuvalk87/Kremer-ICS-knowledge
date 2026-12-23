@@ -37,10 +37,11 @@ Anonymize first: generic tag (for example FIC-101), no site name, no real asset 
 1. **Read the trend before the tuning.** Classify the pattern: sustained oscillation, decaying oscillation, sluggish approach, offset that never closes, output saturation, PV noise, or PV flat/stuck. State the period and amplitude if it cycles.
 2. **Check the measurement.** Noise band versus span, excessive damping hiding real dynamics, frozen or quantized PV, sensor located far from the manipulated stream (dead time). If PV noise alone explains the OP movement, the cause is measurement or derivative action, not tuning.
 3. **Check the final element.** Look for the classic stiction signature: PV sawtooth with OP ramping then jumping. Check for deadband, backlash, saturated travel (OP pinned at a limit), or a valve grossly oversized for the operating point. A sticking valve cannot be tuned away; say so explicitly.
-4. **Check configuration.** Controller action correct for the process, integral windup protection, output limits, setpoint ramping, cascade secondary in the right mode, feedforward sign. Wrong action and windup are configuration faults, not tuning faults.
-5. **Only then assess tuning.** Compare loop speed against process dead time and lag. Aggressive integral with long dead time is the most common self-inflicted oscillation. Recommend direction of change (for example reduce integral action, add PV filtering) with reasoning, not magic numbers, unless step-test data supports a calculation.
-6. **Rank causes.** For each candidate cause give: evidence from the inputs, what would disprove it, and the smallest safe test that distinguishes it (for example a small manual OP step within operations-approved limits, watching PV and valve feedback).
-7. **Decide.** If a hardware or configuration cause ranks first, the recommendation is fix that first and re-trend. Retuning is recommended only when measurement, valve and configuration pass.
+4. **Check configuration.** Controller action correct for the process, integral windup protection, output limits, setpoint ramping, cascade secondary in the right mode, feedforward sign and scaling, ratio units and limits, selector tracking. Wrong action and windup are configuration faults, not tuning faults. Run the common-mistakes checklist: PID form and units, derivative on error or unfiltered, excessive damping, square-root extraction in the wrong place, scaling mismatch between transmitter and input card.
+5. **Quantify performance before judging.** Where data allows, report PV variability, oscillation period and regularity, output travel and reversals, saturation time and time in manual or cascade. Check historian compression and sample rate can actually show the phenomenon; if not, say the data cannot support the diagnosis yet.
+6. **Only then assess tuning.** Compare loop speed against process dead time and lag, and state the tuning objective being judged: disturbance rejection, setpoint tracking, robustness across operating range, or valve movement. Aggressive integral with long dead time is the most common self-inflicted oscillation. Sanity-check integral and derivative times against observed dynamics and cycle period; wildly off-scale values indicate form, unit or hardware problems. Assess derivative explicitly: it earns its place on lag-dominant loops with clean measurement, and harms on noisy or pure-dead-time loops. Recommend direction of change (for example reduce integral action, remove derivative, reduce damping) with reasoning, not magic numbers, unless step-test data supports a calculation. Check stability at other operating points, especially low rate where gain and dead time often worsen.
+7. **Rank causes.** For each candidate cause give: evidence from the inputs, what would disprove it, and the smallest safe test that distinguishes it (for example a small manual OP step within operations-approved limits, watching PV and valve feedback).
+8. **Decide.** If a hardware or configuration cause ranks first, the recommendation is fix that first and re-trend. Retuning is recommended only when measurement, valve and configuration pass.
 
 ## Output format
 
@@ -65,6 +66,10 @@ Confidence: high / medium / low, and why
 - Excessive transmitter damping making a healthy loop look dead-time dominant.
 - Cascade secondary left in manual or local setpoint.
 - Comparing tuning numbers between controllers with different forms (ISA vs parallel) as if they were equal.
+- Derivative left on a noisy flow loop, or derivative on error causing setpoint kicks read as process upsets.
+- A loop judged from compressed historian data that hides the limit cycle being diagnosed.
+- Neighbouring-loop interaction or an upstream oscillating loop treated as this loop's tuning fault; check pairing and interaction before hardening tuning.
+- Feedforward or ratio structure silently broken (stale gain, failed wild-flow signal, unit mismatch) while the feedback loop takes the blame.
 
 ## Worked example
 
@@ -92,3 +97,9 @@ Expected output summary: pattern classified as limit cycle; ranked cause 1 valve
 - [`control-loop-dynamics.md`](../../control-systems/control-loop-dynamics.md): dead time, lag, gain and pre-tuning checks
 - [`smart-instrumentation-and-hart-diagnostics.md`](../../control-systems/smart-instrumentation-and-hart-diagnostics.md): device diagnostics that separate sensor and valve faults
 - [`historian-data-quality.md`](../../hmi-scada/historian-data-quality.md): trend data quality before trusting a diagnosis
+- [`sensors-transmitters-and-measurement.md`](../../control-systems/sensors-transmitters-and-measurement.md): measurement-chain checks
+- [`sampling-filtering-and-signal-quality.md`](../../control-systems/sampling-filtering-and-signal-quality.md): aliasing, damping and filter lag
+- [`pid-tuning-and-derivative-action.md`](../../control-systems/pid-tuning-and-derivative-action.md): tuning criteria, robustness and derivative judgement
+- [`control-valves-and-final-elements.md`](../../control-systems/control-valves-and-final-elements.md): stiction, dead band and installed characteristic
+- [`advanced-regulatory-control.md`](../../control-systems/advanced-regulatory-control.md): cascade, ratio, feedforward and interaction
+- [`loop-performance-and-common-mistakes.md`](../../control-systems/loop-performance-and-common-mistakes.md): metrics and configuration-mistake checklist

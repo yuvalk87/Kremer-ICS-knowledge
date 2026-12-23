@@ -287,6 +287,48 @@
       "section": "skills",
       "type": "agent-skill",
       "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "sensors-transmitters-and-measurement",
+      "path": "control-systems/sensors-transmitters-and-measurement.md",
+      "title": "Sensors, transmitters and process measurement",
+      "section": "control-systems",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "sampling-filtering-and-signal-quality",
+      "path": "control-systems/sampling-filtering-and-signal-quality.md",
+      "title": "Sampling, filtering and signal quality",
+      "section": "control-systems",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "pid-tuning-and-derivative-action",
+      "path": "control-systems/pid-tuning-and-derivative-action.md",
+      "title": "PID tuning criteria and derivative action",
+      "section": "control-systems",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "control-valves-and-final-elements",
+      "path": "control-systems/control-valves-and-final-elements.md",
+      "title": "Control valves and final elements",
+      "section": "control-systems",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "advanced-regulatory-control",
+      "path": "control-systems/advanced-regulatory-control.md",
+      "title": "Advanced regulatory control: cascade, ratio, feedforward and multivariable interaction",
+      "section": "control-systems",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "loop-performance-and-common-mistakes",
+      "path": "control-systems/loop-performance-and-common-mistakes.md",
+      "title": "Loop performance assessment and common configuration mistakes",
+      "section": "control-systems",
+      "last_reviewed": "2026-12-23"
     }
   ]
 }

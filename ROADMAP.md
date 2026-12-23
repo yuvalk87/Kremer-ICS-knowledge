@@ -17,6 +17,7 @@
 - [x] IEC 61511 functional safety guide
 - [x] ISA 101 HMI and ISA 18.2 alarm-management guides
 - [x] Control-loop dynamics and practical PID checks
+- [x] Process-control core set: sensors and measurement, sampling and filtering, PID tuning criteria and derivative action, control valves, advanced regulatory control (cascade/ratio/feedforward/RGA), loop performance and common mistakes
 - [x] Backup, restore and recovery guidance for OT
 - [x] Industrial communications comparison
 
