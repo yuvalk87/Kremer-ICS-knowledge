@@ -31,6 +31,7 @@
 - [x] HMI generation and review workflow (in ISA 101 and AI workflow entries)
 - [x] FAT and SAT checklist template
 - [x] HMI style guide template (hierarchy, template zones, colour, navigation, faceplates, acceptance testing)
+- [x] Alarm performance metrics and audit guide, with alarm philosophy and rationalization template
 - [x] Reviewed control-engineering prompts
 - [x] Agent Skills library: first 8 skills (loop review, HMI review, alarm rationalization, remote-access assessment, migration planning, FAT/SAT review, incident investigation, control narrative)
 - [x] Industrial-communications troubleshooting skill (layered physical/parameters/protocol/application diagnosis)

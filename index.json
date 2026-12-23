@@ -358,6 +358,20 @@
       "title": "Modbus RTU and Modbus/TCP in practice",
       "section": "industrial-communications",
       "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "alarm-performance-metrics-and-audit",
+      "path": "hmi-scada/alarm-performance-metrics-and-audit.md",
+      "title": "Alarm performance metrics, bad-actor analysis and audit",
+      "section": "hmi-scada",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "alarm-philosophy-and-rationalization-template",
+      "path": "templates/alarm-philosophy-and-rationalization.md",
+      "title": "Alarm philosophy and rationalization template",
+      "section": "templates",
+      "last_reviewed": "2026-12-23"
     }
   ]
 }

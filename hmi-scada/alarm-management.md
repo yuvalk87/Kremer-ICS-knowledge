@@ -77,7 +77,7 @@ Measure per operator position/console, against targets set in the alarm philosop
 - shelved and out-of-service alarm counts and durations;
 - percentage of time in flood conditions.
 
-Numeric targets belong in the site philosophy, informed by the standard and by operator workload assessment. Copying another site's numbers without that assessment, or reporting averages that hide flood peaks, defeats the purpose.
+Numeric targets belong in the site philosophy, informed by the standard and by operator workload assessment. Copying another site's numbers without that assessment, or reporting averages that hide flood peaks, defeats the purpose. Commonly cited starting points are about one annunciated alarm per 10 minutes per operator position in steady operation, flood defined above ten alarms in ten minutes with time in flood below about one percent, zero chattering or fleeting alarms, fewer than five stale alarms, and a top-ten contribution of only a few percent. Measurement method, bad-actor diagnosis and audit are detailed in [`alarm-performance-metrics-and-audit.md`](alarm-performance-metrics-and-audit.md); a fill-in philosophy and rationalization record is in [`../templates/alarm-philosophy-and-rationalization.md`](../templates/alarm-philosophy-and-rationalization.md).
 
 ## Practical guidance
 
@@ -128,3 +128,5 @@ Numeric targets belong in the site philosophy, informed by the standard and by o
 - International Society of Automation (ISA), ISA-TR18.2.2-2016, *Alarm Identification and Rationalization*. https://www.isa.org/standard/isa-tr18-2-2
 - American National Standards Institute (ANSI), "ANSI/ISA 18.2-2016, Alarm Systems for the Process Industries". https://blog.ansi.org/ansi/ansi-isa-18-2-alarm-systems-process-industries/
 - International Society of Automation (ISA), "ANSI Project Initiation" (status of ISA-18.2 adoption work). https://www.isa.org/standards/standards-news/ansi-project-initiation
+- Engineering Equipment and Materials Users Association (EEMUA), Publication 191, *Alarm Systems: A Guide to Design, Management and Procurement* (benchmarks as commonly cited in public summaries).
+- General alarm-management literature, including Hollifield and Habibi, *Alarm Management: A Comprehensive Guide* (ISA), used for topic identification only; principles rewritten and cross-checked against the sources above.

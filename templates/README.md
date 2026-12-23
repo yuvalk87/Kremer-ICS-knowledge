@@ -7,6 +7,7 @@ Reusable templates for consistent, reviewable knowledge.
 - [`checklist.md`](checklist.md): an engineering review or field checklist
 - [`fat-sat-checklist.md`](fat-sat-checklist.md): factory and site acceptance test checklist with punch list
 - [`hmi-style-guide.md`](hmi-style-guide.md): fill-in HMI style guide: hierarchy, template zones, colour meanings, navigation, faceplates, performance and acceptance testing
+- [`alarm-philosophy-and-rationalization.md`](alarm-philosophy-and-rationalization.md): fill-in alarm philosophy, priority matrix, performance targets and per-alarm rationalization record
 - [`skill/SKILL.md`](skill/SKILL.md): template for a new Agent Skill in [`skills/`](../skills/)
 
 Copy a template into the relevant section and replace every placeholder. Do not leave invented examples in a submitted entry.
