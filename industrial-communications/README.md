@@ -14,3 +14,7 @@ References for fieldbus, industrial Ethernet and control-system protocols.
 - TCP/IP design for control networks
 
 Entries should distinguish protocol facts from vendor-specific implementation guidance.
+
+## Entries
+
+- [`protocol-comparison.md`](protocol-comparison.md): PROFIBUS, PROFINET, Modbus, EtherNet/IP, OPC UA and HART compared

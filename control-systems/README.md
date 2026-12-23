@@ -14,3 +14,7 @@ Engineering knowledge for instrumentation, control loops, process control and co
 - Troubleshooting methods
 
 Guidance must state its process and equipment scope. A rule that is safe in one plant may be unsafe in another.
+
+## Entries
+
+- [`control-loop-dynamics.md`](control-loop-dynamics.md): dead time, lag, gain and practical PID checks

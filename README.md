@@ -44,6 +44,7 @@ This repository turns that repeated work into cumulative, reviewed knowledge. An
 | [`case-studies/`](case-studies/) | Public incidents and projects, with sources |
 | [`prompts/`](prompts/) | Reviewed prompts for engineering work |
 | [`glossary/`](glossary/) | English and Hebrew technical terms |
+| [`resources/`](resources/) | Credited links to related external repositories and resources |
 
 ## Quality rule
 

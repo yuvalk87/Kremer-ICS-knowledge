@@ -16,3 +16,8 @@ How AI changes engineering work and industrial operations.
 - Model limits, validation, safety and cybersecurity
 
 AI may propose. A qualified engineer defines the boundaries, reviews the result and remains accountable.
+
+## Entries
+
+- [`ai-workflow-for-control-engineers.md`](ai-workflow-for-control-engineers.md): AI from design to testing, with engineer accountability
+- [`control-system-migration-with-ai.md`](control-system-migration-with-ai.md): logic mapping and equivalence testing during migration

@@ -6,24 +6,24 @@
 - [x] Contribution and quality rules
 - [x] AI-agent instructions
 - [x] Entry, case-study and checklist templates
-- [ ] First reviewed standards entries
-- [ ] English and Hebrew glossary seed
+- [x] First reviewed standards entries
+- [x] English and Hebrew glossary seed
 
 ## Phase 2: Core knowledge
 
-- [ ] IEC 62443 practical guide
+- [x] IEC 62443 practical guide
 - [ ] ISA 5.1 documentation and tagging guide
-- [ ] ISA 101 HMI and ISA 18.2 alarm-management guides
-- [ ] Control-loop dynamics and tuning checklist
-- [ ] Backup, restore and recovery checklist for OT
-- [ ] Industrial communications comparison
+- [x] ISA 101 HMI and ISA 18.2 alarm-management guides
+- [x] Control-loop dynamics and practical PID checks
+- [x] Backup, restore and recovery guidance for OT
+- [x] Industrial communications comparison
 
 ## Phase 3: Engineering workflows
 
-- [ ] AI-assisted control-system design workflow
+- [x] AI-assisted control-system design workflow
 - [ ] AI-assisted code generation and review workflow
-- [ ] Control-system migration workflow
-- [ ] HMI generation and review workflow
+- [x] Control-system migration workflow with AI
+- [x] HMI generation and review workflow (in ISA 101 and AI workflow entries)
 - [ ] FAT and SAT templates
 
 ## Phase 4: Community

@@ -1,1 +1,147 @@
-{"agent_instructions":"AGENTS.md","contribution_rules":"CONTRIBUTING.md","description":"Curated knowledge base for control systems, OT and industrial cybersecurity.","languages":["en","he"],"maintainer":"Kremer ICS Academy","name":"Kremer ICS Knowledge","sections":[{"id":"standards","path":"standards/","title":"Standards"},{"id":"control-systems","path":"control-systems/","title":"Control systems"},{"id":"ot-cybersecurity","path":"ot-cybersecurity/","title":"OT cybersecurity"},{"id":"industrial-communications","path":"industrial-communications/","title":"Industrial communications"},{"id":"hmi-scada","path":"hmi-scada/","title":"HMI and SCADA"},{"id":"ai-for-engineers","path":"ai-for-engineers/","title":"AI for control engineers"},{"id":"templates","path":"templates/","title":"Templates"},{"id":"case-studies","path":"case-studies/","title":"Case studies"},{"id":"prompts","path":"prompts/","title":"Prompts"},{"id":"glossary","path":"glossary/","title":"Glossary"}]}
+{
+  "agent_instructions": "AGENTS.md",
+  "contribution_rules": "CONTRIBUTING.md",
+  "description": "Curated knowledge base for control systems, OT and industrial cybersecurity.",
+  "languages": [
+    "en",
+    "he"
+  ],
+  "maintainer": "Kremer ICS Academy",
+  "name": "Kremer ICS Knowledge",
+  "sections": [
+    {
+      "id": "standards",
+      "path": "standards/",
+      "title": "Standards"
+    },
+    {
+      "id": "control-systems",
+      "path": "control-systems/",
+      "title": "Control systems"
+    },
+    {
+      "id": "ot-cybersecurity",
+      "path": "ot-cybersecurity/",
+      "title": "OT cybersecurity"
+    },
+    {
+      "id": "industrial-communications",
+      "path": "industrial-communications/",
+      "title": "Industrial communications"
+    },
+    {
+      "id": "hmi-scada",
+      "path": "hmi-scada/",
+      "title": "HMI and SCADA"
+    },
+    {
+      "id": "ai-for-engineers",
+      "path": "ai-for-engineers/",
+      "title": "AI for control engineers"
+    },
+    {
+      "id": "templates",
+      "path": "templates/",
+      "title": "Templates"
+    },
+    {
+      "id": "case-studies",
+      "path": "case-studies/",
+      "title": "Case studies"
+    },
+    {
+      "id": "prompts",
+      "path": "prompts/",
+      "title": "Prompts"
+    },
+    {
+      "id": "glossary",
+      "path": "glossary/",
+      "title": "Glossary"
+    },
+    {
+      "id": "resources",
+      "path": "resources/",
+      "title": "Resources"
+    }
+  ],
+  "entries": [
+    {
+      "id": "iec-62443",
+      "path": "standards/iec-62443.md",
+      "title": "IEC 62443 in practice",
+      "section": "standards",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "control-loop-dynamics",
+      "path": "control-systems/control-loop-dynamics.md",
+      "title": "Control-loop dynamics",
+      "section": "control-systems",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "remote-access-and-vendors",
+      "path": "ot-cybersecurity/remote-access-and-vendors.md",
+      "title": "Remote access and vendors",
+      "section": "ot-cybersecurity",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "backup-restore-recovery",
+      "path": "ot-cybersecurity/backup-restore-recovery.md",
+      "title": "Backup, restore and recovery",
+      "section": "ot-cybersecurity",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "protocol-comparison",
+      "path": "industrial-communications/protocol-comparison.md",
+      "title": "Industrial protocol comparison",
+      "section": "industrial-communications",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "isa-101-hmi-design",
+      "path": "hmi-scada/isa-101-hmi-design.md",
+      "title": "ISA 101 HMI design",
+      "section": "hmi-scada",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "alarm-management",
+      "path": "hmi-scada/alarm-management.md",
+      "title": "Alarm management",
+      "section": "hmi-scada",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "ai-workflow-for-control-engineers",
+      "path": "ai-for-engineers/ai-workflow-for-control-engineers.md",
+      "title": "AI workflow for control engineers",
+      "section": "ai-for-engineers",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "control-system-migration-with-ai",
+      "path": "ai-for-engineers/control-system-migration-with-ai.md",
+      "title": "Control-system migration with AI",
+      "section": "ai-for-engineers",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "yokogawa-eneos-ai-control",
+      "path": "case-studies/yokogawa-eneos-ai-control.md",
+      "title": "Yokogawa and ENEOS AI control case study",
+      "section": "case-studies",
+      "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "external-repositories",
+      "path": "resources/external-repositories.md",
+      "title": "External repositories",
+      "section": "resources",
+      "last_reviewed": "2026-12-23"
+    }
+  ]
+}

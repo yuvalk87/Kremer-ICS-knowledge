@@ -15,3 +15,8 @@ Defensive knowledge for industrial automation and control systems.
 - AI in OT attack and defense
 
 This section is defensive. Do not add exploit instructions, real site details or information that would help attack an industrial system.
+
+## Entries
+
+- [`remote-access-and-vendors.md`](remote-access-and-vendors.md): named, time-bound and logged remote access
+- [`backup-restore-recovery.md`](backup-restore-recovery.md): backups that have actually been restored in a drill

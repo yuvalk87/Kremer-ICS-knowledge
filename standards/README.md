@@ -14,3 +14,7 @@ Practical explanations of standards used in control systems and OT. Entries expl
 - ISA 106: procedure automation
 
 Each entry must identify the standard edition it discusses and link to the publisher or another authoritative source.
+
+## Entries
+
+- [`iec-62443.md`](iec-62443.md): IEC 62443 zones, conduits and security levels in practice
