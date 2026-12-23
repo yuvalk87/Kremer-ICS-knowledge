@@ -204,6 +204,13 @@
       "last_reviewed": "2026-12-23"
     },
     {
+      "id": "hmi-style-guide-template",
+      "path": "templates/hmi-style-guide.md",
+      "title": "HMI style guide template",
+      "section": "templates",
+      "last_reviewed": "2026-12-23"
+    },
+    {
       "id": "control-engineering-prompts",
       "path": "prompts/control-engineering-prompts.md",
       "title": "Control engineering prompts",

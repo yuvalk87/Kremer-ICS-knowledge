@@ -29,30 +29,36 @@ Mandatory:
 
 Desirable: the site HMI style guide or color conventions, navigation structure, whether values show engineering units, ranges and alarm limits, and how the screen behaves when data quality is bad.
 
+If no site style guide exists, say so in the output and review against ISA-101 principles only, marking every finding that depends on a site decision (exact colours, template zones, text sizes) as "needs site decision" instead of inventing a convention. Recommend creating the guide from [`templates/hmi-style-guide.md`](../../templates/hmi-style-guide.md) and list the specific decisions the review could not settle without it: colour meanings, alarm presentation states, template zones, faceplate contents, navigation budget.
+
 Anonymize: generic equipment names, no site identifiers, no real tag lists.
 
 ## Workflow
 
-1. **Purpose test.** State the operator task in one sentence. Flag every element that does not serve it. Overview screens that show detail-level data fail here.
-2. **Abnormal-state test.** Simulate mentally: a key value drifts high, a pump trips, a sensor fails. Is each state visible at a glance, without reading numbers? If abnormal looks like normal, that is a critical finding.
-3. **Color discipline.** Color must mean something. Check: saturated color reserved for abnormal/alarm states, normal state quiet (grays, muted tones), no decorative color competing with alarm color, consistent meaning of red/yellow/green across the screen. A screen where everything is colorful has no alarm color left.
-4. **Data presentation.** Values with units, sensible precision (not 6 decimal places), ranges or bar indicators where the operator judges "how close to the limit", trend context for key variables, data-quality indication that cannot be mistaken for a real value.
-5. **Navigation and consistency.** Can the operator reach related detail and return in one or two actions? Same equipment drawn the same way everywhere? Titles, tag naming and layout consistent with the rest of the system?
-6. **Interaction safety.** Setpoint and output entry shows limits and current value, requires confirmation for consequential actions, and makes manual/auto state obvious. Flag any control that can be actuated by a stray click without feedback.
-7. **Rank findings.** Severity: critical (abnormal state can be missed or wrong action invited), major (slows diagnosis or invites error), minor (consistency and polish). Each finding gets evidence from the screen and a concrete fix.
+1. **Purpose and level test.** State the operator task in one sentence and the display level (1 overview, 2 unit, 3 detail, 4 support). Flag every element that does not serve the task, and check the level refusals: routine control on a Level 1 overview, tuning/diagnostic dumps on Level 2, operators forced to live on Level 3 to run the unit, or an operating-critical condition visible only at Level 4. Each is a major finding; control without unit context on Level 1 is critical.
+2. **Template test.** Check the standard zones: header (title, area, user/access, time, system health), alarm zone always visible, navigation in its fixed place with current location marked, process content on a consistent grid, status/footer with communications and data-quality state. A popup or faceplate that can cover the alarm zone or the equipment it controls is a major finding. Zones that move between screens fail consistency.
+3. **Abnormal-state test.** Simulate mentally: a key value drifts high, a pump trips, a sensor fails, an alarm flood arrives. Is each state visible at a glance, without reading numbers? If abnormal looks like normal, that is a critical finding. Check degraded data separately: bad quality, frozen, substituted and communication-failed values must look different from live values.
+4. **Color and alarm-coding discipline.** Color must mean something. Check: saturated color reserved for abnormal/alarm states, neutral background, normal state quiet, no decorative color competing with alarm color, consistent meaning across screens. Then check redundant coding: every alarm state recognisable by color **and** shape/symbol **and** text, so it survives color-vision deficiency. Unacknowledged alarms attract attention; acknowledged-but-active alarms stay visibly abnormal, never normal-looking. Shelved, suppressed and out-of-service states are visibly marked, not absent. Alarm indication appears at the equipment on the acting display, not only in a banner or list. Missing redundant coding or alarm-only-in-list is major; acknowledged alarm that looks normal is critical.
+5. **Data, text and trend presentation.** Values with units, sensible precision (not 6 decimal places), ranges or deviation indication where the operator judges "how close to the limit", embedded trend context with sane default span/scale for key variables, defined text styles legible at real viewing distance, one name per equipment item. Auto-scaled trends that hide deviation size are a major finding.
+6. **Faceplate and object consistency.** Same equipment type, same faceplate layout and behaviour everywhere; faceplate shows mode, state, values with limits, active alarms, authorised controls, and permissives/interlocks with the reason a command is unavailable. Hand-drawn one-off graphics for standard equipment, or a faceplate missing interlock reasons, are major findings.
+7. **Navigation paths.** Test four paths: hierarchy (overview to unit to detail and back), alarm (banner/list entry directly to the equipment in context), equipment (select to faceplate/detail without losing context), lateral (sibling/upstream/downstream without returning to overview). Every path reversible in one obvious action. Count actions from alarm to first-action display; a dead end or a path over the site budget (or over two actions when no budget exists) is major.
+8. **Interaction safety and performance.** Setpoint and output entry shows limits and current value, requires confirmation for consequential actions, and makes manual/auto state obvious. Flag any control actuated by a stray click without feedback, and any emergency action locked behind an access level operators do not hold. Ask how display call-up, refresh and alarm delay perform on installed hardware under load; unmeasured performance is a missing input, visible lag or stale values presented as live are major.
+9. **Rank findings.** Severity: critical (abnormal state can be missed, acknowledged alarm looks normal, wrong action invited, control without context), major (slows diagnosis, breaks template/navigation/faceplate consistency, missing redundant coding, invites error), minor (consistency and polish). Each finding gets evidence from the screen and a concrete fix. Findings that depend on an absent site style guide are marked "needs site decision", not silently assumed.
 
 ## Output format
 
 ```text
 HMI review: <screen name/level, operator task>
+Style guide basis: <site guide name/version, or "none: ISA-101 principles only">
 Verdict: fit for operations / fit after fixes / not fit
 Findings:
   [critical] <finding> - evidence: ... - fix: ...
   [major] ...
   [minor] ...
+  [needs site decision] <finding that cannot be settled without the site style guide>
 What works: <elements to keep>
-Missing inputs: <style guide, alarm list, behavior on bad data>
-Human verification needed: <operator walkthrough, abnormal-state simulation>
+Missing inputs: <style guide, alarm list, behavior on bad data, performance measurements>
+Human verification needed: <operator task walkthrough, upset simulation, alarm-to-action timing>
 ```
 
 ## Common failure modes this skill must catch
@@ -63,6 +69,12 @@ Human verification needed: <operator walkthrough, abnormal-state simulation>
 - Values with false precision and no indication of limits or data quality.
 - Popups that cover the alarm banner or the equipment they control.
 - Inconsistent color meaning between screens of the same system.
+- Alarm meaning carried by color alone, invisible to a color-blind operator or in a printed screenshot.
+- Acknowledged-but-active alarms rendered like normal state, so the upset disappears when acknowledged.
+- Alarms visible only in the alarm list, forcing tag-name translation during an upset.
+- Routine control offered on a Level 1 overview, inviting action without unit context.
+- Faceplates without permissive/interlock reasons, so a refused command is undiagnosable.
+- Navigation dead ends, or alarm-to-equipment paths that reset the operator's place.
 
 ## Worked example
 
@@ -77,6 +89,9 @@ Expected output summary: verdict not fit; critical finding: red/green used as no
 - [ ] Fixes are concrete changes, not "improve clarity"
 - [ ] Severity reflects operational risk, not aesthetics
 - [ ] AI-generated screens were held to the same criteria as vendor screens
+- [ ] Level refusals, template zones and all four navigation paths were checked
+- [ ] Alarm coding is redundant (color + shape + text) and present at the equipment
+- [ ] Findings depending on a missing site style guide are marked "needs site decision"
 
 ## Safety boundaries and escalation
 
@@ -89,3 +104,5 @@ Expected output summary: verdict not fit; critical finding: red/green used as no
 - [`isa-101-hmi-design.md`](../../hmi-scada/isa-101-hmi-design.md): hierarchy, color discipline and AI-generated HMI limits
 - [`alarm-management.md`](../../hmi-scada/alarm-management.md): how screen design and alarm design interact
 - [`ai-workflow-for-control-engineers.md`](../../ai-for-engineers/ai-workflow-for-control-engineers.md): reviewing AI output before it reaches operations
+- [`hmi-style-guide.md`](../../templates/hmi-style-guide.md): fill-in template when the site has no style guide to review against
+- Rockwell Automation, *Process HMI Style Guide*, publication PROCES-WP023A-EN-P, May 2019: vendor starting point for template, hierarchy and faceplate practice, aligned with ISA-101; obtain the current edition from Rockwell Automation
