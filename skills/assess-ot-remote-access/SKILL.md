@@ -34,7 +34,7 @@ Never request real IP addresses, credentials, firewall rulesets with addresses, 
 
 ## Workflow
 
-1. **Draw the path in words.** Entry point, conduit crossings, landing zone, target. If the path lands directly in a control zone from outside, that is the headline finding.
+1. **Draw the path in words.** Entry point, conduit crossings, landing zone, target. Place each hop on the Purdue level model (see [`purdue-model-ics-architecture-and-risk.md`](../../ot-cybersecurity/purdue-model-ics-architecture-and-risk.md)): a session should terminate in the industrial DMZ (Level 3.5) and reach only named Level 3 or below targets from there; any hop that skips levels — business or internet directly to Levels 0-2 — is the headline finding, as is a lab, cloud connector or vendor modem that bypasses the IDMZ.
 2. **Identity test.** Named person, unique account, MFA, site-approved enrollment. Shared vendor accounts fail. Ask how access ends when a person leaves the vendor.
 3. **Authorization test.** Who at the site approves a session, is approval per session or permanent, and can the site terminate a live session? Always-on vendor VPN with no site switch is a critical gap.
 4. **Least-reach test.** From the landing point, what else is reachable besides the intended target? Flat reachability into the control network converts one vendor compromise into a plant compromise.
@@ -94,3 +94,4 @@ Expected output summary: verdict refuse until remediated; critical gaps: shared 
 - [`remote-access-and-vendors.md`](../../ot-cybersecurity/remote-access-and-vendors.md): single controlled door, jump host, identity and session discipline
 - [`iec-62443.md`](../../standards/iec-62443.md): zones, conduits and security levels
 - [`ot-asset-inventory.md`](../../ot-cybersecurity/ot-asset-inventory.md): knowing what a session can reach starts with inventory
+- [`purdue-model-ics-architecture-and-risk.md`](../../ot-cybersecurity/purdue-model-ics-architecture-and-risk.md): Purdue levels, IDMZ termination and adjacent-level conduit rules

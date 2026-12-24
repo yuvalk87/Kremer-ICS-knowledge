@@ -34,7 +34,7 @@ Anonymize: no site name, no real tag database, no program files with plant logic
 
 ## Workflow
 
-1. **Inventory before design.** List controllers, I/O by type, networks, workstations, software versions, licenses, and every interface to other systems. Mark what is undocumented. The inventory defines the project; estimates before inventory are guesses and must be labeled as such.
+1. **Inventory before design.** List controllers, I/O by type, networks, workstations, software versions, licenses, and every interface to other systems. Inventory the software model too (see [`iec-61131-3-plc-programming-and-iec-61499.md`](../../standards/iec-61131-3-plc-programming-and-iec-61499.md)): languages in use per function — including instruction list and vendor extensions, which are migration debt — POU/library structure, task priorities and cycle-time budgets, and every operating mode and state with its restart behaviour. Mark what is undocumented. The inventory defines the project; estimates before inventory are guesses and must be labeled as such.
 2. **Capture behavior, not just code.** Extract the functional specification from the old system: control narratives, interlock and permissive logic, sequences, alarm settings, HMI behavior operators depend on. Interview operators and maintenance; their workarounds are requirements in disguise.
 3. **Map, then convert.** Build a mapping table: old block/function -> target equivalent -> differences in behavior (timing, scan, failure modes, math). AI can draft mappings and translations, but every row needs engineer review, and differences need explicit decisions, not silent acceptance.
 4. **Design the target to current standards.** Tagging per ISA 5.1, HMI per ISA 101, alarms rationalized per ISA 18.2, network zones and conduits per IEC 62443. Migration is the cheapest moment to fix accumulated disorder; decide deliberately what is replicated as-is and what is improved, because improvement expands testing scope.
@@ -65,6 +65,8 @@ Estimate basis: <what the estimate rests on, what would change it>
 - Alarm database copied wholesale, importing years of nuisance alarms.
 - No rollback plan because "we will make it work", inside a fixed shutdown window.
 - Old system left connected after cutover as an unmanaged back door.
+- Mode handling copied without re-entry design: blocks disabled by a scheduler keep frozen state and fight the real process after a stop or restart.
+- Legacy instruction-list or vendor-extension code discovered late, with no rewrite-and-retest budget (instruction list is not in the IEC 61131-3:2025 language suite).
 
 ## Worked example
 
@@ -93,3 +95,4 @@ Expected output summary: inventory phase flags drawings as unreliable, so field 
 - [`ai-workflow-for-control-engineers.md`](../../ai-for-engineers/ai-workflow-for-control-engineers.md): where AI helps and where engineer responsibility remains
 - [`fat-sat-checklist.md`](../../templates/fat-sat-checklist.md): acceptance testing structure for the new system
 - [`iec-62443.md`](../../standards/iec-62443.md): designing the target network in zones and conduits
+- [`iec-61131-3-plc-programming-and-iec-61499.md`](../../standards/iec-61131-3-plc-programming-and-iec-61499.md): POUs, languages by edition, safety restrictions, operating modes and IEC 61499

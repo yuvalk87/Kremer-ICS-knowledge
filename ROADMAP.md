@@ -23,6 +23,8 @@
 - [x] Physical layer and network design: RS-232/RS-485, Ethernet copper and fibre, addressing, managed switches, serial migration
 - [x] Stuxnet defensive-lessons case study from public sources
 - [x] OT security program priorities: response readiness, defensible architecture, monitoring, secure access, cloud and AI boundaries
+- [x] Purdue model, ICS architecture and risk by layer: levels 0-5, IDMZ, AIC priorities, transition risk and conduit rules
+- [x] IEC 61131-3 PLC programming (2025 edition), PLCopen safety restrictions and IEC 61499 event-driven function blocks
 
 ## Phase 3: Engineering workflows
 

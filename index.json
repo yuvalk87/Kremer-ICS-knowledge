@@ -379,6 +379,20 @@
       "title": "OT security program priorities",
       "section": "ot-cybersecurity",
       "last_reviewed": "2026-12-23"
+    },
+    {
+      "id": "purdue-model-ics-architecture-and-risk",
+      "path": "ot-cybersecurity/purdue-model-ics-architecture-and-risk.md",
+      "title": "Purdue model, ICS architecture and risk by layer",
+      "section": "ot-cybersecurity",
+      "last_reviewed": "2026-12-24"
+    },
+    {
+      "id": "iec-61131-3-plc-programming-and-iec-61499",
+      "path": "standards/iec-61131-3-plc-programming-and-iec-61499.md",
+      "title": "IEC 61131-3 PLC programming, PLCopen safety and IEC 61499",
+      "section": "standards",
+      "last_reviewed": "2026-12-24"
     }
   ]
 }
