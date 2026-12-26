@@ -10,6 +10,7 @@ Engineering knowledge for instrumentation, control loops, process control and co
 - Changes, bypasses and management of change
 - Documentation, tagging and drawings
 - Obsolescence, migration and modernization
+- Investment and business case for control-system modernization
 - Factory acceptance tests and site acceptance tests
 - Troubleshooting methods
 
@@ -26,3 +27,4 @@ Guidance must state its process and equipment scope. A rule that is safe in one 
 - [`loop-performance-and-common-mistakes.md`](loop-performance-and-common-mistakes.md): performance metrics, oscillation detection and common configuration mistakes
 - [`management-of-change-and-bypasses.md`](management-of-change-and-bypasses.md): MOC discipline and controlled bypasses
 - [`smart-instrumentation-and-hart-diagnostics.md`](smart-instrumentation-and-hart-diagnostics.md): smart instruments, HART diagnostics and NAMUR NE 107
+- [`control-system-investment-business-case.md`](control-system-investment-business-case.md): baselines, benefit and lifecycle-cost registers, NPV, payback, sensitivity and non-monetized safety, compliance and cyber effects

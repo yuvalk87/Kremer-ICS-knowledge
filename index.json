@@ -393,6 +393,20 @@
       "title": "IEC 61131-3 PLC programming, PLCopen safety and IEC 61499",
       "section": "standards",
       "last_reviewed": "2026-12-24"
+    },
+    {
+      "id": "control-system-investment-business-case",
+      "path": "control-systems/control-system-investment-business-case.md",
+      "title": "Building the business case for control-system investment and modernization",
+      "section": "control-systems",
+      "last_reviewed": "2026-12-26"
+    },
+    {
+      "id": "control-investment-business-case-template",
+      "path": "templates/control-investment-business-case.md",
+      "title": "Control-system investment business case template",
+      "section": "templates",
+      "last_reviewed": "2026-12-26"
     }
   ]
 }
