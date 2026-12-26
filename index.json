@@ -407,6 +407,14 @@
       "title": "Control-system investment business case template",
       "section": "templates",
       "last_reviewed": "2026-12-26"
+    },
+    {
+      "id": "skill-build-control-investment-case",
+      "path": "skills/build-control-investment-case/SKILL.md",
+      "title": "Build a control-system investment case",
+      "section": "skills",
+      "type": "agent-skill",
+      "last_reviewed": "2026-12-26"
     }
   ]
 }

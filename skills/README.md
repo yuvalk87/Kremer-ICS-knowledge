@@ -42,6 +42,7 @@ Skill names are lowercase with hyphens, verb-first where possible, and describe 
 | [`investigate-ot-incident`](investigate-ot-incident/SKILL.md) | Suspected OT cyber incident or unexplained system behavior | Defensive incident timeline, containment and recovery record |
 | [`write-control-narrative`](write-control-narrative/SKILL.md) | Writing a control philosophy or functional description | Structured control narrative ready for engineering review |
 | [`troubleshoot-industrial-communications`](troubleshoot-industrial-communications/SKILL.md) | Devices drop offline, data freezes, serial or Ethernet link intermittent | Layered fault report: physical, parameters, protocol, application, with ranked causes |
+| [`build-control-investment-case`](build-control-investment-case/SKILL.md) | Justifying a control-system upgrade or modernization, or challenging a vendor ROI claim | Auditable business case: alternatives, baselined benefits, lifecycle costs, NPV/LCC/payback, sensitivity and conditions |
 
 ## Quality rules
 
