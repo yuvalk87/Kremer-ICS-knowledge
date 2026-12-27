@@ -29,7 +29,7 @@
 ## Phase 3: Engineering workflows
 
 - [x] AI-assisted control-system design workflow
-- [ ] AI-assisted code generation and review workflow
+- [x] AI-assisted code generation and review workflow (specification-first generation, PLCopen rule families, semantic failure-state review)
 - [x] Control-system migration workflow with AI
 - [x] HMI generation and review workflow (in ISA 101 and AI workflow entries)
 - [x] FAT and SAT checklist template
@@ -38,7 +38,8 @@
 - [x] Reviewed control-engineering prompts
 - [x] Agent Skills library: first 8 skills (loop review, HMI review, alarm rationalization, remote-access assessment, migration planning, FAT/SAT review, incident investigation, control narrative)
 - [x] Industrial-communications troubleshooting skill (layered physical/parameters/protocol/application diagnosis)
-- [ ] More skills: code review, historian analysis, obsolescence assessment
+- [x] Code-review skill (`review-control-code`): specification trace, PLCopen subset, semantic checks, verdict and proving tests
+- [ ] More skills: historian analysis, obsolescence assessment
 
 ## Phase 4: Community
 

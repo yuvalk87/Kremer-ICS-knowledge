@@ -415,6 +415,21 @@
       "section": "skills",
       "type": "agent-skill",
       "last_reviewed": "2026-12-26"
+    },
+    {
+      "id": "ai-assisted-code-generation-and-review",
+      "path": "ai-for-engineers/ai-assisted-code-generation-and-review.md",
+      "title": "AI-assisted code generation and review for control systems",
+      "section": "ai-for-engineers",
+      "last_reviewed": "2026-12-27"
+    },
+    {
+      "id": "skill-review-control-code",
+      "path": "skills/review-control-code/SKILL.md",
+      "title": "Review control code",
+      "section": "skills",
+      "type": "agent-skill",
+      "last_reviewed": "2026-12-27"
     }
   ]
 }
