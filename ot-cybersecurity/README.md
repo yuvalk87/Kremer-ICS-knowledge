@@ -23,3 +23,4 @@ This section is defensive. Do not add exploit instructions, real site details or
 - [`ot-asset-inventory.md`](ot-asset-inventory.md): OT asset inventory as the foundation of defense
 - [`ot-security-program-priorities.md`](ot-security-program-priorities.md): response readiness, defensible architecture, ICS monitoring, secure access and risk-based vulnerability work
 - [`purdue-model-ics-architecture-and-risk.md`](purdue-model-ics-architecture-and-risk.md): Purdue levels 0-5 and the IDMZ, AIC priorities, risk by layer and transition, adjacent-level conduit rules
+- [`agentic-ai-attacks-on-ot.md`](agentic-ai-attacks-on-ot.md): agentic AI attackers, documented cases, behavioral detection signals and the controls that still work
