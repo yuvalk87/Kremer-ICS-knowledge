@@ -437,6 +437,41 @@
    "title": "Agentic AI attacks on OT",
    "section": "ot-cybersecurity",
    "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "opc-ua-security-in-practice",
+   "path": "industrial-communications/opc-ua-security-in-practice.md",
+   "title": "OPC UA security in practice",
+   "section": "industrial-communications",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "profinet-design-diagnostics-and-security",
+   "path": "industrial-communications/profinet-design-diagnostics-and-security.md",
+   "title": "PROFINET design, diagnostics and security",
+   "section": "industrial-communications",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "colonial-pipeline-ransomware-lessons",
+   "path": "case-studies/colonial-pipeline-ransomware-lessons.md",
+   "title": "Colonial Pipeline ransomware: defensive lessons",
+   "section": "case-studies",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "pipedream-incontroller-defensive-lessons",
+   "path": "case-studies/pipedream-incontroller-defensive-lessons.md",
+   "title": "PIPEDREAM / INCONTROLLER: defensive lessons",
+   "section": "case-studies",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "secure-integration-of-ai-in-ot",
+   "path": "ai-for-engineers/secure-integration-of-ai-in-ot.md",
+   "title": "Secure integration of AI in OT",
+   "section": "ai-for-engineers",
+   "last_reviewed": "2026-12-31"
   }
  ]
 }

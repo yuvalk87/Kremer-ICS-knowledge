@@ -8,3 +8,5 @@ Use [`../templates/case-study.md`](../templates/case-study.md). Every factual cl
 
 - [`yokogawa-eneos-ai-control.md`](yokogawa-eneos-ai-control.md): autonomous AI control of a distillation column, company-reported results
 - [`stuxnet-defensive-lessons.md`](stuxnet-defensive-lessons.md): removable media, engineering-station trust, deceived displays and logic verification, from public sources
+- [`colonial-pipeline-ransomware-lessons.md`](colonial-pipeline-ransomware-lessons.md): IT ransomware, precautionary OT shutdown, remote access and degraded operation
+- [`pipedream-incontroller-defensive-lessons.md`](pipedream-incontroller-defensive-lessons.md): multi-vendor controller toolkit disclosed before use, reachability and change control

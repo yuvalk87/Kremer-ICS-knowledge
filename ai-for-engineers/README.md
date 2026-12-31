@@ -22,3 +22,4 @@ AI may propose. A qualified engineer defines the boundaries, reviews the result 
 - [`ai-workflow-for-control-engineers.md`](ai-workflow-for-control-engineers.md): AI from design to testing, with engineer accountability
 - [`control-system-migration-with-ai.md`](control-system-migration-with-ai.md): logic mapping and equivalence testing during migration
 - [`ai-assisted-code-generation-and-review.md`](ai-assisted-code-generation-and-review.md): specification-first AI code generation, PLCopen rule review and semantic failure-state checks
+- [`secure-integration-of-ai-in-ot.md`](secure-integration-of-ai-in-ot.md): authority classes, data risk, governance, testing, drift monitoring and kill switch

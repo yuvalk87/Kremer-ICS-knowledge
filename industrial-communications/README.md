@@ -20,3 +20,5 @@ Entries should distinguish protocol facts from vendor-specific implementation gu
 - [`protocol-comparison.md`](protocol-comparison.md): PROFIBUS, PROFINET, Modbus, EtherNet/IP, OPC UA and HART compared
 - [`physical-layer-and-network-design.md`](physical-layer-and-network-design.md): RS-232, RS-485, Ethernet copper and fibre, addressing, managed switches and serial-to-Ethernet migration
 - [`modbus-rtu-and-tcp.md`](modbus-rtu-and-tcp.md): data model, addressing offsets, byte and word order, polling timing, exceptions and security limits
+- [`opc-ua-security-in-practice.md`](opc-ua-security-in-practice.md): application, user and transport security, certificates, discovery and authorization
+- [`profinet-design-diagnostics-and-security.md`](profinet-design-diagnostics-and-security.md): device identity, conformance classes, topology, diagnostics, PROFIsafe and security boundary
