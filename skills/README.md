@@ -44,6 +44,8 @@ Skill names are lowercase with hyphens, verb-first where possible, and describe 
 | [`troubleshoot-industrial-communications`](troubleshoot-industrial-communications/SKILL.md) | Devices drop offline, data freezes, serial or Ethernet link intermittent | Layered fault report: physical, parameters, protocol, application, with ranked causes |
 | [`review-control-code`](review-control-code/SKILL.md) | Reviewing PLC/DCS code, including AI-generated code, before FAT or download | Findings report with severity, evidence, verdict and proving tests |
 | [`build-control-investment-case`](build-control-investment-case/SKILL.md) | Justifying a control-system upgrade or modernization, or challenging a vendor ROI claim | Auditable business case: alternatives, baselined benefits, lifecycle costs, NPV/LCC/payback, sensitivity and conditions |
+| [`compare-control-system-families`](compare-control-system-families/SKILL.md) | Choosing between control system families or preparing a migration shortlist | Neutral evidence-based comparison: fit, migration path, lifecycle, local skills, trade-offs, no winner ranking |
+| [`review-control-network-architecture`](review-control-network-architecture/SKILL.md) | Designing or auditing control network topology, redundancy and traffic separation | Findings by failure consequence, recovery versus grace time, single points, proof-test plan |
 
 ## Quality rules
 

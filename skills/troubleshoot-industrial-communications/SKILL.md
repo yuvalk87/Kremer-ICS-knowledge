@@ -107,3 +107,5 @@ Expected output summary: symptom shape points at the far end of the segment plus
 - [`iec-62443.md`](../../standards/iec-62443.md): zones and conduits for segmentation decisions
 - Modbus Organization, *MODBUS over Serial Line Specification and Implementation Guide*, V1.02. https://www.modbus.org/file/secure/modbusoverserial.pdf
 - PROFIBUS & PROFINET International (PI), "PI Technology PROFIBUS". https://www.profibus.com/technologies/profibus
+- [`control-network-topologies-and-redundancy.md`](../../industrial-communications/control-network-topologies-and-redundancy.md): ring and dual-path recovery behaviour when a redundant network degrades silently
+- [`review-control-network-architecture/SKILL.md`](../review-control-network-architecture/SKILL.md): architecture review after the live fault is stable

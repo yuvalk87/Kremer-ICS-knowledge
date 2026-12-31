@@ -161,3 +161,5 @@ Fictional, anonymized numbers in thousand currency units (kCU), invented for ari
 - ISA Global Cybersecurity Alliance, "Security of Industrial Automation and Control Systems: An Overview of ISA/IEC 62443 Standards", Quick Start Guide. https://isagca.org/hubfs/2023%20ISA%20Website%20Redesigns/ISAGCA/PDFs/ISAGCA%20Quick%20Start%20Guide.pdf
 - Stouffer, K. et al., National Institute of Standards and Technology, "Guide to Operational Technology (OT) Security", NIST SP 800-82 Rev. 3, September 2023. https://csrc.nist.gov/pubs/sp/800/82/r3/final
 - Cybersecurity and Infrastructure Security Agency and partners, "Foundations for OT Cybersecurity: Asset Inventory Guidance for Owners and Operators". https://www.cisa.gov/resources-tools/resources/foundations-ot-cybersecurity-asset-inventory-guidance-owners-and-operators
+- [`comparing-control-system-families.md`](../../control-systems/comparing-control-system-families.md): lifecycle, spares and migration cost drivers behind modernization alternatives
+- [`compare-control-system-families/SKILL.md`](../compare-control-system-families/SKILL.md): neutral family comparison feeding the alternatives analysis

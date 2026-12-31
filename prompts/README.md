@@ -14,4 +14,4 @@ A prompt is not a substitute for engineering judgment, site procedures or primar
 
 ## Entries
 
-- [`control-engineering-prompts.md`](control-engineering-prompts.md): reviewed prompts for PLC review, cause and effect, HMI, FAT, alarms and migration
+- [`control-engineering-prompts.md`](control-engineering-prompts.md): reviewed prompts for PLC review, cause and effect, HMI, FAT, alarms, family comparison, redundancy and recovery time, network separation, and lifecycle and migration readiness

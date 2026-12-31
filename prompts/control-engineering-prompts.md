@@ -3,7 +3,7 @@
 - **Area:** AI / control systems / HMI-SCADA / OT cybersecurity
 - **Scope:** Reusable prompts for a control engineer using a generative AI assistant for design review, documentation, testing and troubleshooting support. Not for direct control of a live process, safety-instrumented design approval, or bypassing site procedures.
 - **Standard or source edition:** NIST AI Risk Management Framework 1.0 (NIST AI 100-1, 2023) and Generative AI Profile (NIST AI 600-1, 2024); ANSI/ISA-101.01-2015 for HMI; ANSI/ISA-18.2-2016 for alarms; IEC 61131-3:2025 for PLC languages; ISA/IEC 62443 series for OT cybersecurity. Confirm the edition required by the project.
-- **Last reviewed:** 2026-12-23
+- **Last reviewed:** 2026-12-31
 - **Confidence:** medium — prompt patterns are professional guidance, not a standard requirement; AI tool behaviour and data terms change quickly.
 - **Reviewer:** Kremer ICS Academy
 
@@ -95,12 +95,50 @@ Header for every prompt: *"You are assisting a control engineer. Do not invent l
 - **Safety/confidentiality:** No copyrighted standard text pasted in or requested out. Orientation only.
 - **Human review:** Engineer opens the standard and confirms every clause, table value and requirement before designing to it.
 
+### 10. Control system family comparison
+
+- **Task:** Compare named control system families for one described plant, neutrally, on fixed dimensions.
+- **Required inputs:** Plant character and counts (I/O, loops, alarms, graphics), installed base and generations, failure behaviour required, candidate families, local skills and support reality, shutdown constraints.
+- **Expected output:** Per candidate and dimension — fit to process character, installed base and staged migration path, engineering tools and governance, network and redundancy, safety integration questions, lifecycle and spares, local skills, cost drivers without prices — each with evidence type, plus trade-offs, flip conditions and evidence gaps. No winner ranking, no purchase recommendation.
+- **Safety/confidentiality:** Sanitised plant description only; no site name, asset list or network detail. Instruct the model: do not invent manufacturer facts — model names, generations, capabilities and lifecycle dates must be marked unverified unless the user supplied a manufacturer source; never present a brochure claim as verified fact.
+- **Human review:** Engineer verifies every family claim against the manufacturer's official source, interviews local support, and owns the selection decision. Repository method: [`comparing-control-system-families.md`](../control-systems/comparing-control-system-families.md) and the [`compare-control-system-families`](../skills/compare-control-system-families/SKILL.md) skill.
+- **Copy-ready prompt:** "You are assisting a control engineer. Compare these control system families for the plant described below: [families]. Plant: [character, I/O and loop counts, installed base and generations, failure behaviour required, shutdown constraints, local skills]. Assess every family on the same dimensions: process fit, migration path, engineering tools, network and redundancy, safety integration, lifecycle and spares, local support, cost drivers. Do not give prices, do not recommend a purchase, do not declare a winner. Do not invent manufacturer facts: mark every model, generation, capability or lifecycle claim you cannot source as UNVERIFIED. Separate fact, interpretation and guess, and list missing evidence separately."
+
+### 11. Redundancy and recovery-time check
+
+- **Task:** Check whether a described redundant design — network ring, dual path, redundant controllers or servers — actually covers the failures the process cares about.
+- **Required inputs:** Sanitised topology description, redundancy protocol claimed, traffic classes, process grace time per class, watchdog/timeout/hold settings, power and cable routing, last failover test result.
+- **Expected output:** Failure table — failure, what stops, claimed recovery, grace time, margin, common causes, silent-degradation risk — plus proof tests that measure recovery instead of trusting datasheets.
+- **Safety/confidentiality:** Generic structure only; no real addresses, diagrams or asset lists. Instruct the model: recovery figures are claims until measured on the installed topology; do not invent protocol classes or vendor behaviour. The output is a review and test plan, never an instruction to pull cables or force transfers on a running plant.
+- **Human review:** Engineer confirms settings on the real equipment, approves any test under site procedures and permits, and records measured recovery. Repository method: [`control-network-topologies-and-redundancy.md`](../industrial-communications/control-network-topologies-and-redundancy.md), [`controller-redundancy-and-high-availability.md`](../control-systems/controller-redundancy-and-high-availability.md) and the [`review-control-network-architecture`](../skills/review-control-network-architecture/SKILL.md) skill.
+- **Copy-ready prompt:** "You are assisting a control engineer. Review this redundant design: [topology, protocol claimed, traffic classes]. Process grace time: [per class]. Device behaviour on communication loss: [watchdogs, timeouts, hold/fallback]. Power and routing: [supplies, cable routes]. Last failover test: [what was tested, measured recovery]. Build a failure table: failure, consequence, claimed recovery versus grace time, margin, common causes, silent degradation. Flag any timeout shorter than worst-case recovery. Do not invent protocol or vendor facts; label unsourced figures as claims. Propose proof tests with measured quantities and pass criteria. Do not instruct any action on a running plant."
+
+### 12. Supervisory and control network separation
+
+- **Task:** Draft a separation design or review an existing one: what belongs on control, supervisory and engineering networks, and how zones connect.
+- **Required inputs:** Sanitised device-class list per segment, traffic types, historian and engineering-station placement, package-system interfaces, enterprise data needs.
+- **Expected output:** Per segment — allowed device classes, allowed traffic, conduits with owner, protocol list and declared failure behaviour — plus misplaced devices, flat-network risks and a staged separation path.
+- **Safety/confidentiality:** Device classes and counts only; never paste real network diagrams, IP inventories or firewall rules. Instruct the model: zones and conduits follow IEC 62443 concepts and ISA 95 levels as a map, not a wiring diagram; do not invent product capabilities.
+- **Human review:** Control and OT security engineers approve conduits and failure behaviour; changes follow management of change. Repository method: [`supervisory-and-control-networks.md`](../control-systems/supervisory-and-control-networks.md).
+- **Copy-ready prompt:** "You are assisting a control engineer. Design or review network separation for this plant structure: [device classes per segment, traffic types, historian and engineering-station placement, package interfaces, enterprise data needs]. Separate control, supervisory and engineering traffic by failure consequence. For each segment list allowed device classes and traffic; for each conduit list owner, protocols and declared failure behaviour. Flag misplaced devices and flat-network risks, and propose a staged path that never requires stopping control to maintain supervision. Do not invent product capabilities; mark unknowns TBD."
+
+### 13. Lifecycle and migration readiness
+
+- **Task:** Build a lifecycle and migration-readiness checklist for an installed control system family and generation.
+- **Required inputs:** Family and generations installed, component classes and counts, program source availability, spares situation, shutdown windows, target direction if known.
+- **Expected output:** Per component class — lifecycle state to verify, successor question, spares and last-time-buy risk, migration path options, retesting and retraining drivers — plus a verification list naming the manufacturer source needed for each claim.
+- **Safety/confidentiality:** Counts and classes only; no asset list with serials, addresses or site identity. Instruct the model: do not state lifecycle dates, discontinuation notices or successor models from memory; every such item is a question to verify against the manufacturer's official source, labelled UNVERIFIED until the user supplies it.
+- **Human review:** Engineer verifies each item in the manufacturer's lifecycle system, prices spares and shutdown risk with the plant, and owns timing. Repository method: the family entries in [`control-systems/`](../control-systems/README.md), [`comparing-control-system-families.md`](../control-systems/comparing-control-system-families.md) and the [`plan-control-system-migration`](../skills/plan-control-system-migration/SKILL.md) skill.
+- **Copy-ready prompt:** "You are assisting a control engineer. Build a lifecycle and migration-readiness checklist for this installed system: [family, generations, component classes and counts, program source availability, spares situation, shutdown windows]. For each component class list: lifecycle state to verify, successor question, spares risk, migration options, retesting and retraining drivers. Do not invent lifecycle dates, discontinuation notices or successor models; label every manufacturer claim UNVERIFIED and name the official manufacturer source needed to verify it. Separate fact, interpretation and guess, and end with open questions."
+
 ## Common mistakes
 
 - Pasting a real project export, screenshot or network detail because anonymising felt slow.
 - Asking about a standard without naming the edition, then designing to a mixture of revisions.
 - Generating code and its tests from the same prompt, so tests certify the code's assumptions.
 - Accepting fluent output as verified output, or a clause number without opening the source.
+- Asking AI which vendor family to buy, or accepting its lifecycle dates and model claims without a manufacturer source.
+- Accepting a redundancy recovery figure from a datasheet instead of measuring it on the installed topology against process grace time.
 - Letting AI create alarms tag by tag with no rationalisation, or justify a bypass of a safeguard.
 
 ## Limits and open questions

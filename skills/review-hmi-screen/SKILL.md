@@ -106,3 +106,4 @@ Expected output summary: verdict not fit; critical finding: red/green used as no
 - [`ai-workflow-for-control-engineers.md`](../../ai-for-engineers/ai-workflow-for-control-engineers.md): reviewing AI output before it reaches operations
 - [`hmi-style-guide.md`](../../templates/hmi-style-guide.md): fill-in template when the site has no style guide to review against
 - Rockwell Automation, *Process HMI Style Guide*, publication PROCES-WP023A-EN-P, May 2019: vendor starting point for template, hierarchy and faceplate practice, aligned with ISA-101; obtain the current edition from Rockwell Automation
+- [`operator-stations-servers-and-time-synchronization.md`](../../hmi-scada/operator-stations-servers-and-time-synchronization.md): thick versus thin clients and what operators see when servers or display paths fail

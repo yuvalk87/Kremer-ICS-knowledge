@@ -215,7 +215,7 @@
       "path": "prompts/control-engineering-prompts.md",
       "title": "Control engineering prompts",
       "section": "prompts",
-      "last_reviewed": "2026-12-23"
+      "last_reviewed": "2026-12-31"
     },
     {
       "id": "ot-asset-inventory",
@@ -262,7 +262,7 @@
       "title": "Plan a control-system migration",
       "section": "skills",
       "type": "agent-skill",
-      "last_reviewed": "2026-12-23"
+      "last_reviewed": "2026-12-31"
     },
     {
       "id": "skill-review-fat-sat-plan",
@@ -604,6 +604,22 @@
       "path": "control-systems/comparing-control-system-families.md",
       "title": "Comparing control system families",
       "section": "control-systems",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "skill-compare-control-system-families",
+      "path": "skills/compare-control-system-families/SKILL.md",
+      "title": "Compare control system families",
+      "section": "skills",
+      "type": "agent-skill",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "skill-review-control-network-architecture",
+      "path": "skills/review-control-network-architecture/SKILL.md",
+      "title": "Review a control network architecture",
+      "section": "skills",
+      "type": "agent-skill",
       "last_reviewed": "2026-12-31"
     }
   ]

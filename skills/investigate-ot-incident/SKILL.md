@@ -103,3 +103,4 @@ Expected output summary: scope limited to one HMI station, controllers and safet
 - [`iec-62443.md`](../../standards/iec-62443.md): zones and conduits as containment boundaries
 - [`stuxnet-defensive-lessons.md`](../../case-studies/stuxnet-defensive-lessons.md): removable media, engineering-station trust, deceived displays and logic verification
 - [`ot-security-program-priorities.md`](../../ot-cybersecurity/ot-security-program-priorities.md): response readiness, defensible architecture and monitoring coverage
+- [`operator-stations-servers-and-time-synchronization.md`](../../hmi-scada/operator-stations-servers-and-time-synchronization.md): clock discipline deciding whether event order across devices can be trusted

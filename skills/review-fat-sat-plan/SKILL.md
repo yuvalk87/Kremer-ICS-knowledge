@@ -93,3 +93,5 @@ Expected output summary: verdict not ready; critical: 14 interlocks from the cau
 - [`alarm-management.md`](../../hmi-scada/alarm-management.md): verifying alarm configuration against the rationalized database
 - [`backup-restore-recovery.md`](../../ot-cybersecurity/backup-restore-recovery.md): proving restore, not just backup
 - [`management-of-change-and-bypasses.md`](../../control-systems/management-of-change-and-bypasses.md): bypass discipline during testing
+- [`controller-redundancy-and-high-availability.md`](../../control-systems/controller-redundancy-and-high-availability.md): proving bumpless transfer under load, not only on an idle bench
+- [`control-network-topologies-and-redundancy.md`](../../industrial-communications/control-network-topologies-and-redundancy.md): measuring network recovery against process grace time during acceptance

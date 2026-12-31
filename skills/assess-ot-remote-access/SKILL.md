@@ -95,3 +95,4 @@ Expected output summary: verdict refuse until remediated; critical gaps: shared 
 - [`iec-62443.md`](../../standards/iec-62443.md): zones, conduits and security levels
 - [`ot-asset-inventory.md`](../../ot-cybersecurity/ot-asset-inventory.md): knowing what a session can reach starts with inventory
 - [`purdue-model-ics-architecture-and-risk.md`](../../ot-cybersecurity/purdue-model-ics-architecture-and-risk.md): Purdue levels, IDMZ termination and adjacent-level conduit rules
+- [`supervisory-and-control-networks.md`](../../control-systems/supervisory-and-control-networks.md): traffic classes and conduit discipline that remote access must not bypass
