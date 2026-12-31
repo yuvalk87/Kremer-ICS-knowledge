@@ -1,6 +1,6 @@
 # Roadmap
 
-Current state, 2026-12-31: 99 reviewed entries. The repository reached 100 entries that day; a full internal audit then removed unverified claims across the repository, and the external-repositories entry was removed entirely because it linked to offensive-security collections. Quality over count: the milestone does not justify keeping material that is not verified or not suitable. A public announcement is a separate maintainer decision and has not been made.
+Current state, 2026-12-31: 104 reviewed entries. The repository reached 100 entries that day; a full internal audit then removed unverified claims across the repository, and the external-repositories entry was removed entirely because it linked to offensive-security collections. Quality over count: the milestone does not justify keeping material that is not verified or not suitable. A public announcement is a separate maintainer decision and has not been made.
 
 ## Phase 1: Foundation
 
@@ -63,3 +63,4 @@ Current state, 2026-12-31: 99 reviewed entries. The repository reached 100 entri
 - [x] Add an automated pre-push quality check for internal links, English-only content, duplicate IDs, missing paths and required metadata (`scripts/check_quality.py`)
 - [x] Full internal audit of all entries against primary sources; unverified claims removed or verified, external-repositories entry removed (99 entries, 2026-12-31)
 - [x] Publish review and maintenance policy before any public announcement (`MAINTENANCE.md`)
+- [x] First control-logic wave: interlocks/permissives/trips/resets, control modes and bumpless transfer, startup/shutdown/recovery logic, state machines and equipment control, motor/pump/drive control patterns (104 entries, 2026-12-31)

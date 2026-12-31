@@ -1,776 +1,811 @@
 {
-  "agent_instructions": "AGENTS.md",
-  "contribution_rules": "CONTRIBUTING.md",
-  "description": "Curated knowledge base for control systems, OT and industrial cybersecurity.",
-  "languages": [
-    "en"
-  ],
-  "maintainer": "Kremer ICS Academy",
-  "name": "Kremer ICS Knowledge",
-  "sections": [
-    {
-      "id": "standards",
-      "path": "standards/",
-      "title": "Standards"
-    },
-    {
-      "id": "control-systems",
-      "path": "control-systems/",
-      "title": "Control systems"
-    },
-    {
-      "id": "ot-cybersecurity",
-      "path": "ot-cybersecurity/",
-      "title": "OT cybersecurity"
-    },
-    {
-      "id": "industrial-communications",
-      "path": "industrial-communications/",
-      "title": "Industrial communications"
-    },
-    {
-      "id": "hmi-scada",
-      "path": "hmi-scada/",
-      "title": "HMI and SCADA"
-    },
-    {
-      "id": "ai-for-engineers",
-      "path": "ai-for-engineers/",
-      "title": "AI for control engineers"
-    },
-    {
-      "id": "templates",
-      "path": "templates/",
-      "title": "Templates"
-    },
-    {
-      "id": "case-studies",
-      "path": "case-studies/",
-      "title": "Case studies"
-    },
-    {
-      "id": "prompts",
-      "path": "prompts/",
-      "title": "Prompts"
-    },
-    {
-      "id": "glossary",
-      "path": "glossary/",
-      "title": "Glossary"
-    },
-    {
-      "id": "skills",
-      "path": "skills/",
-      "title": "Agent Skills"
-    }
-  ],
-  "entries": [
-    {
-      "id": "iec-62443",
-      "path": "standards/iec-62443.md",
-      "title": "IEC 62443 in practice",
-      "section": "standards",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "control-loop-dynamics",
-      "path": "control-systems/control-loop-dynamics.md",
-      "title": "Control-loop dynamics",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "remote-access-and-vendors",
-      "path": "ot-cybersecurity/remote-access-and-vendors.md",
-      "title": "Remote access and vendors",
-      "section": "ot-cybersecurity",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "backup-restore-recovery",
-      "path": "ot-cybersecurity/backup-restore-recovery.md",
-      "title": "Backup, restore and recovery",
-      "section": "ot-cybersecurity",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "protocol-comparison",
-      "path": "industrial-communications/protocol-comparison.md",
-      "title": "Industrial protocol comparison",
-      "section": "industrial-communications",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "isa-101-hmi-design",
-      "path": "hmi-scada/isa-101-hmi-design.md",
-      "title": "ISA 101 HMI design",
-      "section": "hmi-scada",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "alarm-management",
-      "path": "hmi-scada/alarm-management.md",
-      "title": "Alarm management",
-      "section": "hmi-scada",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "ai-workflow-for-control-engineers",
-      "path": "ai-for-engineers/ai-workflow-for-control-engineers.md",
-      "title": "AI workflow for control engineers",
-      "section": "ai-for-engineers",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "control-system-migration-with-ai",
-      "path": "ai-for-engineers/control-system-migration-with-ai.md",
-      "title": "Control-system migration with AI",
-      "section": "ai-for-engineers",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "yokogawa-eneos-ai-control",
-      "path": "case-studies/yokogawa-eneos-ai-control.md",
-      "title": "Yokogawa and ENEOS AI control case study",
-      "section": "case-studies",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "isa-5-1-instrumentation-symbols",
-      "path": "standards/isa-5-1-instrumentation-symbols.md",
-      "title": "ISA 5.1 instrumentation symbols and identification",
-      "section": "standards",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "isa-88-batch-control",
-      "path": "standards/isa-88-batch-control.md",
-      "title": "ISA 88 batch control",
-      "section": "standards",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "isa-95-plant-integration",
-      "path": "standards/isa-95-plant-integration.md",
-      "title": "ISA 95 plant integration",
-      "section": "standards",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "iec-61511-functional-safety",
-      "path": "standards/iec-61511-functional-safety.md",
-      "title": "IEC 61511 functional safety",
-      "section": "standards",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "management-of-change-and-bypasses",
-      "path": "control-systems/management-of-change-and-bypasses.md",
-      "title": "Management of change and bypasses",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "smart-instrumentation-and-hart-diagnostics",
-      "path": "control-systems/smart-instrumentation-and-hart-diagnostics.md",
-      "title": "Smart instrumentation and HART diagnostics",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "historian-data-quality",
-      "path": "hmi-scada/historian-data-quality.md",
-      "title": "Historian data quality",
-      "section": "hmi-scada",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "fat-sat-checklist",
-      "path": "templates/fat-sat-checklist.md",
-      "title": "FAT and SAT checklist",
-      "section": "templates",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "hmi-style-guide-template",
-      "path": "templates/hmi-style-guide.md",
-      "title": "HMI style guide template",
-      "section": "templates",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "control-engineering-prompts",
-      "path": "prompts/control-engineering-prompts.md",
-      "title": "Control engineering prompts",
-      "section": "prompts",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "ot-asset-inventory",
-      "path": "ot-cybersecurity/ot-asset-inventory.md",
-      "title": "OT asset inventory",
-      "section": "ot-cybersecurity",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "skill-review-control-loop",
-      "path": "skills/review-control-loop/SKILL.md",
-      "title": "Review a control loop",
-      "section": "skills",
-      "type": "agent-skill",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "skill-review-hmi-screen",
-      "path": "skills/review-hmi-screen/SKILL.md",
-      "title": "Review an HMI screen",
-      "section": "skills",
-      "type": "agent-skill",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "skill-rationalize-alarms",
-      "path": "skills/rationalize-alarms/SKILL.md",
-      "title": "Rationalize alarms",
-      "section": "skills",
-      "type": "agent-skill",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "skill-assess-ot-remote-access",
-      "path": "skills/assess-ot-remote-access/SKILL.md",
-      "title": "Assess OT remote access",
-      "section": "skills",
-      "type": "agent-skill",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "skill-plan-control-system-migration",
-      "path": "skills/plan-control-system-migration/SKILL.md",
-      "title": "Plan a control-system migration",
-      "section": "skills",
-      "type": "agent-skill",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "skill-review-fat-sat-plan",
-      "path": "skills/review-fat-sat-plan/SKILL.md",
-      "title": "Review a FAT/SAT plan",
-      "section": "skills",
-      "type": "agent-skill",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "skill-investigate-ot-incident",
-      "path": "skills/investigate-ot-incident/SKILL.md",
-      "title": "Investigate an OT incident (defensive)",
-      "section": "skills",
-      "type": "agent-skill",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "skill-write-control-narrative",
-      "path": "skills/write-control-narrative/SKILL.md",
-      "title": "Write a control narrative",
-      "section": "skills",
-      "type": "agent-skill",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "sensors-transmitters-and-measurement",
-      "path": "control-systems/sensors-transmitters-and-measurement.md",
-      "title": "Sensors, transmitters and process measurement",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "sampling-filtering-and-signal-quality",
-      "path": "control-systems/sampling-filtering-and-signal-quality.md",
-      "title": "Sampling, filtering and signal quality",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "pid-tuning-and-derivative-action",
-      "path": "control-systems/pid-tuning-and-derivative-action.md",
-      "title": "PID tuning criteria and derivative action",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "control-valves-and-final-elements",
-      "path": "control-systems/control-valves-and-final-elements.md",
-      "title": "Control valves and final elements",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "advanced-regulatory-control",
-      "path": "control-systems/advanced-regulatory-control.md",
-      "title": "Advanced regulatory control: cascade, ratio, feedforward and multivariable interaction",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "loop-performance-and-common-mistakes",
-      "path": "control-systems/loop-performance-and-common-mistakes.md",
-      "title": "Loop performance assessment and common configuration mistakes",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "physical-layer-and-network-design",
-      "path": "industrial-communications/physical-layer-and-network-design.md",
-      "title": "Industrial communications: physical layer and network design",
-      "section": "industrial-communications",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "skill-troubleshoot-industrial-communications",
-      "path": "skills/troubleshoot-industrial-communications/SKILL.md",
-      "title": "Troubleshoot industrial communications",
-      "section": "skills",
-      "type": "agent-skill",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "stuxnet-defensive-lessons",
-      "path": "case-studies/stuxnet-defensive-lessons.md",
-      "title": "Stuxnet: defensive lessons for control engineers",
-      "section": "case-studies",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "modbus-rtu-and-tcp",
-      "path": "industrial-communications/modbus-rtu-and-tcp.md",
-      "title": "Modbus RTU and Modbus/TCP in practice",
-      "section": "industrial-communications",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "alarm-performance-metrics-and-audit",
-      "path": "hmi-scada/alarm-performance-metrics-and-audit.md",
-      "title": "Alarm performance metrics, bad-actor analysis and audit",
-      "section": "hmi-scada",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "alarm-philosophy-and-rationalization-template",
-      "path": "templates/alarm-philosophy-and-rationalization.md",
-      "title": "Alarm philosophy and rationalization template",
-      "section": "templates",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "ot-security-program-priorities",
-      "path": "ot-cybersecurity/ot-security-program-priorities.md",
-      "title": "OT security program priorities",
-      "section": "ot-cybersecurity",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "purdue-model-ics-architecture-and-risk",
-      "path": "ot-cybersecurity/purdue-model-ics-architecture-and-risk.md",
-      "title": "Purdue model, ICS architecture and risk by layer",
-      "section": "ot-cybersecurity",
-      "last_reviewed": "2026-12-24"
-    },
-    {
-      "id": "iec-61131-3-plc-programming-and-iec-61499",
-      "path": "standards/iec-61131-3-plc-programming-and-iec-61499.md",
-      "title": "IEC 61131-3 PLC programming, PLCopen safety and IEC 61499",
-      "section": "standards",
-      "last_reviewed": "2026-12-24"
-    },
-    {
-      "id": "control-system-investment-business-case",
-      "path": "control-systems/control-system-investment-business-case.md",
-      "title": "Building the business case for control-system investment and modernization",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-26"
-    },
-    {
-      "id": "control-investment-business-case-template",
-      "path": "templates/control-investment-business-case.md",
-      "title": "Control-system investment business case template",
-      "section": "templates",
-      "last_reviewed": "2026-12-26"
-    },
-    {
-      "id": "skill-build-control-investment-case",
-      "path": "skills/build-control-investment-case/SKILL.md",
-      "title": "Build a control-system investment case",
-      "section": "skills",
-      "type": "agent-skill",
-      "last_reviewed": "2026-12-26"
-    },
-    {
-      "id": "ai-assisted-code-generation-and-review",
-      "path": "ai-for-engineers/ai-assisted-code-generation-and-review.md",
-      "title": "AI-assisted code generation and review for control systems",
-      "section": "ai-for-engineers",
-      "last_reviewed": "2026-12-27"
-    },
-    {
-      "id": "skill-review-control-code",
-      "path": "skills/review-control-code/SKILL.md",
-      "title": "Review control code",
-      "section": "skills",
-      "type": "agent-skill",
-      "last_reviewed": "2026-12-27"
-    },
-    {
-      "id": "agentic-ai-attacks-on-ot",
-      "path": "ot-cybersecurity/agentic-ai-attacks-on-ot.md",
-      "title": "Agentic AI attacks on OT",
-      "section": "ot-cybersecurity",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "opc-ua-security-in-practice",
-      "path": "industrial-communications/opc-ua-security-in-practice.md",
-      "title": "OPC UA security in practice",
-      "section": "industrial-communications",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "profinet-design-diagnostics-and-security",
-      "path": "industrial-communications/profinet-design-diagnostics-and-security.md",
-      "title": "PROFINET design, diagnostics and security",
-      "section": "industrial-communications",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "colonial-pipeline-ransomware-lessons",
-      "path": "case-studies/colonial-pipeline-ransomware-lessons.md",
-      "title": "Colonial Pipeline ransomware: defensive lessons",
-      "section": "case-studies",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "pipedream-incontroller-defensive-lessons",
-      "path": "case-studies/pipedream-incontroller-defensive-lessons.md",
-      "title": "PIPEDREAM / INCONTROLLER: defensive lessons",
-      "section": "case-studies",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "secure-integration-of-ai-in-ot",
-      "path": "ai-for-engineers/secure-integration-of-ai-in-ot.md",
-      "title": "Secure integration of AI in OT",
-      "section": "ai-for-engineers",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "middle-east-ot-threat-landscape",
-      "path": "ot-cybersecurity/middle-east-ot-threat-landscape.md",
-      "title": "Middle East OT threat landscape",
-      "section": "ot-cybersecurity",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "ot-exposure-management",
-      "path": "ot-cybersecurity/ot-exposure-management.md",
-      "title": "OT exposure management",
-      "section": "ot-cybersecurity",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "wireless-exposure-in-industrial-environments",
-      "path": "ot-cybersecurity/wireless-exposure-in-industrial-environments.md",
-      "title": "Wireless exposure in industrial environments",
-      "section": "ot-cybersecurity",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "extended-ot-xot-scope",
-      "path": "ot-cybersecurity/extended-ot-xot-scope.md",
-      "title": "Extended OT (xOT) scope",
-      "section": "ot-cybersecurity",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "ot-soc-operating-models",
-      "path": "ot-cybersecurity/ot-soc-operating-models.md",
-      "title": "OT SOC operating models",
-      "section": "ot-cybersecurity",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "dcs-plc-scada-architectures-compared",
-      "path": "control-systems/dcs-plc-scada-architectures-compared.md",
-      "title": "DCS, PLC and SCADA architectures compared",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "supervisory-and-control-networks",
-      "path": "control-systems/supervisory-and-control-networks.md",
-      "title": "Supervisory and control networks",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "controller-redundancy-and-high-availability",
-      "path": "control-systems/controller-redundancy-and-high-availability.md",
-      "title": "Controller redundancy and high availability",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "control-network-topologies-and-redundancy",
-      "path": "industrial-communications/control-network-topologies-and-redundancy.md",
-      "title": "Control network topologies and redundancy",
-      "section": "industrial-communications",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "operator-stations-servers-and-time-synchronization",
-      "path": "hmi-scada/operator-stations-servers-and-time-synchronization.md",
-      "title": "Operator stations, servers and time synchronization",
-      "section": "hmi-scada",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "siemens-simatic-and-pcs-family",
-      "path": "control-systems/siemens-simatic-and-pcs-family.md",
-      "title": "Siemens SIMATIC and PCS family",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "rockwell-allen-bradley-logix-family",
-      "path": "control-systems/rockwell-allen-bradley-logix-family.md",
-      "title": "Rockwell Allen-Bradley Logix family",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "honeywell-experion-and-controledge-family",
-      "path": "control-systems/honeywell-experion-and-controledge-family.md",
-      "title": "Honeywell Experion and ControlEdge family",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "yokogawa-centum-and-prosafe-family",
-      "path": "control-systems/yokogawa-centum-and-prosafe-family.md",
-      "title": "Yokogawa CENTUM and ProSafe family",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "emerson-deltav-and-ovation-family",
-      "path": "control-systems/emerson-deltav-and-ovation-family.md",
-      "title": "Emerson DeltaV and Ovation family",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "abb-800xa-ac500-and-freelance-family",
-      "path": "control-systems/abb-800xa-ac500-and-freelance-family.md",
-      "title": "ABB 800xA, AC500 and Freelance family",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "schneider-modicon-and-ecostruxure-family",
-      "path": "control-systems/schneider-modicon-and-ecostruxure-family.md",
-      "title": "Schneider Modicon and EcoStruxure family",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "pc-based-control-beckhoff-and-br",
-      "path": "control-systems/pc-based-control-beckhoff-and-br.md",
-      "title": "PC-based control: Beckhoff and B&R",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "comparing-control-system-families",
-      "path": "control-systems/comparing-control-system-families.md",
-      "title": "Comparing control system families",
-      "section": "control-systems",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "skill-compare-control-system-families",
-      "path": "skills/compare-control-system-families/SKILL.md",
-      "title": "Compare control system families",
-      "section": "skills",
-      "type": "agent-skill",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "skill-review-control-network-architecture",
-      "path": "skills/review-control-network-architecture/SKILL.md",
-      "title": "Review a control network architecture",
-      "section": "skills",
-      "type": "agent-skill",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "ethernet-ip-and-cip-security",
-      "path": "industrial-communications/ethernet-ip-and-cip-security.md",
-      "title": "EtherNet/IP and CIP Security",
-      "section": "industrial-communications",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "opc-ua-architecture-and-modelling",
-      "path": "industrial-communications/opc-ua-architecture-and-modelling.md",
-      "title": "OPC UA architecture and information modelling",
-      "section": "industrial-communications",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "ethernet-apl-and-foundation-fieldbus",
-      "path": "industrial-communications/ethernet-apl-and-foundation-fieldbus.md",
-      "title": "Ethernet-APL and FOUNDATION Fieldbus",
-      "section": "industrial-communications",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "hart-wirelesshart-and-hart-ip",
-      "path": "industrial-communications/hart-wirelesshart-and-hart-ip.md",
-      "title": "HART, WirelessHART and HART-IP",
-      "section": "industrial-communications",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "profibus-commissioning-and-migration",
-      "path": "industrial-communications/profibus-commissioning-and-migration.md",
-      "title": "PROFIBUS commissioning and migration to PROFINET",
-      "section": "industrial-communications",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "secure-by-demand-ot-procurement",
-      "path": "ot-cybersecurity/secure-by-demand-ot-procurement.md",
-      "title": "Secure by Demand: OT product procurement",
-      "section": "ot-cybersecurity",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "secure-connectivity-principles",
-      "path": "ot-cybersecurity/secure-connectivity-principles.md",
-      "title": "Secure connectivity principles for OT",
-      "section": "ot-cybersecurity",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "risk-based-vulnerability-management",
-      "path": "ot-cybersecurity/risk-based-vulnerability-management.md",
-      "title": "Risk-based vulnerability management in OT",
-      "section": "ot-cybersecurity",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "definitive-ot-architecture-record",
-      "path": "ot-cybersecurity/definitive-ot-architecture-record.md",
-      "title": "The definitive OT architecture record",
-      "section": "ot-cybersecurity",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "mitre-attack-for-ics",
-      "path": "ot-cybersecurity/mitre-attack-for-ics.md",
-      "title": "MITRE ATT&CK for ICS",
-      "section": "ot-cybersecurity",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "nist-sp-800-82-in-practice",
-      "path": "standards/nist-sp-800-82-in-practice.md",
-      "title": "NIST SP 800-82 in practice",
-      "section": "standards",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "iec-62439-network-redundancy",
-      "path": "standards/iec-62439-network-redundancy.md",
-      "title": "IEC 62439 network redundancy",
-      "section": "standards",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "historian-architecture-and-security",
-      "path": "hmi-scada/historian-architecture-and-security.md",
-      "title": "Historian architecture and security",
-      "section": "hmi-scada",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "unified-namespace-and-sparkplug",
-      "path": "hmi-scada/unified-namespace-and-sparkplug.md",
-      "title": "Unified Namespace and Sparkplug",
-      "section": "hmi-scada",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "alarm-lifecycle-isa-18-2-implementation",
-      "path": "hmi-scada/alarm-lifecycle-isa-18-2-implementation.md",
-      "title": "Alarm lifecycle implementation per ISA-18.2",
-      "section": "hmi-scada",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "triton-trisis-defensive-lessons",
-      "path": "case-studies/triton-trisis-defensive-lessons.md",
-      "title": "TRITON / TRISIS: defensive lessons",
-      "section": "case-studies",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "ukraine-2015-defensive-lessons",
-      "path": "case-studies/ukraine-2015-defensive-lessons.md",
-      "title": "Ukraine 2015 power outage: defensive lessons",
-      "section": "case-studies",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "oldsmar-water-treatment-lessons",
-      "path": "case-studies/oldsmar-water-treatment-lessons.md",
-      "title": "Oldsmar water treatment: defensive lessons",
-      "section": "case-studies",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "bp-texas-city-process-safety-lessons",
-      "path": "case-studies/bp-texas-city-process-safety-lessons.md",
-      "title": "BP Texas City: process safety lessons",
-      "section": "case-studies",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "evaluating-ai-output-for-engineering",
-      "path": "ai-for-engineers/evaluating-ai-output-for-engineering.md",
-      "title": "Evaluating AI output for engineering work",
-      "section": "ai-for-engineers",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "rag-over-plant-documentation",
-      "path": "ai-for-engineers/rag-over-plant-documentation.md",
-      "title": "RAG over plant documentation",
-      "section": "ai-for-engineers",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "ot-tabletop-exercise-template",
-      "path": "templates/ot-tabletop-exercise-template.md",
-      "title": "OT tabletop exercise template",
-      "section": "templates",
-      "last_reviewed": "2026-12-31"
-    },
-    {
-      "id": "skill-assess-obsolescence",
-      "path": "skills/assess-obsolescence/SKILL.md",
-      "title": "Assess control-system obsolescence",
-      "section": "skills",
-      "type": "agent-skill",
-      "last_reviewed": "2026-12-31"
-    }
-  ]
+ "agent_instructions": "AGENTS.md",
+ "contribution_rules": "CONTRIBUTING.md",
+ "description": "Curated knowledge base for control systems, OT and industrial cybersecurity.",
+ "languages": [
+  "en"
+ ],
+ "maintainer": "Kremer ICS Academy",
+ "name": "Kremer ICS Knowledge",
+ "sections": [
+  {
+   "id": "standards",
+   "path": "standards/",
+   "title": "Standards"
+  },
+  {
+   "id": "control-systems",
+   "path": "control-systems/",
+   "title": "Control systems"
+  },
+  {
+   "id": "ot-cybersecurity",
+   "path": "ot-cybersecurity/",
+   "title": "OT cybersecurity"
+  },
+  {
+   "id": "industrial-communications",
+   "path": "industrial-communications/",
+   "title": "Industrial communications"
+  },
+  {
+   "id": "hmi-scada",
+   "path": "hmi-scada/",
+   "title": "HMI and SCADA"
+  },
+  {
+   "id": "ai-for-engineers",
+   "path": "ai-for-engineers/",
+   "title": "AI for control engineers"
+  },
+  {
+   "id": "templates",
+   "path": "templates/",
+   "title": "Templates"
+  },
+  {
+   "id": "case-studies",
+   "path": "case-studies/",
+   "title": "Case studies"
+  },
+  {
+   "id": "prompts",
+   "path": "prompts/",
+   "title": "Prompts"
+  },
+  {
+   "id": "glossary",
+   "path": "glossary/",
+   "title": "Glossary"
+  },
+  {
+   "id": "skills",
+   "path": "skills/",
+   "title": "Agent Skills"
+  }
+ ],
+ "entries": [
+  {
+   "id": "iec-62443",
+   "path": "standards/iec-62443.md",
+   "title": "IEC 62443 in practice",
+   "section": "standards",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "control-loop-dynamics",
+   "path": "control-systems/control-loop-dynamics.md",
+   "title": "Control-loop dynamics",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "remote-access-and-vendors",
+   "path": "ot-cybersecurity/remote-access-and-vendors.md",
+   "title": "Remote access and vendors",
+   "section": "ot-cybersecurity",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "backup-restore-recovery",
+   "path": "ot-cybersecurity/backup-restore-recovery.md",
+   "title": "Backup, restore and recovery",
+   "section": "ot-cybersecurity",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "protocol-comparison",
+   "path": "industrial-communications/protocol-comparison.md",
+   "title": "Industrial protocol comparison",
+   "section": "industrial-communications",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "isa-101-hmi-design",
+   "path": "hmi-scada/isa-101-hmi-design.md",
+   "title": "ISA 101 HMI design",
+   "section": "hmi-scada",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "alarm-management",
+   "path": "hmi-scada/alarm-management.md",
+   "title": "Alarm management",
+   "section": "hmi-scada",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "ai-workflow-for-control-engineers",
+   "path": "ai-for-engineers/ai-workflow-for-control-engineers.md",
+   "title": "AI workflow for control engineers",
+   "section": "ai-for-engineers",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "control-system-migration-with-ai",
+   "path": "ai-for-engineers/control-system-migration-with-ai.md",
+   "title": "Control-system migration with AI",
+   "section": "ai-for-engineers",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "yokogawa-eneos-ai-control",
+   "path": "case-studies/yokogawa-eneos-ai-control.md",
+   "title": "Yokogawa and ENEOS AI control case study",
+   "section": "case-studies",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "isa-5-1-instrumentation-symbols",
+   "path": "standards/isa-5-1-instrumentation-symbols.md",
+   "title": "ISA 5.1 instrumentation symbols and identification",
+   "section": "standards",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "isa-88-batch-control",
+   "path": "standards/isa-88-batch-control.md",
+   "title": "ISA 88 batch control",
+   "section": "standards",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "isa-95-plant-integration",
+   "path": "standards/isa-95-plant-integration.md",
+   "title": "ISA 95 plant integration",
+   "section": "standards",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "iec-61511-functional-safety",
+   "path": "standards/iec-61511-functional-safety.md",
+   "title": "IEC 61511 functional safety",
+   "section": "standards",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "management-of-change-and-bypasses",
+   "path": "control-systems/management-of-change-and-bypasses.md",
+   "title": "Management of change and bypasses",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "smart-instrumentation-and-hart-diagnostics",
+   "path": "control-systems/smart-instrumentation-and-hart-diagnostics.md",
+   "title": "Smart instrumentation and HART diagnostics",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "historian-data-quality",
+   "path": "hmi-scada/historian-data-quality.md",
+   "title": "Historian data quality",
+   "section": "hmi-scada",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "fat-sat-checklist",
+   "path": "templates/fat-sat-checklist.md",
+   "title": "FAT and SAT checklist",
+   "section": "templates",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "hmi-style-guide-template",
+   "path": "templates/hmi-style-guide.md",
+   "title": "HMI style guide template",
+   "section": "templates",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "control-engineering-prompts",
+   "path": "prompts/control-engineering-prompts.md",
+   "title": "Control engineering prompts",
+   "section": "prompts",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "ot-asset-inventory",
+   "path": "ot-cybersecurity/ot-asset-inventory.md",
+   "title": "OT asset inventory",
+   "section": "ot-cybersecurity",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "skill-review-control-loop",
+   "path": "skills/review-control-loop/SKILL.md",
+   "title": "Review a control loop",
+   "section": "skills",
+   "type": "agent-skill",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "skill-review-hmi-screen",
+   "path": "skills/review-hmi-screen/SKILL.md",
+   "title": "Review an HMI screen",
+   "section": "skills",
+   "type": "agent-skill",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "skill-rationalize-alarms",
+   "path": "skills/rationalize-alarms/SKILL.md",
+   "title": "Rationalize alarms",
+   "section": "skills",
+   "type": "agent-skill",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "skill-assess-ot-remote-access",
+   "path": "skills/assess-ot-remote-access/SKILL.md",
+   "title": "Assess OT remote access",
+   "section": "skills",
+   "type": "agent-skill",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "skill-plan-control-system-migration",
+   "path": "skills/plan-control-system-migration/SKILL.md",
+   "title": "Plan a control-system migration",
+   "section": "skills",
+   "type": "agent-skill",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "skill-review-fat-sat-plan",
+   "path": "skills/review-fat-sat-plan/SKILL.md",
+   "title": "Review a FAT/SAT plan",
+   "section": "skills",
+   "type": "agent-skill",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "skill-investigate-ot-incident",
+   "path": "skills/investigate-ot-incident/SKILL.md",
+   "title": "Investigate an OT incident (defensive)",
+   "section": "skills",
+   "type": "agent-skill",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "skill-write-control-narrative",
+   "path": "skills/write-control-narrative/SKILL.md",
+   "title": "Write a control narrative",
+   "section": "skills",
+   "type": "agent-skill",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "sensors-transmitters-and-measurement",
+   "path": "control-systems/sensors-transmitters-and-measurement.md",
+   "title": "Sensors, transmitters and process measurement",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "sampling-filtering-and-signal-quality",
+   "path": "control-systems/sampling-filtering-and-signal-quality.md",
+   "title": "Sampling, filtering and signal quality",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "pid-tuning-and-derivative-action",
+   "path": "control-systems/pid-tuning-and-derivative-action.md",
+   "title": "PID tuning criteria and derivative action",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "control-valves-and-final-elements",
+   "path": "control-systems/control-valves-and-final-elements.md",
+   "title": "Control valves and final elements",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "advanced-regulatory-control",
+   "path": "control-systems/advanced-regulatory-control.md",
+   "title": "Advanced regulatory control: cascade, ratio, feedforward and multivariable interaction",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "loop-performance-and-common-mistakes",
+   "path": "control-systems/loop-performance-and-common-mistakes.md",
+   "title": "Loop performance assessment and common configuration mistakes",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "physical-layer-and-network-design",
+   "path": "industrial-communications/physical-layer-and-network-design.md",
+   "title": "Industrial communications: physical layer and network design",
+   "section": "industrial-communications",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "skill-troubleshoot-industrial-communications",
+   "path": "skills/troubleshoot-industrial-communications/SKILL.md",
+   "title": "Troubleshoot industrial communications",
+   "section": "skills",
+   "type": "agent-skill",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "stuxnet-defensive-lessons",
+   "path": "case-studies/stuxnet-defensive-lessons.md",
+   "title": "Stuxnet: defensive lessons for control engineers",
+   "section": "case-studies",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "modbus-rtu-and-tcp",
+   "path": "industrial-communications/modbus-rtu-and-tcp.md",
+   "title": "Modbus RTU and Modbus/TCP in practice",
+   "section": "industrial-communications",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "alarm-performance-metrics-and-audit",
+   "path": "hmi-scada/alarm-performance-metrics-and-audit.md",
+   "title": "Alarm performance metrics, bad-actor analysis and audit",
+   "section": "hmi-scada",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "alarm-philosophy-and-rationalization-template",
+   "path": "templates/alarm-philosophy-and-rationalization.md",
+   "title": "Alarm philosophy and rationalization template",
+   "section": "templates",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "ot-security-program-priorities",
+   "path": "ot-cybersecurity/ot-security-program-priorities.md",
+   "title": "OT security program priorities",
+   "section": "ot-cybersecurity",
+   "last_reviewed": "2026-12-23"
+  },
+  {
+   "id": "purdue-model-ics-architecture-and-risk",
+   "path": "ot-cybersecurity/purdue-model-ics-architecture-and-risk.md",
+   "title": "Purdue model, ICS architecture and risk by layer",
+   "section": "ot-cybersecurity",
+   "last_reviewed": "2026-12-24"
+  },
+  {
+   "id": "iec-61131-3-plc-programming-and-iec-61499",
+   "path": "standards/iec-61131-3-plc-programming-and-iec-61499.md",
+   "title": "IEC 61131-3 PLC programming, PLCopen safety and IEC 61499",
+   "section": "standards",
+   "last_reviewed": "2026-12-24"
+  },
+  {
+   "id": "control-system-investment-business-case",
+   "path": "control-systems/control-system-investment-business-case.md",
+   "title": "Building the business case for control-system investment and modernization",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-26"
+  },
+  {
+   "id": "control-investment-business-case-template",
+   "path": "templates/control-investment-business-case.md",
+   "title": "Control-system investment business case template",
+   "section": "templates",
+   "last_reviewed": "2026-12-26"
+  },
+  {
+   "id": "skill-build-control-investment-case",
+   "path": "skills/build-control-investment-case/SKILL.md",
+   "title": "Build a control-system investment case",
+   "section": "skills",
+   "type": "agent-skill",
+   "last_reviewed": "2026-12-26"
+  },
+  {
+   "id": "ai-assisted-code-generation-and-review",
+   "path": "ai-for-engineers/ai-assisted-code-generation-and-review.md",
+   "title": "AI-assisted code generation and review for control systems",
+   "section": "ai-for-engineers",
+   "last_reviewed": "2026-12-27"
+  },
+  {
+   "id": "skill-review-control-code",
+   "path": "skills/review-control-code/SKILL.md",
+   "title": "Review control code",
+   "section": "skills",
+   "type": "agent-skill",
+   "last_reviewed": "2026-12-27"
+  },
+  {
+   "id": "agentic-ai-attacks-on-ot",
+   "path": "ot-cybersecurity/agentic-ai-attacks-on-ot.md",
+   "title": "Agentic AI attacks on OT",
+   "section": "ot-cybersecurity",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "opc-ua-security-in-practice",
+   "path": "industrial-communications/opc-ua-security-in-practice.md",
+   "title": "OPC UA security in practice",
+   "section": "industrial-communications",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "profinet-design-diagnostics-and-security",
+   "path": "industrial-communications/profinet-design-diagnostics-and-security.md",
+   "title": "PROFINET design, diagnostics and security",
+   "section": "industrial-communications",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "colonial-pipeline-ransomware-lessons",
+   "path": "case-studies/colonial-pipeline-ransomware-lessons.md",
+   "title": "Colonial Pipeline ransomware: defensive lessons",
+   "section": "case-studies",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "pipedream-incontroller-defensive-lessons",
+   "path": "case-studies/pipedream-incontroller-defensive-lessons.md",
+   "title": "PIPEDREAM / INCONTROLLER: defensive lessons",
+   "section": "case-studies",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "secure-integration-of-ai-in-ot",
+   "path": "ai-for-engineers/secure-integration-of-ai-in-ot.md",
+   "title": "Secure integration of AI in OT",
+   "section": "ai-for-engineers",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "middle-east-ot-threat-landscape",
+   "path": "ot-cybersecurity/middle-east-ot-threat-landscape.md",
+   "title": "Middle East OT threat landscape",
+   "section": "ot-cybersecurity",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "ot-exposure-management",
+   "path": "ot-cybersecurity/ot-exposure-management.md",
+   "title": "OT exposure management",
+   "section": "ot-cybersecurity",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "wireless-exposure-in-industrial-environments",
+   "path": "ot-cybersecurity/wireless-exposure-in-industrial-environments.md",
+   "title": "Wireless exposure in industrial environments",
+   "section": "ot-cybersecurity",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "extended-ot-xot-scope",
+   "path": "ot-cybersecurity/extended-ot-xot-scope.md",
+   "title": "Extended OT (xOT) scope",
+   "section": "ot-cybersecurity",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "ot-soc-operating-models",
+   "path": "ot-cybersecurity/ot-soc-operating-models.md",
+   "title": "OT SOC operating models",
+   "section": "ot-cybersecurity",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "dcs-plc-scada-architectures-compared",
+   "path": "control-systems/dcs-plc-scada-architectures-compared.md",
+   "title": "DCS, PLC and SCADA architectures compared",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "supervisory-and-control-networks",
+   "path": "control-systems/supervisory-and-control-networks.md",
+   "title": "Supervisory and control networks",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "controller-redundancy-and-high-availability",
+   "path": "control-systems/controller-redundancy-and-high-availability.md",
+   "title": "Controller redundancy and high availability",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "control-network-topologies-and-redundancy",
+   "path": "industrial-communications/control-network-topologies-and-redundancy.md",
+   "title": "Control network topologies and redundancy",
+   "section": "industrial-communications",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "operator-stations-servers-and-time-synchronization",
+   "path": "hmi-scada/operator-stations-servers-and-time-synchronization.md",
+   "title": "Operator stations, servers and time synchronization",
+   "section": "hmi-scada",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "siemens-simatic-and-pcs-family",
+   "path": "control-systems/siemens-simatic-and-pcs-family.md",
+   "title": "Siemens SIMATIC and PCS family",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "rockwell-allen-bradley-logix-family",
+   "path": "control-systems/rockwell-allen-bradley-logix-family.md",
+   "title": "Rockwell Allen-Bradley Logix family",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "honeywell-experion-and-controledge-family",
+   "path": "control-systems/honeywell-experion-and-controledge-family.md",
+   "title": "Honeywell Experion and ControlEdge family",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "yokogawa-centum-and-prosafe-family",
+   "path": "control-systems/yokogawa-centum-and-prosafe-family.md",
+   "title": "Yokogawa CENTUM and ProSafe family",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "emerson-deltav-and-ovation-family",
+   "path": "control-systems/emerson-deltav-and-ovation-family.md",
+   "title": "Emerson DeltaV and Ovation family",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "abb-800xa-ac500-and-freelance-family",
+   "path": "control-systems/abb-800xa-ac500-and-freelance-family.md",
+   "title": "ABB 800xA, AC500 and Freelance family",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "schneider-modicon-and-ecostruxure-family",
+   "path": "control-systems/schneider-modicon-and-ecostruxure-family.md",
+   "title": "Schneider Modicon and EcoStruxure family",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "pc-based-control-beckhoff-and-br",
+   "path": "control-systems/pc-based-control-beckhoff-and-br.md",
+   "title": "PC-based control: Beckhoff and B&R",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "comparing-control-system-families",
+   "path": "control-systems/comparing-control-system-families.md",
+   "title": "Comparing control system families",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "skill-compare-control-system-families",
+   "path": "skills/compare-control-system-families/SKILL.md",
+   "title": "Compare control system families",
+   "section": "skills",
+   "type": "agent-skill",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "skill-review-control-network-architecture",
+   "path": "skills/review-control-network-architecture/SKILL.md",
+   "title": "Review a control network architecture",
+   "section": "skills",
+   "type": "agent-skill",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "ethernet-ip-and-cip-security",
+   "path": "industrial-communications/ethernet-ip-and-cip-security.md",
+   "title": "EtherNet/IP and CIP Security",
+   "section": "industrial-communications",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "opc-ua-architecture-and-modelling",
+   "path": "industrial-communications/opc-ua-architecture-and-modelling.md",
+   "title": "OPC UA architecture and information modelling",
+   "section": "industrial-communications",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "ethernet-apl-and-foundation-fieldbus",
+   "path": "industrial-communications/ethernet-apl-and-foundation-fieldbus.md",
+   "title": "Ethernet-APL and FOUNDATION Fieldbus",
+   "section": "industrial-communications",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "hart-wirelesshart-and-hart-ip",
+   "path": "industrial-communications/hart-wirelesshart-and-hart-ip.md",
+   "title": "HART, WirelessHART and HART-IP",
+   "section": "industrial-communications",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "profibus-commissioning-and-migration",
+   "path": "industrial-communications/profibus-commissioning-and-migration.md",
+   "title": "PROFIBUS commissioning and migration to PROFINET",
+   "section": "industrial-communications",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "secure-by-demand-ot-procurement",
+   "path": "ot-cybersecurity/secure-by-demand-ot-procurement.md",
+   "title": "Secure by Demand: OT product procurement",
+   "section": "ot-cybersecurity",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "secure-connectivity-principles",
+   "path": "ot-cybersecurity/secure-connectivity-principles.md",
+   "title": "Secure connectivity principles for OT",
+   "section": "ot-cybersecurity",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "risk-based-vulnerability-management",
+   "path": "ot-cybersecurity/risk-based-vulnerability-management.md",
+   "title": "Risk-based vulnerability management in OT",
+   "section": "ot-cybersecurity",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "definitive-ot-architecture-record",
+   "path": "ot-cybersecurity/definitive-ot-architecture-record.md",
+   "title": "The definitive OT architecture record",
+   "section": "ot-cybersecurity",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "mitre-attack-for-ics",
+   "path": "ot-cybersecurity/mitre-attack-for-ics.md",
+   "title": "MITRE ATT&CK for ICS",
+   "section": "ot-cybersecurity",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "nist-sp-800-82-in-practice",
+   "path": "standards/nist-sp-800-82-in-practice.md",
+   "title": "NIST SP 800-82 in practice",
+   "section": "standards",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "iec-62439-network-redundancy",
+   "path": "standards/iec-62439-network-redundancy.md",
+   "title": "IEC 62439 network redundancy",
+   "section": "standards",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "historian-architecture-and-security",
+   "path": "hmi-scada/historian-architecture-and-security.md",
+   "title": "Historian architecture and security",
+   "section": "hmi-scada",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "unified-namespace-and-sparkplug",
+   "path": "hmi-scada/unified-namespace-and-sparkplug.md",
+   "title": "Unified Namespace and Sparkplug",
+   "section": "hmi-scada",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "alarm-lifecycle-isa-18-2-implementation",
+   "path": "hmi-scada/alarm-lifecycle-isa-18-2-implementation.md",
+   "title": "Alarm lifecycle implementation per ISA-18.2",
+   "section": "hmi-scada",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "triton-trisis-defensive-lessons",
+   "path": "case-studies/triton-trisis-defensive-lessons.md",
+   "title": "TRITON / TRISIS: defensive lessons",
+   "section": "case-studies",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "ukraine-2015-defensive-lessons",
+   "path": "case-studies/ukraine-2015-defensive-lessons.md",
+   "title": "Ukraine 2015 power outage: defensive lessons",
+   "section": "case-studies",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "oldsmar-water-treatment-lessons",
+   "path": "case-studies/oldsmar-water-treatment-lessons.md",
+   "title": "Oldsmar water treatment: defensive lessons",
+   "section": "case-studies",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "bp-texas-city-process-safety-lessons",
+   "path": "case-studies/bp-texas-city-process-safety-lessons.md",
+   "title": "BP Texas City: process safety lessons",
+   "section": "case-studies",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "evaluating-ai-output-for-engineering",
+   "path": "ai-for-engineers/evaluating-ai-output-for-engineering.md",
+   "title": "Evaluating AI output for engineering work",
+   "section": "ai-for-engineers",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "rag-over-plant-documentation",
+   "path": "ai-for-engineers/rag-over-plant-documentation.md",
+   "title": "RAG over plant documentation",
+   "section": "ai-for-engineers",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "ot-tabletop-exercise-template",
+   "path": "templates/ot-tabletop-exercise-template.md",
+   "title": "OT tabletop exercise template",
+   "section": "templates",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "skill-assess-obsolescence",
+   "path": "skills/assess-obsolescence/SKILL.md",
+   "title": "Assess control-system obsolescence",
+   "section": "skills",
+   "type": "agent-skill",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "interlocks-permissives-trips-and-resets",
+   "path": "control-systems/interlocks-permissives-trips-and-resets.md",
+   "title": "Interlocks, permissives, trips and resets",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "control-modes-and-bumpless-transfer",
+   "path": "control-systems/control-modes-and-bumpless-transfer.md",
+   "title": "Control modes and bumpless transfer",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "startup-shutdown-and-recovery-logic",
+   "path": "control-systems/startup-shutdown-and-recovery-logic.md",
+   "title": "Startup, shutdown and recovery logic",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "state-machines-and-equipment-control",
+   "path": "control-systems/state-machines-and-equipment-control.md",
+   "title": "State machines and equipment control",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "motor-pump-and-drive-control-patterns",
+   "path": "control-systems/motor-pump-and-drive-control-patterns.md",
+   "title": "Motor, pump and drive control patterns",
+   "section": "control-systems",
+   "last_reviewed": "2026-12-31"
+  }
+ ]
 }

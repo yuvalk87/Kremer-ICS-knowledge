@@ -4,7 +4,7 @@
 
 Control at a different standard · Kremer ICS Academy
 
-**Current status:** 99 entries. The repository reached 100 entries on 2026-12-31; a full internal audit the same day removed unverified claims, and one entry (external repositories, which linked to offensive-security collections) was removed entirely rather than kept for the count. Counts by area: control systems 22, OT cybersecurity 16, Agent Skills 14, industrial communications 11, standards 8, HMI/SCADA 8, case studies 8, AI for engineers 6, templates 5 and prompts 1. The glossary is maintained separately and is not counted as an entry.
+**Current status:** 104 entries. The repository reached 100 entries on 2026-12-31; a full internal audit the same day removed unverified claims, and one entry (external repositories, which linked to offensive-security collections) was removed entirely rather than kept for the count, leaving 99. A first control-logic wave then added five entries (interlocks, control modes, startup/shutdown/recovery, state machines, motor/pump/drive patterns) under the maintenance policy. Counts by area: control systems 27, OT cybersecurity 16, Agent Skills 14, industrial communications 11, standards 8, HMI/SCADA 8, case studies 8, AI for engineers 6, templates 5 and prompts 1. The glossary is maintained separately and is not counted as an entry.
 
 ## Why this repository exists
 
@@ -38,7 +38,7 @@ This repository turns that repeated work into cumulative, reviewed knowledge. An
 | Area | Purpose |
 | --- | --- |
 | [`standards/`](standards/) | IEC, ISA and related standards explained for practice (8) |
-| [`control-systems/`](control-systems/) | Loops, instrumentation, safety, lifecycle and migration (22) |
+| [`control-systems/`](control-systems/) | Loops, instrumentation, safety, lifecycle and migration (27) |
 | [`ot-cybersecurity/`](ot-cybersecurity/) | Defensive architecture, access, backup and recovery (16) |
 | [`industrial-communications/`](industrial-communications/) | Fieldbus, industrial Ethernet and protocols (11) |
 | [`hmi-scada/`](hmi-scada/) | Operator interfaces, alarms and SCADA (8) |

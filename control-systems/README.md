@@ -40,3 +40,8 @@ Guidance must state its process and equipment scope. A rule that is safe in one 
 - [`schneider-modicon-and-ecostruxure-family.md`](schneider-modicon-and-ecostruxure-family.md): Modicon M580 and M340, X80 I/O, Control Expert, Process Expert and legacy migration
 - [`pc-based-control-beckhoff-and-br.md`](pc-based-control-beckhoff-and-br.md): Beckhoff TwinCAT and EtherCAT, B&R Automation Studio and POWERLINK, fit and limits
 - [`comparing-control-system-families.md`](comparing-control-system-families.md): neutral evaluation method without ranking or commercial recommendation
+- [`interlocks-permissives-trips-and-resets.md`](interlocks-permissives-trips-and-resets.md): permissive, interlock, trip, inhibit, bypass and reset; fail-safe, latching, first-out and restart
+- [`control-modes-and-bumpless-transfer.md`](control-modes-and-bumpless-transfer.md): manual/auto/cascade/remote/local, arbitration, tracking, initialization and bumpless transfer
+- [`startup-shutdown-and-recovery-logic.md`](startup-shutdown-and-recovery-logic.md): startup, shutdown, restart after power or communication loss, safe state and confirmation points
+- [`state-machines-and-equipment-control.md`](state-machines-and-equipment-control.md): equipment states, transitions, timeouts, abnormal transitions and recovery
+- [`motor-pump-and-drive-control-patterns.md`](motor-pump-and-drive-control-patterns.md): starters, VFDs, duty/standby, lead/lag, runtime balancing and failed-to-start/stop
