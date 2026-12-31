@@ -1,5 +1,8 @@
 # Stuxnet: Defensive Lessons for Control Engineers
 
+- **Area:** case studies / OT cybersecurity
+- **Scope:** Defensive lessons for control engineers from publicly reported Stuxnet material; exploit mechanics, attribution and unverified operational detail are out of scope.
+- **Reviewer:** Kremer ICS Academy
 - **Date or period:** Publicly reported from 2010; advisories and analyses cited below
 - **Industry:** Industrial control systems generally; the publicly analysed target was a specific enrichment process
 - **System or process:** Windows-based engineering and supervisory systems connected to programmable logic controllers

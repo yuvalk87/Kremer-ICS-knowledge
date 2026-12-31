@@ -75,7 +75,7 @@ Rockwell publishes lifecycle status per catalog number in four states: Active, A
 
 ## Sources
 
-- Rockwell Automation, FLEX 5000 I/O modules: EtherNet/IP connectivity, controller compatibility and redundancy topologies. https://www.rockwellautomation.com/en-in/products/hardware/i-o/5094-flex-5000-i-o.html
-- Rockwell Automation, CompactLogix 5380 controllers and Compact 5000 I/O system overview. https://www.rockwellautomation.com/en-il/products/hardware/programmable-controllers/compactlogix-5380-controllers/compactlogix-5380-controllers-and-compact-5000-i-o-system-overvi.html
-- Rockwell Automation, safety programmable controllers: ControlLogix, GuardLogix and CompactLogix lines. https://www.rockwellautomation.com/en-il/products/hardware/safety-products/safety-controllers.html
+- Rockwell Automation, FLEX 5000 I/O modules: EtherNet/IP connectivity, controller compatibility and redundancy topologies. https://www.rockwellautomation.com/en-us/products/hardware/i-o/5094-flex-5000-i-o.html
+- Rockwell Automation, CompactLogix 5380 controllers and Compact 5000 I/O system overview. https://www.rockwellautomation.com/en-us/products/hardware/programmable-controllers/compactlogix-5380-controllers.html
+- Rockwell Automation, safety programmable controllers: ControlLogix, GuardLogix and CompactLogix lines. https://www.rockwellautomation.com/en-us/products/hardware/safety-products/safety-controllers.html
 - Rockwell Automation, PlantPAx distributed control system selection guide, publication PROCES-SG003. https://literature.rockwellautomation.com/idc/groups/literature/documents/sg/proces-sg003_-en-p.pdf

@@ -5,6 +5,8 @@ description: Assess vendor, integrator or engineer remote access into an OT envi
 
 # Assess OT remote access
 
+- **Area:** skills
+- **Scope:** Assess vendor, integrator or engineer remote access into an OT environment against IEC 62443 zones-and-conduits principles, producing a gap list and remediation plan.
 - **Last reviewed:** 2026-12-23
 - **Reviewer:** Kremer ICS Academy
 - **Confidence:** high

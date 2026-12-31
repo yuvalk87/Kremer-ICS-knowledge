@@ -114,7 +114,9 @@ Field experience, not a standard requirement: the systems that fall outside the 
 
 ## Sources
 
-- Dragos, "OT Cybersecurity Quick Start Guide for IT Professionals", updated December 2026. https://hub.dragos.com/guide/ot-cs-quick-start-guide
+- Dragos, "OT Cybersecurity Quick Start Guide for IT Professionals", updated December 2026. Vendor guidance; the xOT framing is a vendor term and is used here as a scoping lens, not as a standard. https://hub.dragos.com/guide/ot-cs-quick-start-guide
+- Cybersecurity and Infrastructure Security Agency (CISA), "Foundations for OT Cybersecurity: Asset Inventory Guidance for Owners and Operators". Independent guidance on inventory scope, taxonomy by function and criticality, and lifecycle management. https://www.cisa.gov/resources-tools/resources/foundations-ot-cybersecurity-asset-inventory-guidance-owners-and-operators
+- National Institute of Standards and Technology (NIST), *Guide to Operational Technology (OT) Security*, SP 800-82 Rev. 3, 2023. Independent scope definition covering ICS, building automation, transportation, physical access and physical environment systems. https://csrc.nist.gov/pubs/sp/800/82/r3/final
 - SANS Institute, "The Five ICS Cybersecurity Critical Controls", 2022.
 - NIST SP 800-82 Rev. 3, "Guide to Operational Technology (OT) Security", 2023.
 - ISA/IEC 62443 series, security for industrial automation and control systems.

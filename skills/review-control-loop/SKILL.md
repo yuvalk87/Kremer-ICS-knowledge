@@ -5,6 +5,8 @@ description: Diagnose a misbehaving PID control loop and produce a ranked-cause 
 
 # Review a control loop
 
+- **Area:** skills
+- **Scope:** Diagnose a misbehaving PID control loop and produce a ranked-cause health report with safe next tests.
 - **Last reviewed:** 2026-12-23
 - **Reviewer:** Kremer ICS Academy
 - **Confidence:** high

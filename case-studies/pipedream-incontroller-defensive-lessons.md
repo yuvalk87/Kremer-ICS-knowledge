@@ -1,5 +1,8 @@
 # PIPEDREAM / INCONTROLLER: Defensive Lessons for Control Engineers
 
+- **Area:** case studies / OT cybersecurity
+- **Scope:** Defensive lessons from publicly reported PIPEDREAM / INCONTROLLER material, focused on engineering access, controller trust and detection; exploit detail is out of scope.
+- **Reviewer:** Kremer ICS Academy
 - **Date or period:** Publicly reported April 2022; the capability was assessed as developed before disclosure and not yet used for disruptive effect at the time of reporting
 - **Industry:** Energy and industrial automation generally; assessed targeting focused on electric and liquefied natural gas environments, with tooling applicable more broadly
 - **System or process:** Programmable logic controllers and OPC UA servers from multiple vendors, reached through ordinary industrial protocols

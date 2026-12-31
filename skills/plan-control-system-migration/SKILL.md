@@ -5,6 +5,8 @@ description: Plan a PLC, DCS or SCADA migration or conversion, including invento
 
 # Plan a control-system migration
 
+- **Area:** skills
+- **Scope:** Plan a PLC, DCS or SCADA migration or conversion, including inventory, logic mapping, equivalence testing, FAT/SAT and cutover with rollback.
 - **Last reviewed:** 2026-12-31
 - **Reviewer:** Kremer ICS Academy
 - **Confidence:** high

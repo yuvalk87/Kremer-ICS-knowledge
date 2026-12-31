@@ -1,5 +1,11 @@
 # Alarm Philosophy and Rationalization Template
 
+- **Area:** HMI/SCADA
+- **Scope:** Fill-in template for a site or unit alarm philosophy and alarm rationalization record, aligned with ISA-18.2 concepts; it does not replace the site safety, operations or management-of-change procedures.
+- **Last reviewed:** 2026-12-31
+- **Confidence:** medium; method structure is standard-based, while priorities, response times and shelving rules must be set from site risk and operations evidence.
+- **Reviewer:** Kremer ICS Academy
+
 Fill in every section for the site or unit. Delete guidance text before issue. An alarm with no defined operator action is not an alarm: reclassify it as an event, status indication or maintenance notification. See [`alarm-management.md`](../hmi-scada/alarm-management.md) and [`alarm-performance-metrics-and-audit.md`](../hmi-scada/alarm-performance-metrics-and-audit.md).
 
 ## 1. Scope and ownership
@@ -38,6 +44,11 @@ Adopt or adapt commonly cited ISA-18.2 / EEMUA 191 guidance after workload asses
 | Metric | Site target | Measurement method | Review cadence | Owner |
 | --- | --- | --- | --- | --- |
 | Average annunciated alarms per 10 min / hour / day |  |  |  |  |
+
+## Sources
+
+- International Society of Automation (ISA), ANSI/ISA-18.2, *Management of Alarm Systems for the Process Industries*. Obtain the current edition from ISA.
+- Repository entries: [`alarm-management.md`](../hmi-scada/alarm-management.md) and [`alarm-performance-metrics-and-audit.md`](../hmi-scada/alarm-performance-metrics-and-audit.md).
 | Peak alarms in any 10 minutes |  |  |  |  |
 | Time in flood (>10 alarms in 10 min) |  |  |  |  |
 | Top-10 alarm contribution |  |  |  |  |

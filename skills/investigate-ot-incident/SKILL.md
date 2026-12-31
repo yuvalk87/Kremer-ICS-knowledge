@@ -5,6 +5,8 @@ description: Structure the defensive response to a suspected OT cyber incident o
 
 # Investigate an OT incident (defensive)
 
+- **Area:** skills
+- **Scope:** Structure the defensive response to a suspected OT cyber incident or unexplained control-system behavior - timeline, evidence preservation, containment options, recovery and lessons learned.
 - **Last reviewed:** 2026-12-23
 - **Reviewer:** Kremer ICS Academy
 - **Confidence:** high

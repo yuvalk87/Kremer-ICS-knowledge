@@ -75,4 +75,4 @@ Yokogawa's lifecycle position is that upgrade paths for legacy systems are consi
 - Yokogawa, CENTUM VP system overview, TI 33K01A10-50E: architecture, generations, ProSafe-RS integration. http://web-material3.yokogawa.com/TI33K01A10-50E.pdf
 - Yokogawa, ProSafe-RS safety instrumented system overview for Vnet/IP, GS 32P01B10-01EN: SIL 3 certification, SCS and engineering stations. https://web-material3.yokogawa.com/GS32P01B10-01EN.pdf
 - Yokogawa, Vnet/IP security features, TI 33Y01B61-01E: dual-redundant 1 Gbps network and built-in countermeasures. https://web-material3.yokogawa.com/TI33Y01B61-01E_001.pdf
-- Yokogawa, ProSafe-RS Lite product page: SIL 2 scope and Vnet/IP integration. https://www.yokogawa.com/my/solutions/products-and-services/control/control-and-safety-system/safety-instrumented-systems-sis/process-safety-system-prosafe-rs-lite
+- Yokogawa, ProSafe-RS Lite product page: SIL 2 scope and Vnet/IP integration. https://www.yokogawa.com/solutions/products-and-services/control/control-and-safety-system/

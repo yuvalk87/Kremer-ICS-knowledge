@@ -4,6 +4,8 @@
 
 Control at a different standard · Kremer ICS Academy
 
+**Current status:** 77 reviewed entries, curated toward a 100-entry public milestone. Counts by area: control systems 22, Agent Skills 13, OT cybersecurity 11, standards 6, industrial communications 6, HMI/SCADA 5, AI for engineers 4, case studies 4, templates 4, prompts 1 and resources 1. The glossary is maintained separately and is not counted as an entry.
+
 ## Why this repository exists
 
 Control and OT engineers repeatedly search for the same standards, templates, failure patterns and practical explanations. Each person asks an AI tool, checks the answer, builds a document, and the knowledge disappears into a private chat or folder.
@@ -35,18 +37,18 @@ This repository turns that repeated work into cumulative, reviewed knowledge. An
 
 | Area | Purpose |
 | --- | --- |
-| [`standards/`](standards/) | IEC, ISA and related standards explained for practice |
-| [`control-systems/`](control-systems/) | Loops, instrumentation, safety, lifecycle and migration |
-| [`ot-cybersecurity/`](ot-cybersecurity/) | Defensive architecture, access, backup and recovery |
-| [`industrial-communications/`](industrial-communications/) | Fieldbus, industrial Ethernet and protocols |
-| [`hmi-scada/`](hmi-scada/) | Operator interfaces, alarms and SCADA |
-| [`ai-for-engineers/`](ai-for-engineers/) | AI in design, code, testing, migration and operations |
-| [`templates/`](templates/) | Reusable engineering documents and checklists |
-| [`case-studies/`](case-studies/) | Public incidents and projects, with sources |
-| [`prompts/`](prompts/) | Reviewed prompts for engineering work |
-| [`skills/`](skills/) | Agent Skills: reusable AI workflows for control and OT engineering tasks |
+| [`standards/`](standards/) | IEC, ISA and related standards explained for practice (6) |
+| [`control-systems/`](control-systems/) | Loops, instrumentation, safety, lifecycle and migration (22) |
+| [`ot-cybersecurity/`](ot-cybersecurity/) | Defensive architecture, access, backup and recovery (11) |
+| [`industrial-communications/`](industrial-communications/) | Fieldbus, industrial Ethernet and protocols (6) |
+| [`hmi-scada/`](hmi-scada/) | Operator interfaces, alarms and SCADA (5) |
+| [`ai-for-engineers/`](ai-for-engineers/) | AI in design, code, testing, migration and operations (4) |
+| [`templates/`](templates/) | Reusable engineering documents and checklists (4) |
+| [`case-studies/`](case-studies/) | Public incidents and projects, with sources (4) |
+| [`prompts/`](prompts/) | Reviewed prompts for engineering work (1) |
+| [`skills/`](skills/) | Agent Skills: reusable AI workflows for control and OT engineering tasks (13) |
 | [`glossary/`](glossary/) | Technical terms and definitions |
-| [`resources/`](resources/) | Credited links to related external repositories and resources |
+| [`resources/`](resources/) | Credited links to related external repositories and resources (1) |
 
 ## Quality rule
 

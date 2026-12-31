@@ -1,5 +1,7 @@
 # Roadmap
 
+Current state, 2026-12-31: 77 reviewed entries. Public milestone target: 100 entries, reached by closing real gaps rather than splitting entries. Stabilization work, licence, metadata normalization, source strengthening, glossary sorting and link checks, is part of reaching that milestone.
+
 ## Phase 1: Foundation
 
 - [x] Repository structure
@@ -39,7 +41,8 @@
 - [x] Agent Skills library: first 8 skills (loop review, HMI review, alarm rationalization, remote-access assessment, migration planning, FAT/SAT review, incident investigation, control narrative)
 - [x] Industrial-communications troubleshooting skill (layered physical/parameters/protocol/application diagnosis)
 - [x] Code-review skill (`review-control-code`): specification trace, PLCopen subset, semantic checks, verdict and proving tests
-- [ ] More skills: historian analysis, obsolescence assessment
+- [x] Family-comparison and control-network-architecture skills
+- [ ] More skills: historian analysis, obsolescence assessment, OT backup/restore audit
 
 ## Phase 4: Community
 
@@ -47,3 +50,14 @@
 - [ ] Maintainers for each knowledge area
 - [ ] Periodic review of stale entries
 - [ ] Searchable published site generated from the repository
+
+## Phase 3.5: Stabilization to 100 entries
+
+- [x] Add the MIT `LICENSE` file referenced by the README
+- [x] Normalize entry metadata: area, scope, confidence, reviewer and last review date
+- [x] Strengthen single-source OT entries with independent government or standards sources
+- [x] Replace signed vendor links and mixed country-site links with stable global manufacturer pages where available
+- [x] Sort and expand the glossary for architecture, topology, redundancy and control-system families
+- [ ] Add 23 gap-closing entries across industrial communications, OT cybersecurity, standards, HMI/SCADA, case studies, AI, templates and skills
+- [ ] Add an automated pre-push quality check for internal links, English-only content, duplicate IDs, missing paths and required metadata
+- [ ] Publish review and maintenance policy before the 100-entry announcement

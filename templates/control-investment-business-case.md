@@ -1,5 +1,11 @@
 # Control-System Investment Business Case Template
 
+- **Area:** control systems
+- **Scope:** Fill-in template for one control-system investment or modernization decision, covering alternatives, lifecycle cost, risk, deferral cost and post-project verification; financial assumptions must come from site policy and evidence.
+- **Last reviewed:** 2026-12-31
+- **Confidence:** medium; decision structure is established practice, while costs, benefits, discount rate and risk values are project-specific inputs.
+- **Reviewer:** Kremer ICS Academy
+
 Copy this template for one decision. Replace every placeholder. Delete rows that do not apply, and write "not applicable" with a reason where a reviewer would otherwise expect an entry.
 
 Method reference: [`control-systems/control-system-investment-business-case.md`](../control-systems/control-system-investment-business-case.md).
@@ -259,3 +265,8 @@ Complete after stable operation. Do not rewrite the original case; append actual
 Verification conclusion:
 
 > `<Benefits verified, partly verified or not verified; measurement period; normalization; concurrent changes; corrective actions and owners.>`
+
+## Sources
+
+- Repository method entry: [`control-system-investment-business-case.md`](../control-systems/control-system-investment-business-case.md).
+- Site finance policy, vendor lifecycle notices and project evidence must be cited in the completed case; no generic cost or benefit figure is supplied by this template.

@@ -1,5 +1,11 @@
 # HMI Style Guide Template
 
+- **Area:** HMI/SCADA
+- **Scope:** Fill-in template for a plant or project HMI style guide implementing a site HMI philosophy; it records display, navigation, colour, faceplate and acceptance decisions and does not replace ISA 101 or the site alarm philosophy.
+- **Last reviewed:** 2026-12-31
+- **Confidence:** medium; structure follows ISA 101 guidance, while site-specific choices must be decided with operators and validated on the installed platform.
+- **Reviewer:** Kremer ICS Academy
+
 A fill-in template for a plant or project HMI style guide, derived from the site HMI philosophy. It records decisions; it does not make them. Replace every placeholder, delete guidance notes, and keep the finished guide under change control with the philosophy and the graphics toolkit.
 
 Background: [`hmi-scada/isa-101-hmi-design.md`](../hmi-scada/isa-101-hmi-design.md). Alarm presentation decisions must match the site alarm philosophy; see [`hmi-scada/alarm-management.md`](../hmi-scada/alarm-management.md).

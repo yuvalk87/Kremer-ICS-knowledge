@@ -5,6 +5,8 @@ description: Review a control network architecture for topology, redundancy, rec
 
 # Review a control network architecture
 
+- **Area:** skills
+- **Scope:** Review a control network architecture for topology, redundancy, recovery time against process grace time, separation of supervisory and control traffic, single points of failure and proof testing.
 - **Last reviewed:** 2026-12-31
 - **Reviewer:** Kremer ICS Academy
 - **Confidence:** high

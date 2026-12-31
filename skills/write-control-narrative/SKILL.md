@@ -5,6 +5,8 @@ description: Write or review a control narrative or functional design descriptio
 
 # Write a control narrative
 
+- **Area:** skills
+- **Scope:** Write or review a control narrative or functional design description for a process unit, covering modes, sequences, interlocks, alarms and failure behavior.
 - **Last reviewed:** 2026-12-23
 - **Reviewer:** Kremer ICS Academy
 - **Confidence:** high

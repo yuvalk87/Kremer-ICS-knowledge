@@ -120,7 +120,9 @@ Field experience, not a standard requirement: the model matters less than the in
 
 ## Sources
 
-- Honeywell, "Operational Technology: Security Operations Centre", 2026. https://www.honeywell.com/us/en/insights/white-papers/comprehensive-ot-soc-guide
+- Honeywell, "Operational Technology: Security Operations Centre", 2026. Vendor guide with an India-focused regulatory context; operating-model options are treated as options to evaluate, not as a recommendation. https://www.honeywell.com/us/en/insights/white-papers/comprehensive-ot-soc-guide
+- National Institute of Standards and Technology (NIST), *Guide to Operational Technology (OT) Security*, SP 800-82 Rev. 3, 2023. Independent guidance on OT monitoring, incident response and safeguards under performance, reliability and safety constraints. https://csrc.nist.gov/pubs/sp/800/82/r3/final
+- National Cyber Security Centre (NCSC), "Secure connectivity principles for operational technology", Principle 6: Limit the impact of compromise. Independent guidance on segmentation, boundary controls and limiting compromise impact. https://www.ncsc.gov.uk/collection/operational-technology/secure-connectivity/principle-6
 - ISA/IEC 62443 series, security for industrial automation and control systems.
 - NIST SP 800-82 Rev. 3, "Guide to Operational Technology (OT) Security", 2023.
 - SANS Institute, "The Five ICS Cybersecurity Critical Controls", 2022.

@@ -5,6 +5,8 @@ description: Diagnose industrial communication faults layer by layer - physical 
 
 # Troubleshoot industrial communications
 
+- **Area:** skills
+- **Scope:** Diagnose industrial communication faults layer by layer - physical medium, parameters, protocol, application - and produce a ranked-cause report with safe next tests.
 - **Last reviewed:** 2026-12-23
 - **Reviewer:** Kremer ICS Academy
 - **Confidence:** high

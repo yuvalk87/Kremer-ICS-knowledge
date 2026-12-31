@@ -72,7 +72,7 @@ Schneider publishes lifecycle status per product reference, including end-of-com
 
 ## Sources
 
-- Schneider Electric, EcoStruxure Control Expert product range: common software for M340, M580, Premium, Momentum and Quantum, conversion tools. https://www.se.com/uk/en/product-range/548-ecostruxure-control-expert-unity-pro/
-- Schneider Electric, PAC programmable automation controllers: M580, M340 and X80 module positioning. https://www.se.com/be/en/product-subcategory/3950-pac-programmable-automation-controllers/?filter=business-1-industrial-automation-and-control
-- Schneider Electric, Modicon X80 I/Os product range: common modules for M580 and M340, Ethernet I/O architecture. https://www.se.com/my/en/product-range/61938-modicon-x80-i-os/?parent-subcategory-id=3950&filter=business-1-industrial-automation-and-control
-- Schneider Electric, FAQ on migrating M340 or Premium project data to M580 in Control Expert. https://www.se.com/nz/en/faqs/FAQ000275623/
+- Schneider Electric, EcoStruxure Control Expert product range: common software for M340, M580, Premium, Momentum and Quantum, conversion tools. https://www.se.com/us/en/product-range/548-ecostruxure-control-expert-unity-pro/
+- Schneider Electric, PAC programmable automation controllers: M580, M340 and X80 module positioning. https://www.se.com/us/en/product-subcategory/3950-pacs/
+- Schneider Electric, Modicon X80 I/Os product range: common modules for M580 and M340, Ethernet I/O architecture. https://www.se.com/us/en/product-range/61938-modicon-x80-i-os/
+- Schneider Electric, FAQ on migrating M340 or Premium project data to M580 in Control Expert. https://www.se.com/us/en/faqs/FAQ000275623/

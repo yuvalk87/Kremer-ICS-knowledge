@@ -5,6 +5,8 @@ description: Rationalize an alarm list or alarm database extract using ISA 18.2 
 
 # Rationalize alarms
 
+- **Area:** skills
+- **Scope:** Rationalize an alarm list or alarm database extract using ISA 18.2 lifecycle principles, producing a reviewed alarm table with justified priorities, setpoints, deadbands and operator actions. Use for alarm floods, nuisance alarms, or preparing an alarm database cleanup.
 - **Last reviewed:** 2026-12-23
 - **Reviewer:** Kremer ICS Academy
 - **Confidence:** high

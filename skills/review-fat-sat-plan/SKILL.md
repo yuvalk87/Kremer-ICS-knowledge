@@ -5,6 +5,8 @@ description: Review a factory or site acceptance test plan for a control system,
 
 # Review a FAT/SAT plan
 
+- **Area:** skills
+- **Scope:** Review a factory or site acceptance test plan for a control system, checking coverage of functions, interlocks, alarms, failure modes and punch-list discipline. Use before FAT, before SAT, or when a vendor test procedure looks thin.
 - **Last reviewed:** 2026-12-23
 - **Reviewer:** Kremer ICS Academy
 - **Confidence:** high

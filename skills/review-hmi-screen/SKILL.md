@@ -5,6 +5,8 @@ description: Review an operator HMI or SCADA screen against ISA 101 principles a
 
 # Review an HMI screen
 
+- **Area:** skills
+- **Scope:** Review an operator HMI or SCADA screen against ISA 101 principles and produce a severity-ranked findings list with concrete fixes.
 - **Last reviewed:** 2026-12-23
 - **Reviewer:** Kremer ICS Academy
 - **Confidence:** high

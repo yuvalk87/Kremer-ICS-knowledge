@@ -78,7 +78,7 @@ Automation Studio is B&R's integrated engineering environment covering controlle
 
 ## Sources
 
-- Beckhoff, PC-based control and TwinCAT 3 platform description: IEC 61131-3, C++, MATLAB and Simulink integration. https://www.beckhoff.com/en-ca/industries/assembly-and-handling-technology/
-- Beckhoff, water and wastewater technology page: EtherCAT, TwinCAT 3 and supported communication standards. https://www.beckhoff.com/en-gb/industries/process-industry/water-and-wastewater-treatment/
+- Beckhoff Information System, TwinCAT 3 documentation: engineering environment, IEC 61131-3 PLC programming, device integration and configuration activation. https://infosys.beckhoff.com/content/1033/el6090/2584719371.html?id=3586332871732189461
+- Beckhoff, TwinCAT 3 MATLAB / Simulink manual: integration of MATLAB and Simulink algorithms into TwinCAT 3. https://download.beckhoff.com/download/Document/automation/twincat3/MATLAB_Simulink_EN.pdf
 - B&R Industrial Automation, X20SL8101 SafeLOGIC controller: POWERLINK, openSAFETY, Automation Studio and SafeDESIGNER requirements, SIL 3 and PL e scope. https://www.br-automation.com/en/products/safety-technology/x20-system/cpus/x20sl8101/
 - B&R Industrial Automation, Ethernet POWERLINK certification test procedure: POWERLINK and openSAFETY device integration in Automation Studio. https://www.br-automation.com/fileadmin/POWERLINK-Certification_Test_Procedure_V1.2.5-EN-dd1066d7.pdf

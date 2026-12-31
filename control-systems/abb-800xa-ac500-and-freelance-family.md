@@ -72,6 +72,6 @@ ABB publishes evolution paths from heritage systems toward 800xA, Freelance or A
 
 ## Sources
 
-- ABB, control systems line card: System 800xA, Freelance and AC500 positioning. https://library.e.abb.com/public/aff0d07578b04fea9615a52942668cb5/ABB_Distributor_Line_Card_Final_27%20Aug%202020.pdf?x-sign=Ji9CkfynPQrNRX4COzILEJ%2FoJexNngMI7y0d4ycVfnE9y%2Fa1PQcsoczP4Cjyv449
-- ABB, Freelance 2024 introduction and getting started, document 3BDD012560-121: process stations, licensing and operating-system support. https://library.e.abb.com/public/51201debae9f4355b086e9c7b8efa44a/3BDD012560-121_A_en_Freelance%202024%20-%20Introduction%20Getting%20Started.pdf?x-sign=MmUrhQ68GKMT%2BoQceYqPzZDyrjt7CsPXSyQ%2BagM6uhY3wvfzEOgcONRYMyGOF8rA
-- ABB, System 800xA PLC HMI embedded connectivity: integration of ABB and third-party controllers. https://library.e.abb.com/public/f9cee9a4afac4b74ae98b9dd57312a6d/3BSE076931%20en%20B%20System%20800xA%20PLC%20HMI%20-%20Embedded%20Connectivity%20in%20800xA%20for%20PLC-type%20controllers.pdf?x-sign=wL9wdxdmRawHqcnybZu7zvlDE9Gvy2bWBUg6gvjTv/BOtbyAGzBgA3Vilx+Rkxhr
+- ABB, System 800xA DCS product page: process, electrical, safety and telecoms integration positioning. https://new.abb.com/control-systems/system-800xa/800xa-dcs
+- ABB, Freelance 2024 product page: PROFINET support, Ethernet-APL integration, Module Type Package, OPC UA / NAMUR Open Architecture support and Windows 11 operation. https://www.abb.com/global/en/areas/automation/control-systems/freelance/system/freelance-2024
+- ABB, Freelance Engineering product page: integrated engineering for Freelance controllers and operator stations, IEC 61131-3 languages, AC 700F and AC 900F scope. https://www.abb.com/global/en/areas/automation/control-systems/freelance/engineering

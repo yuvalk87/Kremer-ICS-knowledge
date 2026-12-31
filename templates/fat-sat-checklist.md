@@ -1,5 +1,6 @@
 # FAT / SAT Checklist for Control and Instrumentation Systems
 
+- **Area:** templates
 - **Purpose:** Provide a practical, evidence-based checklist for Factory Acceptance Testing (FAT) and Site Acceptance Testing (SAT) of control, instrumentation, HMI/SCADA and related OT systems, so defects are found at the cheapest stage and acceptance is documented rather than assumed.
 - **Scope:** DCS, PLC, SCADA/HMI, safety-related control functions as tested under site procedures, field instrumentation interfaces, historian and alarm systems, and packaged-unit control interfaces. It supports project acceptance; it does not replace the contract, vendor test procedures, functional safety validation, or site commissioning and start-up procedures.
 - **When to use:** FAT at the vendor or integrator facility before shipment; SAT after installation and loop checking at site, before or as part of commissioning. Adapt the checklist to the project test plan and delete items that genuinely do not apply, recording why.

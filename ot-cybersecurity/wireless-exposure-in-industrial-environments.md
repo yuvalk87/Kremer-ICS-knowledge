@@ -103,6 +103,8 @@ Field experience, not a standard requirement: wireless findings in plants are us
 
 ## Sources
 
-- Nozomi Networks Labs, "OT/IoT Cybersecurity Trends and Insights", 2025 2H Review, February 2026. https://www.nozominetworks.com/ot-iot-cybersecurity-trends-insights-february-2026
+- Nozomi Networks Labs, "OT/IoT Cybersecurity Trends and Insights", 2025 2H Review, February 2026. Vendor telemetry; treat percentages as sample-specific, not market-wide fact. https://www.nozominetworks.com/ot-iot-cybersecurity-trends-insights-february-2026
+- National Cyber Security Centre (NCSC), "Secure connectivity principles for operational technology", Principle 4: Use standardised and secure protocols. Independent government guidance on secure protocols, boundary brokering and restricting industrial protocols to isolated OT segments. https://www.ncsc.gov.uk/collection/operational-technology/secure-connectivity/principle-4
+- Cybersecurity and Infrastructure Security Agency (CISA), "Internet Exposure Reduction Guidance". Independent guidance on identifying exposed assets, removing unnecessary exposure and securing necessary remote access. https://www.cisa.gov/resources-tools/resources/exposure-reduction
 - IEEE 802.11w, protected management frames.
 - ISA/IEC 62443 series, security for industrial automation and control systems.

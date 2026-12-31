@@ -1,5 +1,8 @@
 # Colonial Pipeline Ransomware: Defensive Lessons for Control Engineers
 
+- **Area:** case studies / OT cybersecurity
+- **Scope:** Defensive lessons from the publicly reported Colonial Pipeline ransomware incident, focused on IT/OT dependency, shutdown decision-making and recovery readiness.
+- **Reviewer:** Kremer ICS Academy
 - **Date or period:** May 2021
 - **Industry:** Liquid fuel pipeline operations, United States
 - **System or process:** Corporate information technology systems supporting a pipeline operator; operational technology was shut down by the operator as a precaution

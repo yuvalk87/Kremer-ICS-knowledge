@@ -5,6 +5,8 @@ description: Review IEC 61131-3 PLC/DCS application code (human-written or AI-ge
 
 # Review control code
 
+- **Area:** skills
+- **Scope:** Review IEC 61131-3 PLC/DCS application code (human-written or AI-generated) against its specification, a project subset of PLCopen Coding Guidelines, and semantic failure-state checks, producing a findings report with severity, evidence and acceptance tests.
 - **Last reviewed:** 2026-12-27
 - **Reviewer:** Kremer ICS Academy
 - **Confidence:** high for the review method; findings on any specific code depend entirely on the specification and target-platform data supplied.

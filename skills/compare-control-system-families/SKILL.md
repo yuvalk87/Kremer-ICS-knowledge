@@ -5,6 +5,8 @@ description: Compare control system families neutrally for selection or migratio
 
 # Compare control system families
 
+- **Area:** skills
+- **Scope:** Compare control system families neutrally for selection or migration, using plant fit, installed base, engineering tools, network, safety integration, lifecycle, spares, local skills and migration cost drivers.
 - **Last reviewed:** 2026-12-31
 - **Reviewer:** Kremer ICS Academy
 - **Confidence:** high as method; every family-specific claim must be re-verified against the manufacturer at evaluation time

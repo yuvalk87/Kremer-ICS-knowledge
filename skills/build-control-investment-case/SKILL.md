@@ -5,6 +5,8 @@ description: Build or review an auditable business case for control-system inves
 
 # Build a control-system investment case
 
+- **Area:** skills
+- **Scope:** Build or review an auditable business case for control-system investment, upgrade or modernization, comparing alternatives including do-nothing over a defined study period, with baselined benefits, lifecycle costs, NPV/LCC/payback, sensitivity and break-even thresholds.
 - **Last reviewed:** 2026-12-26
 - **Reviewer:** Yuval Kremer
 - **Confidence:** medium
