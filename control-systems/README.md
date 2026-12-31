@@ -31,3 +31,12 @@ Guidance must state its process and equipment scope. A rule that is safe in one 
 - [`dcs-plc-scada-architectures-compared.md`](dcs-plc-scada-architectures-compared.md): where DCS, PLC and SCADA each fit, hybrid plants and migration paths
 - [`supervisory-and-control-networks.md`](supervisory-and-control-networks.md): control, supervisory and engineering traffic separation, historian and engineering station placement
 - [`controller-redundancy-and-high-availability.md`](controller-redundancy-and-high-availability.md): hot standby, bumpless transfer, common-cause failure and proof testing
+- [`siemens-simatic-and-pcs-family.md`](siemens-simatic-and-pcs-family.md): S7 generations, PCS 7 and PCS neo, PROFINET, lifecycle milestones and migration
+- [`rockwell-allen-bradley-logix-family.md`](rockwell-allen-bradley-logix-family.md): ControlLogix, CompactLogix, PlantPAx, EtherNet/IP, Studio 5000 and lifecycle discipline
+- [`honeywell-experion-and-controledge-family.md`](honeywell-experion-and-controledge-family.md): Experion PKS, ControlEdge, Safety Manager and staged TDC 3000 / TPS migration
+- [`yokogawa-centum-and-prosafe-family.md`](yokogawa-centum-and-prosafe-family.md): CENTUM VP, ProSafe-RS, Vnet/IP and continuity strategy
+- [`emerson-deltav-and-ovation-family.md`](emerson-deltav-and-ovation-family.md): DeltaV, Ovation, CHARMs electronic marshalling and industry split
+- [`abb-800xa-ac500-and-freelance-family.md`](abb-800xa-ac500-and-freelance-family.md): System 800xA, Freelance, AC500 and heritage evolution
+- [`schneider-modicon-and-ecostruxure-family.md`](schneider-modicon-and-ecostruxure-family.md): Modicon M580 and M340, X80 I/O, Control Expert, Process Expert and legacy migration
+- [`pc-based-control-beckhoff-and-br.md`](pc-based-control-beckhoff-and-br.md): Beckhoff TwinCAT and EtherCAT, B&R Automation Studio and POWERLINK, fit and limits
+- [`comparing-control-system-families.md`](comparing-control-system-families.md): neutral evaluation method without ranking or commercial recommendation
