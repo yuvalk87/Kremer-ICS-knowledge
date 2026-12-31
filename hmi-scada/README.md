@@ -20,3 +20,4 @@ The goal is one clear operational truth, even when different users need differen
 - [`alarm-management.md`](alarm-management.md): ISA 18.2 alarm lifecycle and rationalization
 - [`alarm-performance-metrics-and-audit.md`](alarm-performance-metrics-and-audit.md): alarm KPIs, bad-actor analysis, flood/chattering/stale diagnosis and audit
 - [`historian-data-quality.md`](historian-data-quality.md): historian data quality, compression and trust
+- [`operator-stations-servers-and-time-synchronization.md`](operator-stations-servers-and-time-synchronization.md): thin clients, server redundancy, OT virtualization, NTP versus PTP and one plant clock

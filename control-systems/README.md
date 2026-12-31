@@ -28,3 +28,6 @@ Guidance must state its process and equipment scope. A rule that is safe in one 
 - [`management-of-change-and-bypasses.md`](management-of-change-and-bypasses.md): MOC discipline and controlled bypasses
 - [`smart-instrumentation-and-hart-diagnostics.md`](smart-instrumentation-and-hart-diagnostics.md): smart instruments, HART diagnostics and NAMUR NE 107
 - [`control-system-investment-business-case.md`](control-system-investment-business-case.md): baselines, benefit and lifecycle-cost registers, NPV, payback, sensitivity and non-monetized safety, compliance and cyber effects
+- [`dcs-plc-scada-architectures-compared.md`](dcs-plc-scada-architectures-compared.md): where DCS, PLC and SCADA each fit, hybrid plants and migration paths
+- [`supervisory-and-control-networks.md`](supervisory-and-control-networks.md): control, supervisory and engineering traffic separation, historian and engineering station placement
+- [`controller-redundancy-and-high-availability.md`](controller-redundancy-and-high-availability.md): hot standby, bumpless transfer, common-cause failure and proof testing

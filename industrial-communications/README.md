@@ -22,3 +22,4 @@ Entries should distinguish protocol facts from vendor-specific implementation gu
 - [`modbus-rtu-and-tcp.md`](modbus-rtu-and-tcp.md): data model, addressing offsets, byte and word order, polling timing, exceptions and security limits
 - [`opc-ua-security-in-practice.md`](opc-ua-security-in-practice.md): application, user and transport security, certificates, discovery and authorization
 - [`profinet-design-diagnostics-and-security.md`](profinet-design-diagnostics-and-security.md): device identity, conformance classes, topology, diagnostics, PROFIsafe and security boundary
+- [`control-network-topologies-and-redundancy.md`](control-network-topologies-and-redundancy.md): star, ring and dual-path topologies, MRP, PRP, HSR, RSTP and recovery time versus grace time
