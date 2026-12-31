@@ -59,11 +59,6 @@
       "title": "Glossary"
     },
     {
-      "id": "resources",
-      "path": "resources/",
-      "title": "Resources"
-    },
-    {
       "id": "skills",
       "path": "skills/",
       "title": "Agent Skills"
@@ -138,13 +133,6 @@
       "path": "case-studies/yokogawa-eneos-ai-control.md",
       "title": "Yokogawa and ENEOS AI control case study",
       "section": "case-studies",
-      "last_reviewed": "2026-12-23"
-    },
-    {
-      "id": "external-repositories",
-      "path": "resources/external-repositories.md",
-      "title": "External repositories",
-      "section": "resources",
       "last_reviewed": "2026-12-23"
     },
     {

@@ -9,7 +9,7 @@
 
 ## Summary
 
-An OT security operations centre is not an IT SOC with a different logo. It must monitor around the clock without endangering continuous processes, interpret alerts in process context, and coordinate response with people who can act on the plant. Three operating models cover most real deployments: a separate on-premises OT SOC, a hybrid model with parallel IT and OT monitoring under shared governance, and a converged SOC unifying both under one framework with logical separation. The right choice depends on regulatory pressure, staffing, site count and maturity, not fashion. Whichever model is chosen, the same building blocks decide success: segmented architecture, asset and vulnerability visibility, ICS-aware detection, OT-specific playbooks, named site contacts, and analysts who understand both security and the process.
+An OT security operations centre is not an IT SOC with a different logo. It must monitor around the clock without endangering continuous processes, interpret alerts in process context, and coordinate response with people who can act on the plant. The DSCI-Honeywell report presents three operating models: a separate on-premises OT SOC, a hybrid model with parallel IT and OT monitoring under shared governance, and a converged SOC unifying both under one framework with logical separation. The right choice depends on regulatory pressure, staffing, site count and maturity, not fashion. Whichever model is chosen, the same building blocks decide success: segmented architecture, asset and vulnerability visibility, ICS-aware detection, OT-specific playbooks, named site contacts, and analysts who understand both security and the process.
 
 ## Key concepts
 
@@ -17,7 +17,7 @@ An OT security operations centre is not an IT SOC with a different logo. It must
 
 OT environments run 24/7, contain legacy systems with multi-decade lifespans, and manage safety-critical processes. As IT, IIoT and cloud connections dissolve the old air gap, exposure grows to ransomware, supply chain compromise, credential abuse and targeted cyber-physical attack. Reactive, audit-driven security cannot keep up; the OT SOC exists to move the plant to continuous, risk-based monitoring and response.
 
-The constraints are structural. OT security typically receives a small share of the cybersecurity budget, often under 20 percent in the report's framing, and investment tends to be project-based and compliance-driven rather than programmatic. Specialists with dual ICS and security expertise are scarce, with hiring cycles of many months. And the infrastructure cannot change quickly: firmware updates and segmentation projects need extensive planning around production. Any SOC model that ignores these constraints will be designed for a plant that does not exist.
+The constraints are structural. In the report's framing for the sectors and country it covers, OT security receives a small share of the cybersecurity budget and investment tends to be project-based and compliance-driven rather than programmatic; no budget percentage is quoted here because the report framing does not state a sample for it. The report also describes specialists with dual ICS and security expertise as scarce, with hiring cycles of many months. And the infrastructure cannot change quickly: firmware updates and segmentation projects need extensive planning around production. Any SOC model that ignores these constraints will be designed for a plant that does not exist.
 
 ### Model 1: Separate on-premises OT SOC
 
@@ -63,7 +63,7 @@ The report's challenge list reads like a field diary:
 
 ### AI and automation: augmentation with guardrails
 
-AI helps where OT SOCs are weakest: analyst scarcity and alert volume. The report points to simulation-based training that accelerates OT upskilling, anomaly detection that distinguishes process fluctuation from genuine attack, alert prioritization by operational criticality so an anomaly on a safety PLC outranks noise, and correlation that merges IDS alerts with engineering logs and maintenance events to separate benign work from malicious action. A 2025 Splunk survey cited in the report found 59 percent of respondents reporting SOC efficiency moderately or significantly boosted by AI; that figure is Splunk survey data, not a Honeywell measurement.
+The report presents AI as help for analyst scarcity and alert volume. It points to simulation-based training that accelerates OT upskilling, anomaly detection that distinguishes process fluctuation from genuine attack, alert prioritization by operational criticality so an anomaly on a safety PLC outranks noise, and correlation that merges IDS alerts with engineering logs and maintenance events to separate benign work from malicious action. A 2025 Splunk survey cited in the report found 59 percent of that survey's respondents reporting SOC efficiency moderately or significantly boosted by AI; that figure is Splunk survey data from its respondent sample (sample size and respondent mix not stated in this entry), not a Honeywell measurement and not a rate for OT SOCs in general.
 
 The guardrail is the same as elsewhere in OT: AI may read, correlate and recommend; people approve actions that affect the process. Automated containment belongs only where operations has pre-approved the action, its bounds and its rollback.
 
@@ -115,7 +115,7 @@ Field experience, not a standard requirement: the model matters less than the in
 
 - This entry synthesizes one vendor-linked report (DSCI-Honeywell, 2025) focused on India, including its regulatory framework (CEA Directions 2021, NCIIPC, CERT-In). The operating models and challenges generalize; the compliance mapping does not transfer directly to other jurisdictions.
 - Honeywell sells OT security products and services, including SOC offerings, and DSCI is an industry body; treat model recommendations as vendor-linked guidance, not neutral standard text. Weigh model recommendations against your own staffing, regulatory and site constraints.
-- Several figures are cited from third-party surveys (for example the 59 percent AI-efficiency figure, from a Splunk survey) and Honeywell data with limited methodology detail in the report. Verify before using them in a business case.
+- The 59 percent AI-efficiency figure comes from a 2025 Splunk survey cited in the report, with sample size and respondent mix not stated here; other report figures rest on Honeywell data with limited methodology detail. Verify before using any of them in a business case.
 - The report's three-tier vision of sectoral SOCs, regional nodes and a national fusion centre is a policy proposal for India, not an established structure elsewhere.
 
 ## Sources

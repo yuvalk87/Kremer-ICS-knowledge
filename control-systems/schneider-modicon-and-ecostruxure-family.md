@@ -23,7 +23,7 @@ EcoStruxure Control Expert is the common programming, debugging and operating so
 
 ### Network
 
-Native Ethernet is the architectural centre: controller backbones, Ethernet I/O drops, and device integration over Modbus TCP and EtherNet/IP, with fieldbus options through X80 communication modules for installed-base protocols. Schneider's own Modicon heritage is Modbus, and Modbus TCP remains a first-class integration path rather than an afterthought, which matters in plants full of Modbus devices.
+Native Ethernet is the architectural centre: controller backbones, Ethernet I/O drops, and device integration over Modbus TCP and EtherNet/IP (for example the BMENOC0302 communication module acts as an interface between an M580 and other Ethernet devices via Modbus/TCP and EtherNet/IP, with I/O scanner and messaging services), with fieldbus options through X80 communication modules for installed-base protocols (Schneider lists AS-i, CANopen, PROFIBUS DP, serial Modbus/ASCII and legacy Interbus-S support in the X80 range). Modbus TCP is a supported device-integration path in its own right, which matters in plants full of Modbus devices.
 
 ### Lifecycle discipline
 
@@ -69,7 +69,6 @@ Schneider publishes lifecycle status per product reference on official product p
 
 - Specific end-of-commercialization and service dates for individual M340, Quantum, Premium and Momentum references were not verified here and are deliberately not stated.
 - Redundancy, safety and capacity figures depend on exact CPU references; verify against current datasheets.
-- Audit note (2026-12-31): Modbus TCP / EtherNet/IP device integration and fieldbus-module scope are summarized without a direct primary source cited in this entry; verify per reference.
 
 ## Sources
 
@@ -77,3 +76,5 @@ Schneider publishes lifecycle status per product reference on official product p
 - Schneider Electric, PAC programmable automation controllers: M580, M340 and X80 module positioning. https://www.se.com/us/en/product-subcategory/3950-pacs/
 - Schneider Electric, Modicon X80 I/Os product range: common modules for M580 and M340, Ethernet I/O architecture. https://www.se.com/us/en/product-range/61938-modicon-x80-i-os/
 - Schneider Electric, EcoStruxure Process Expert for AVEVA System Platform: object-oriented process engineering and libraries. https://www.se.com/be/en/product-range/55570689-ecostruxure-process-expert-for-aveva-system-platform/
+- Schneider Electric, BMENOC0302 communication module, Modicon M580: interface to other Ethernet devices via Modbus/TCP and EtherNet/IP, embedded EtherNet/IP and Modbus TCP server and client. https://www.se.com/us/en/product/BMENOC0302/communication-module-modicon-m580-performance-ethernet-ip-modbus-tcp/
+- Schneider Electric, Modicon X80 I/Os product range: fieldbus and protocol support including AS-i, CANopen, PROFIBUS DP, serial (Modbus and ASCII) and legacy Interbus-S, and retention of legacy fieldbus networks with dedicated X80 communication modules and gateways. https://www.se.com/my/en/product-range/61938-modicon-x80-i-os/?parent-subcategory-id=3950&filter=business-1-industrial-automation-and-control

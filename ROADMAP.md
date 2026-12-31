@@ -1,6 +1,6 @@
 # Roadmap
 
-Current state, 2026-12-31: 100 reviewed entries. The 100-entry milestone was reached by closing real gaps rather than splitting entries, after stabilization work on licence, metadata, sources, glossary and links. A public announcement is a separate maintainer decision and has not been made.
+Current state, 2026-12-31: 99 reviewed entries. The repository reached 100 entries that day; a full internal audit then removed unverified claims across the repository, and the external-repositories entry was removed entirely because it linked to offensive-security collections. Quality over count: the milestone does not justify keeping material that is not verified or not suitable. A public announcement is a separate maintainer decision and has not been made.
 
 ## Phase 1: Foundation
 
@@ -61,4 +61,5 @@ Current state, 2026-12-31: 100 reviewed entries. The 100-entry milestone was rea
 - [x] Sort and expand the glossary for architecture, topology, redundancy and control-system families
 - [x] Add 23 gap-closing entries across industrial communications, OT cybersecurity, standards, HMI/SCADA, case studies, AI, templates and skills (100 entries reached 2026-12-31)
 - [ ] Add an automated pre-push quality check for internal links, English-only content, duplicate IDs, missing paths and required metadata
-- [ ] Publish review and maintenance policy before the 100-entry announcement
+- [x] Full internal audit of all entries against primary sources; unverified claims removed or verified, external-repositories entry removed (99 entries, 2026-12-31)
+- [ ] Publish review and maintenance policy before any public announcement

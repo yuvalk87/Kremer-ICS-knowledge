@@ -1,4 +1,4 @@
-# OT Exposure Management: From 111,000 Vulnerable Devices to the 3,800 That Matter
+# OT Exposure Management: From 111,000 Vulnerable Devices to the 3,800 That Matter in Claroty's 2025 Sample
 
 - **Area:** OT cybersecurity
 - **Scope:** How to prioritize OT remediation when the vulnerability list is far longer than the maintenance windows: combining known exploited vulnerabilities, ransomware linkage and insecure internet connectivity into an exposure funnel, and running the scoping, discovery, prioritization, validation and mobilization cycle. Defensive only; no exploit detail.
@@ -9,7 +9,7 @@
 
 ## Summary
 
-Counting critical CVEs is a poor way to run OT security. The list is enormous, most entries have no known exploit, and patching at that scale would consume every outage window for years. Exposure management asks a narrower question: which devices combine a vulnerability that is actually being exploited, a link to ransomware activity, and a connection an attacker can actually reach? In Claroty's 2025 dataset that funnel shrank more than 111,000 devices with known exploited vulnerabilities down to about 3,800 devices, 0.4 percent of the sample. That is a list a plant can work through. The rest of the program is a cycle: scope to the processes that matter, discover what is really connected, prioritize by exploitability and business impact, validate that the attack path exists, and mobilize the fix into normal engineering workflow.
+Counting critical CVEs is a poor way to run OT security. The list is enormous, and patching at that scale would consume outage windows needed for other work. Exposure management asks a narrower question: which devices combine a vulnerability that is actually being exploited, a link to ransomware activity, and a connection an attacker can actually reach? In Claroty's 2025 dataset that funnel shrank more than 111,000 devices with known exploited vulnerabilities down to about 3,800 devices, 0.4 percent of the sample. That is a list a plant can work through. The rest of the program is a cycle: scope to the processes that matter, discover what is really connected, prioritize by exploitability and business impact, validate that the attack path exists, and mobilize the fix into normal engineering workflow.
 
 ## Key concepts
 
@@ -17,21 +17,21 @@ Counting critical CVEs is a poor way to run OT security. The list is enormous, m
 
 Claroty analyzed more than 940,000 OT devices in 270 organizations. The headline numbers, in funnel order:
 
-- **12 percent of devices** carried at least one known exploited vulnerability (KEV), more than 111,000 devices. Forty percent of organizations had such assets insecurely connected to the internet.
-- **7 percent of devices** carried KEVs linked to known ransomware samples and actors; 31 percent of organizations had those assets insecurely connected.
+- **12 percent of sampled devices** carried at least one known exploited vulnerability (KEV), more than 111,000 devices. Forty percent of sampled organizations had such assets insecurely connected to the internet.
+- **7 percent of sampled devices** carried KEVs linked to known ransomware samples and actors; 31 percent of sampled organizations had those assets insecurely connected.
 - Combining all three conditions, KEV plus ransomware linkage plus insecure internet connectivity, left about **3,800 devices, 0.4 percent** of the sample.
 
 Two structural facts explain the top of the funnel. More than a quarter of KEVs are associated with Windows, and HMIs and engineering workstations are Windows machines, so ordinary IT vulnerabilities land directly in the control room. And insecure connectivity is common: devices connected straight to the internet, with public addresses that scanning services can map, rather than behind a controlled remote access path.
 
-Sector detail shows where the risk concentrates. In manufacturing, 96,387 devices (13 percent) had confirmed KEVs, 65,473 (9.1 percent) had KEVs linked to ransomware, and 3,269 devices (0.5 percent) combined ransomware-linked KEVs with insecure connectivity, present in 43 percent of manufacturing organizations. Natural resources showed a smaller device count but the highest combined percentage, 0.7 percent. Logistics and transportation had far fewer KEV-bearing devices, 1.6 percent, which likely reflects a different asset mix rather than better security.
+Sector detail in the same Claroty sample shows where the counted risk concentrated. Among sampled manufacturing devices, 96,387 (13 percent) had confirmed KEVs, 65,473 (9.1 percent) had KEVs linked to ransomware, and 3,269 devices (0.5 percent) combined ransomware-linked KEVs with insecure connectivity, present in 43 percent of sampled manufacturing organizations. Sampled natural resources devices showed a smaller device count but the highest combined percentage in the sample, 0.7 percent. Sampled logistics and transportation devices had far fewer KEV-bearing devices, 1.6 percent; the sample alone does not establish whether that reflects asset mix, security posture, or both.
 
 ### The risk is not theoretical
 
-More than 12 percent of organizations in the research had OT assets communicating with malicious domains: 14 percent in manufacturing, 13 percent in logistics and transportation, 12 percent in natural resources. Whatever the explanation in each case, misconfiguration, compromised host or stray software phoning home, a control network asset talking to a known-bad destination is a finding that deserves an owner and a date, not a shrug.
+More than 12 percent of sampled organizations in Claroty's 2025 research had OT assets communicating with malicious domains: 14 percent of sampled manufacturing organizations, 13 percent of sampled logistics and transportation organizations, and 12 percent of sampled natural resources organizations. Whatever the explanation in each case, misconfiguration, compromised host or stray software phoning home, a control network asset talking to a known-bad destination is a finding that deserves an owner and a date, not a shrug.
 
 ### Remote access tool sprawl
 
-Connectivity risk is not only direct internet exposure. Claroty's earlier research (September 2024, cited in the 2025 report) found 55 percent of organizations running four or more remote access tools in the OT environment and 33 percent running six or more. Most of these tools were not enterprise-grade: 79 percent of organizations had more than two non-enterprise-grade remote access tools installed on OT devices. Every additional tool is another account store, another update cycle nobody owns, and another path that bypasses the one controlled front door. Consolidation is a security control, not housekeeping.
+Connectivity risk is not only direct internet exposure. Claroty's earlier research (September 2024, cited in the 2025 report; sample size not stated in this entry) found 55 percent of the organizations in that research running four or more remote access tools in the OT environment and 33 percent running six or more. In that same research, 79 percent of organizations had more than two non-enterprise-grade remote access tools installed on OT devices. These are shares of that research sample, not of all organizations. Every additional tool is another account store, another update cycle nobody owns, and another path that bypasses the one controlled front door. Consolidation is a security control, not housekeeping.
 
 ### Why CVSS alone misleads in OT
 
@@ -70,7 +70,7 @@ A CVSS score describes a flaw in the abstract. It does not know whether the vuln
 - Patching by CVSS order while internet-facing devices with exploited flaws wait for the same outage window.
 - Building an asset inventory and stopping there. A catalog does not drive down risk; prioritization, validation and mobilization do.
 - Adding a new remote access tool for each vendor and project until nobody can list the paths into OT. Tool sprawl is exposure.
-- Assuming an air gap. In Claroty's data, insecure internet connectivity of vulnerable assets was present in a large minority of organizations that presumably believed otherwise. Verify from the outside.
+- Assuming an air gap. In Claroty's 2025 sample, insecure internet connectivity of vulnerable assets was present in a large minority of sampled organizations. Verify from the outside.
 - Validating nothing: sending operations a list full of unreachable findings, then wondering why the next list is ignored.
 
 ## Field experience
@@ -80,7 +80,7 @@ Field experience, not a standard requirement: the funnel argument is what gets e
 ## Limits and open questions
 
 - This entry synthesizes one vendor's research report. Claroty sells exposure management and related products; its dataset covers its own customer environments in three sector groupings, which is large but not a representative sample of all industry.
-- Percentages describe the analyzed sample in 2025. KEV catalogs, ransomware linkage and connectivity change continuously; recompute against your own inventory rather than quoting sample rates as your risk.
+- Percentages describe Claroty's analyzed sample in 2025, except the remote access tool figures, which come from Claroty's September 2024 research as cited in the 2025 report, with sample size not stated here. KEV catalogs, ransomware linkage and connectivity change continuously; recompute against your own inventory rather than quoting sample rates as your risk.
 - The report's sector figures reflect asset mix as well as security posture. Low KEV counts in logistics and transportation should not be read as low risk without local data.
 - Exposure management prioritizes remediation; it does not replace segmentation, monitoring, backup and response. A well-prioritized patch list on a flat, unmonitored network is still a flat, unmonitored network.
 

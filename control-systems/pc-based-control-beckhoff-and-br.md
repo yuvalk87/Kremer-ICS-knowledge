@@ -19,7 +19,7 @@ TwinCAT is the engineering and runtime platform: TwinCAT 3 integrates engineerin
 
 ### B&R Automation Studio and POWERLINK
 
-Automation Studio is B&R's integrated engineering environment covering controller programming, HMI, motion configuration and network setup in one project. Controllers and I/O span the X20 modular system and related families, with POWERLINK as the real-time Ethernet network and openSAFETY as the safety communication protocol running over it. SafeLOGIC controllers execute safety applications engineered in SafeDESIGNER, with manufacturer-stated certification up to SIL 3 and PL e for the relevant modules. B&R's centre of gravity is series machine building: one engineered maximum configuration covering machine options and variants.
+Automation Studio is B&R's integrated engineering environment covering controller programming, HMI, motion configuration and network setup in one project. Controllers and I/O span the X20 modular system and related families, with POWERLINK as the real-time Ethernet network and openSAFETY as the safety communication protocol running over it. SafeLOGIC controllers execute safety applications engineered in SafeDESIGNER, with manufacturer-stated certification up to SIL 3 and PL e for the relevant modules. B&R positions Automation Studio for machine and systems development and maintenance.
 
 ### Where PC-based control fits
 
@@ -47,7 +47,7 @@ Automation Studio is B&R's integrated engineering environment covering controlle
 - The controller is a computer: operating system, storage, fans or thermal design and hardware generations enter the control lifecycle.
 - Software discipline is mandatory; without version control and build management, flexibility becomes untraceable change.
 - Process-industry application content, alarm philosophy tooling and DCS-style governance must be built or bought separately.
-- Skills are concentrated in machine-building regions and integrators; verify local support depth.
+- Local support depth for TwinCAT or Automation Studio skills is a selection question, not an assumption.
 
 ## Migration and adoption paths
 
@@ -73,9 +73,8 @@ Automation Studio is B&R's integrated engineering environment covering controlle
 
 ## Limits and open questions
 
-- Cycle-time, axis-count and performance figures depend on exact hardware and configuration and are deliberately not stated as guarantees here.
-- Operating-system options and runtime licensing change; verify against current manufacturer documentation.
-- Audit note (2026-12-31): EtherCAT launch year and open-standard status, frames-processed-on-the-fly behaviour, EtherCAT Terminals IP20 / Box IP67 ratings, TwinSAFE scope, Automation Studio coverage and X20 family scope are summarized here without direct primary sources for each claim; verify against current Beckhoff and B&R documentation.
+- This entry does not state cycle-time, axis-count or performance figures, which depend on exact hardware and configuration.
+- This entry does not state operating-system options or runtime licensing terms.
 
 ## Sources
 
@@ -84,3 +83,9 @@ Automation Studio is B&R's integrated engineering environment covering controlle
 - Beckhoff, TwinCAT 3 MATLAB / Simulink manual: integration of MATLAB and Simulink algorithms into TwinCAT 3. https://download.beckhoff.com/download/Document/automation/twincat3/MATLAB_Simulink_EN.pdf
 - B&R Industrial Automation, X20SL8101 SafeLOGIC controller: POWERLINK, openSAFETY, Automation Studio and SafeDESIGNER requirements, SIL 3 and PL e scope. https://www.br-automation.com/en/products/safety-technology/x20-system/cpus/x20sl8101/
 - B&R Industrial Automation, Ethernet POWERLINK certification test procedure: POWERLINK and openSAFETY device integration in Automation Studio. https://www.br-automation.com/fileadmin/POWERLINK-Certification_Test_Procedure_V1.2.5-EN-dd1066d7.pdf
+- Beckhoff, TwinCAT automation software page: TwinCAT 3 engineering in Microsoft Visual Studio, IEC 61131-3, C/C++, MATLAB and Simulink, real-time runtime. https://www.beckhoff.com/en-en/products/automation/twincat/#text_bild_2
+- Beckhoff, EtherCAT technology page: frames processed on the fly, each slave reads and inserts data as the frame moves downstream. https://www.beckhoff.com/en-nz/products/i-o/ethercat/
+- Beckhoff, water and wastewater treatment page: EtherCAT launched by Beckhoff in 2003 as an open automation technology standard; IP20 EtherCAT Terminals for control cabinet installation and IP67 EtherCAT Box modules for installation in the plant. https://www.beckhoff.com/en-gb/industries/process-industry/water-and-wastewater-treatment/
+- Beckhoff, warehouse and distribution logistics page: TwinSAFE integrates safety functions into the standard control platform, with TwinSAFE I/O modules in IP20 and IP67 and safety logic distributed via the EtherCAT network. https://www.beckhoff.com/en-gb/industries/warehouse-and-distribution-logistics/
+- B&R Industrial Automation, Automation Studio product page: all-in-one software uniting control, motion, safety, mechatronics and visualization. https://www.br-automation.com/en/products/software/automation-studio
+- B&R Industrial Automation, X20 system I/O module page: X20 System as an I/O system family with digital, analog and safety modules. https://www.br-automation.com/en-us/products/io-systems/x20-system/digital-signal-processing-and-preparation/x20ds4389/

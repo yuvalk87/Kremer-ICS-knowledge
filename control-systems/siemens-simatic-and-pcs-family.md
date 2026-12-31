@@ -32,7 +32,7 @@ PROFINET is the common field and control network across the current lines, with 
 
 ### Safety integration
 
-Fail-safe variants exist across the lines: F-CPUs in the S7 families for machine and process safety functions, and safety integration within PCS 7 and PCS neo projects. Integration of safety into the same engineering environment does not remove the need for an independent safety lifecycle, proof testing and separation analysis under the applicable functional-safety standard.
+Fail-safe variants exist across the lines: F-CPUs in the S7 families for machine and process safety functions, and safety integration within PCS 7 and PCS neo projects (Siemens states the PCS neo integrated process safety system from version V7.0, certified to IEC 61508 and IEC 61511, with the same engineering environment for fail-safe and process applications). Integration of safety into the same engineering environment does not remove the need for an independent safety lifecycle, proof testing and separation analysis under the applicable functional-safety standard.
 
 ## Strengths
 
@@ -74,7 +74,6 @@ Fail-safe variants exist across the lines: F-CPUs in the S7 families for machine
 
 - Lifecycle dates for S7-400 components, PCS 7 versions and S7-1200 generations were not verified here per article number and are deliberately not stated. Check the Siemens Industry Support entry for each installed article.
 - Capacity figures, scan performance and redundancy behaviour depend on exact CPU and firmware; verify against current datasheets.
-- Audit note (2026-12-31): S7-1200 positioning, PCS 7 CFC/SFC and Advanced Process Library details, SIMATIC Manager scope and safety-integration scope are summarized here without a direct primary source cited in this entry; verify against current Siemens documentation before relying on them.
 
 ## Sources
 
@@ -82,3 +81,7 @@ Fail-safe variants exist across the lines: F-CPUs in the S7 families for machine
 - Siemens Industry Mall, SIMATIC S7-1500 product description, PROFINET interfaces, fail-safe and redundant variants. https://mall.industry.siemens.com/mall/en/oeii/Catalog/Products/10204162
 - Siemens, Product News 2/2020: SIMATIC PCS neo web-based system software on the PCS 7 V9 hardware portfolio. https://assets.new.siemens.com/siemens/assets/api/uuid:9304f67b-97eb-4a6d-a6e7-21bfb8a26b85/product-news-2-2020-englisch.pdf
 - Siemens Industry Support, creating and testing an FB type in TIA Portal for SIMATIC PCS neo, entry 109805470. https://support.industry.siemens.com/cs/document/109805470/creating-and-testing-an-fb-type-in-tia-portal-for-simatic-pcs-neo-?lc=en-ww
+- Siemens SiePortal, SIMATIC S7-1200: compact controllers for the lower to middle performance range, integrated PROFINET IO controller interface, TIA Portal engineering. https://sieportal.siemens.com/en-us/products-services/10045647
+- Siemens, SIMATIC PCS 7 Distributed Control System brochure: SIMATIC Manager as central project manager, CFC and SFC chart engineering, Advanced Process Library included as standard. http://assets.new.siemens.com/siemens/assets/api/uuid:86772cee-28bf-4aa4-9125-cab4771575a2/simatic-pcs-7-distributed-control-system.pdf
+- Siemens, Safety Integrated portfolio: fail-safe functions integrated into controllers, single TIA Portal engineering environment for standard and safety programming, safety integration in SIMATIC PCS 7 and PCS neo. https://www.siemens.com/en-us/content/safety-integrated/
+- Siemens SiePortal, integrated process safety system in SIMATIC PCS neo from V7.0: IEC 61508 / IEC 61511 certification, SIL 3, same engineering environment for fail-safe and process applications. https://sieportal.siemens.com/en-ww/products-services/10617602

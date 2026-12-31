@@ -9,11 +9,11 @@ description: Assess obsolescence risk of installed control-system components (co
 - **Scope:** Assess obsolescence risk of installed control-system components by verifying lifecycle state against official manufacturer sources, rating risk per component, and producing a structured register with mitigation options. No prices and no purchase recommendation.
 - **Last reviewed:** 2026-12-31
 - **Reviewer:** Kremer ICS Academy
-- **Confidence:** medium — the method is built from this repository's control-system family entries and migration skill; there is no dedicated external obsolescence standard in the source base, and every lifecycle fact must be verified against the manufacturer at assessment time.
+- **Confidence:** medium as a repository method, not as a standard — the method is built from this repository's control-system family entries and migration skill; there is no dedicated external obsolescence standard in the source base, its rating logic is suggested logic to adapt and state explicitly, and every lifecycle fact must be verified against the manufacturer at assessment time.
 
 ## Purpose
 
-Obsolescence risk is rarely discovered when a component fails; it is discovered when the spare, the repair service, the engineering tool or the operating system it depends on is already gone. This skill turns a vague worry — "the system is old" — into a per-component register: what is installed, what lifecycle state the manufacturer says it is in, what evidence supports that, how exposed the plant is if it fails, and what options exist. The register, not an opinion about age, is the product. Age alone is not obsolescence: a twenty-year-old component still sold and supported can be lower risk than a seven-year-old one whose successor path was cancelled.
+Obsolescence risk can stay hidden until a component fails and the spare, the repair service, the engineering tool or the operating system it depends on turns out to be gone. This skill turns a vague worry — "the system is old" — into a per-component register: what is installed, what lifecycle state the manufacturer says it is in, what evidence supports that, how exposed the plant is if it fails, and what options exist. The register, not an opinion about age, is the product. Age alone is not obsolescence: for example, an older component still sold and supported can be lower risk than a newer one whose support has ended. The rating thresholds in this skill are its own suggested method, not a manufacturer or standard requirement.
 
 ## When not to use this skill
 
@@ -38,10 +38,10 @@ Anonymize: no site name, no real tag database, no network addresses in external 
 
 ## Workflow
 
-1. **Build the audit unit list.** Convert the inventory into one row per component type — controller, I/O module type, communication module, power supply, operator station hardware, server, network switch type, engineering tool, historian and HMI software, licence. Vendors publish lifecycle at different granularity (per article number, per catalogue number, per system release); the register normalizes all of them to the installed component type. Read the relevant family entry and [`comparing-control-system-families.md`](../../control-systems/comparing-control-system-families.md) for context on generations and migration paths, but treat family entries as orientation, not evidence.
+1. **Build the audit unit list.** Convert the inventory into one row per component type — controller, I/O module type, communication module, power supply, operator station hardware, server, network switch type, engineering tool, historian and HMI software, licence. Vendors may publish lifecycle at different granularity (for example per article number, per catalogue number or per system release); record the granularity the manufacturer actually uses, and normalize the register to the installed component type. Read the relevant family entry and [`comparing-control-system-families.md`](../../control-systems/comparing-control-system-families.md) for context on generations and migration paths, but treat family entries as orientation, not evidence.
 2. **Ask the exposure questions before checking dates.** For each component type: What stops if it fails tonight? Is there redundancy, and is the redundant partner the same obsolete type? How many spares exist, are they tested, and how long does replacement take? Can the function be operated manually or bypassed safely, and for how long? Who on site can still configure or repair it? A component with no spare, no redundancy and production-stopping consequence is high risk at any lifecycle state.
 3. **Verify lifecycle against the official manufacturer source only.** For each component type, find the manufacturer's own lifecycle or product-phase-out notice, support page or official lifecycle database entry. Record: lifecycle state in the manufacturer's own terms, announced dates (for example end of sale, end of support, end of repair), named successor if the manufacturer states one, the source itself, and the verification date. Distributor stock listings, marketplace availability, third-party repair offers and AI recollection are not lifecycle evidence; they may be noted separately as market observations, clearly labelled, and never converted into a manufacturer commitment. Components that cannot be verified stay UNVERIFIED.
-4. **Check the dependency chain, not just the headline component.** Obsolescence usually bites one layer away: the controller is supported but the engineering tool version that configures it needs an unsupported operating system; the I/O is available but the backplane or power supply is not; the software is current but the licence dongle or activation server is end-of-life. Rate the chain by its weakest verified link and name that link in the register.
+4. **Check the dependency chain, not just the headline component.** Obsolescence can bite one layer away: the controller is supported but the engineering tool version that configures it needs an unsupported operating system; the I/O is available but the backplane or power supply is not; the software is current but the licence dongle or activation server is end-of-life. Rate the chain by its weakest verified link and name that link in the register.
 5. **Rate risk per component.** Combine verified lifecycle state with exposure from step 2. Suggested rating logic, to be adapted and stated explicitly in the output:
    - **Critical:** manufacturer support or repair ended or announced to end before the next realistic intervention window, *and* failure stops or endangers production, with no tested spare or no workable manual fallback.
    - **High:** end of sale/support announced within the planning horizon, or UNVERIFIED with production-stopping consequence, or spares exist but are untested, single, or themselves obsolete.
@@ -83,6 +83,8 @@ Explicitly out of scope: prices, purchase recommendation
 
 ## Worked example
 
+Illustrative only: the inventory and findings below are invented to show the output shape. They are not a real site, a real manufacturer finding or evidence for any lifecycle date.
+
 Input: one production line, 6 controllers of an older PLC generation, 40 I/O modules across 5 types, 2 operator stations on an old operating system, 1 engineering workstation, spares list from stores, no lifecycle notices on file.
 
 Expected output summary: register rows per component type; controllers verified against the manufacturer's phase-out notice as end-of-sale with repair support ending on a stated date, successor named by the manufacturer; one I/O type UNVERIFIED because only distributor listings were found, flagged with the exact manufacturer query needed; operator-station operating system identified as the weakest dependency link even though HMI software is current; ratings driven by exposure — controller row Critical because failure stops the line, the single spare is untested and both redundant partners are the same type; options listed as test-and-prove the spare, evaluate spares increase through procurement while obtainable, and scope staged migration with the migration skill; no prices, no purchase recommendation; review triggers set to the announced repair-end date and to any spare consumption.
@@ -106,11 +108,11 @@ Expected output summary: register rows per component type; controllers verified 
 
 ## References
 
-- [`comparing-control-system-families.md`](../../control-systems/comparing-control-system-families.md): lifecycle policy and spares as evaluation dimensions, per-component audit unit
-- [`plan-control-system-migration/SKILL.md`](../plan-control-system-migration/SKILL.md): lifecycle verification step and migration planning when assessment leads to replacement
-- [`compare-control-system-families/SKILL.md`](../compare-control-system-families/SKILL.md): choosing a target family before migration scoping
-- Family entries in [`control-systems/`](../../control-systems/README.md) (Siemens, Rockwell, Honeywell, Yokogawa, Emerson, ABB, Schneider, PC-based): generations and migration paths per family, each to be re-verified against the manufacturer
-- [`control-system-investment-business-case.md`](../../control-systems/control-system-investment-business-case.md): turning lifecycle risk into an investment case through site process
+- [`comparing-control-system-families.md`](../../control-systems/comparing-control-system-families.md)
+- [`plan-control-system-migration/SKILL.md`](../plan-control-system-migration/SKILL.md)
+- [`compare-control-system-families/SKILL.md`](../compare-control-system-families/SKILL.md)
+- Family entries in [`control-systems/`](../../control-systems/README.md): orientation only, each lifecycle fact to be re-verified against the manufacturer
+- [`control-system-investment-business-case.md`](../../control-systems/control-system-investment-business-case.md)
 
 ## Sources
 

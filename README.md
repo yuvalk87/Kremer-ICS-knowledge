@@ -4,7 +4,7 @@
 
 Control at a different standard · Kremer ICS Academy
 
-**Current status:** 100 entries, the 100-entry milestone reached on 2026-12-31 by closing real gaps rather than splitting entries. Counts by area: control systems 22, OT cybersecurity 16, Agent Skills 14, industrial communications 11, standards 8, HMI/SCADA 8, case studies 8, AI for engineers 6, templates 5, prompts 1 and resources 1. The glossary is maintained separately and is not counted as an entry.
+**Current status:** 99 entries. The repository reached 100 entries on 2026-12-31; a full internal audit the same day removed unverified claims, and one entry (external repositories, which linked to offensive-security collections) was removed entirely rather than kept for the count. Counts by area: control systems 22, OT cybersecurity 16, Agent Skills 14, industrial communications 11, standards 8, HMI/SCADA 8, case studies 8, AI for engineers 6, templates 5 and prompts 1. The glossary is maintained separately and is not counted as an entry.
 
 ## Why this repository exists
 
@@ -48,7 +48,6 @@ This repository turns that repeated work into cumulative, reviewed knowledge. An
 | [`prompts/`](prompts/) | Reviewed prompts for engineering work (1) |
 | [`skills/`](skills/) | Agent Skills: reusable AI workflows for control and OT engineering tasks (14) |
 | [`glossary/`](glossary/) | Technical terms and definitions |
-| [`resources/`](resources/) | Credited links to related external repositories and resources (1) |
 
 ## Quality rule
 

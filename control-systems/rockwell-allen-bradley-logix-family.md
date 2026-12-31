@@ -22,7 +22,7 @@ The Logix family is one control architecture sold at several sizes. ControlLogix
 
 ### Network: EtherNet/IP and CIP
 
-EtherNet/IP, built on the Common Industrial Protocol (CIP), is the native network for I/O, drives, motion and controller-to-controller traffic. CIP Security is available on newer controllers and communication modules and must be designed in, with certificate management, rather than assumed. Legacy networks such as ControlNet and DeviceNet still exist in installed bases and are reached through communication modules or gateways; every such bridge is permanent maintenance until the legacy segment is retired.
+EtherNet/IP, built on the Common Industrial Protocol (CIP), is the native network for I/O, drives, motion and controller-to-controller traffic. CIP Security is available on newer controllers and communication modules (Rockwell lists, for example, ControlLogix 5580 from firmware 32, CompactLogix and Compact GuardLogix 5380 from firmware 34, GuardLogix 5580 from firmware 34, and the 1756-EN4TR module) and must be designed in, with X.509 certificate management, rather than assumed. Legacy networks such as ControlNet and DeviceNet still exist in installed bases and are reached through communication modules or gateways; every such bridge is permanent maintenance until the legacy segment is retired.
 
 ### Engineering environment
 
@@ -72,7 +72,6 @@ Rockwell publishes lifecycle status per catalog number in four states: Active, A
 
 - Specific lifecycle dates for individual controller generations were not verified here against the manufacturer's lifecycle search and are deliberately not stated.
 - Motion axis counts, I/O capacities and redundancy behaviour depend on exact controller and firmware; verify against current datasheets.
-- Audit note (2026-12-31): legacy-network (ControlNet, DeviceNet, DH+), SLC 500 / PLC-5 migration and CIP Security availability statements are summarized without a direct primary source cited in this entry; verify per catalog number and firmware.
 
 ## Sources
 
@@ -82,3 +81,7 @@ Rockwell publishes lifecycle status per catalog number in four states: Active, A
 - Rockwell Automation, PlantPAx Distributed Control System Selection Guide, publication PROCES-SG001 (PROCES-SG003 is the Endress+Hauser integration document, not the selection guide). https://literature.rockwellautomation.com/idc/groups/literature/documents/sg/proces-sg001_-en-p.pdf
 - Rockwell Automation, legacy product support and lifecycle states: Active, Active Mature, End of Life, Discontinued. https://www.rockwellautomation.com/en-se/capabilities/industrial-maintenance-support/modernization/legacy-product-support.html
 - Rockwell Automation, ControlLogix / GuardLogix controller specifications, including Logix Designer version support limits for 5370/5570 generations. https://literature.rockwellautomation.com/idc/groups/literature/documents/pm/1756-pm015_-en-p.pdf
+- Rockwell Automation, FactoryTalk Policy Manager CIP Security documentation: X.509 certificates, TLS/DTLS, and compatible products including ControlLogix 5580 (firmware 32+), CompactLogix / Compact GuardLogix 5380 (firmware 34+), GuardLogix 5580 (firmware 34+) and 1756-EN4TR. https://www.rockwellautomation.com/en-se/docs/factorytalk-policy-manager/6-60/help-ditamap/policy-model-configuration/policy-management-capabilities/cip-security.html
+- Rockwell Automation, SLC 500 controllers: some bulletin numbers discontinued, migration to CompactLogix 5380 encouraged; DeviceNet and ControlNet I/O and DH+ ports on selected processors. https://www.rockwellautomation.com/en-hu/products/hardware/programmable-controllers/slc-500-controllers.html
+- Rockwell Automation, modernization: SLC 500 to CompactLogix 5380 migration and PLC-5 to ControlLogix migration, PLC-5 platform at end of lifecycle and discontinued. https://www.rockwellautomation.com/en-pr/capabilities/industrial-maintenance-support/modernization.html
+- Rockwell Automation, FactoryTalk Linx documentation: access to a DH+ network by bridging through a ControlLogix chassis with a 1756-DHRIO module. https://www.rockwellautomation.com/en-pr/docs/factorytalk-services-platform/17-00/factorytalk-services-platform-help-ditamap/factorytalk-linx-help/ftlx-nb-overview-h/bridge-across-networks-h/access-to-the-dh--network-ethernet.html

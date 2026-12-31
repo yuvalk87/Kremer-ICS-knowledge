@@ -15,7 +15,7 @@ Emerson sells two distributed control systems with different home industries. De
 
 ### DeltaV architecture
 
-Emerson describes DeltaV as an integrated DCS: controllers, I/O, operator stations, engineering tools, alarm management and historian interfaces from one configuration database. Controller and I/O lines continue to evolve, including newer controller introductions; verify the exact controller, its redundancy options and its software-version compatibility in Emerson documentation before designing. DeltaV SIS is the associated safety system, sharing engineering concepts while executing safety logic independently.
+Emerson describes DeltaV as an integrated DCS: controllers, I/O, operator stations, engineering tools, alarm management and historian interfaces from one configuration database. Controller and I/O lines continue to evolve, including newer controller introductions; verify the exact controller, its redundancy options and its software-version compatibility in Emerson documentation before designing. DeltaV SIS is the associated safety system: Emerson describes an integrated-yet-separate architecture with common engineering tools, while safety logic executes in dedicated logic solvers on physically and logically isolated safety networks.
 
 ### Electronic marshalling and CHARMs
 
@@ -25,7 +25,7 @@ The engineering trade is real: flexibility moves from copper to configuration. C
 
 ### Ovation architecture
 
-Ovation is Emerson's DCS for power and water operations: generation, renewables, water and wastewater, and related infrastructure. It includes controllers and modular I/O, operator HMI, enterprise data aggregation across sites, and application content for turbine and plant equipment. Ovation 4.0, announced in 2024, moved the platform toward a software-defined architecture with updated HMI and integration of renewable SCADA functions. Where fleet standardization across multiple units or sites is chosen, configuration governance across sites becomes part of the engineering scope.
+Ovation is Emerson's DCS for power and water operations: generation, renewables, water and wastewater, and related infrastructure. It includes controllers and modular I/O, operator HMI, enterprise data aggregation across sites (Ovation Enterprise Data Solutions aggregates real-time and historical data from Ovation and other systems for single- or multi-site operations), and application content for turbine and plant equipment. Ovation 4.0, announced in 2024, moved the platform toward a software-defined architecture with updated HMI and integration of renewable SCADA functions. Where fleet standardization across multiple units or sites is chosen, configuration governance across sites becomes part of the engineering scope.
 
 ### Industry split as architecture
 
@@ -71,7 +71,6 @@ The DeltaV/Ovation split means libraries, faceplates, application templates and 
 
 - Controller capacities, release numbers beyond Ovation 4.0's announcement, and end-of-support dates were not verified here per component and are deliberately not stated.
 - Savings figures in vendor migration material are vendor examples, not guarantees; this entry does not rely on them.
-- Audit note (2026-12-31): DeltaV SIS scope and multi-site Ovation aggregation details are summarized without a direct primary source cited in this entry; verify against current Emerson documentation.
 
 ## Sources
 
@@ -81,3 +80,6 @@ The DeltaV/Ovation split means libraries, faceplates, application templates and 
 - Emerson, Ovation distributed control system product page: power and water positioning. https://www.emerson.com/en/automation-systems/distributed-control-systems-dcs/ovation-distributed-control-system
 - Emerson, Ovation 4.0 announcement, July 2024: software-defined architecture for power and water. https://www.emerson.com/en/corporate/news/2024/07-new-ovation-automation-platform-software-defined-architecture
 - Emerson, distributed control systems overview: DeltaV and Ovation industry split. https://www.emerson.com/en/automation-systems/distributed-control-systems-dcs
+- Emerson, DeltaV Safety Instrumented System (SIS): integrated control and safety with common engineering tools, integrated-yet-separate architecture with independent SIS-specific protections. https://www.emerson.com/en/automation-systems/safety-instrumented-systems-sis/deltav-safety-instrumented-system
+- Emerson, DeltaV SIS security and networks: dedicated safety networks physically and logically isolated from external networks, logic solvers reachable only through a DeltaV controller. https://www.emerson.com/en/automation-systems/safety-instrumented-systems-sis/deltav-safety-instrumented-system/deltav-sis-security-and-networks
+- Emerson, Ovation Enterprise Data Solutions (EDS): collecting and viewing plant data gathered from one or more distributed control systems and other sources across the enterprise. https://www.emerson.com/en/automation-systems/distributed-control-systems-dcs/ovation-distributed-control-system/eds
