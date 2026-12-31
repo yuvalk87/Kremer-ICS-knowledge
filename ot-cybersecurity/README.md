@@ -29,3 +29,8 @@ This section is defensive. Do not add exploit instructions, real site details or
 - [`wireless-exposure-in-industrial-environments.md`](wireless-exposure-in-industrial-environments.md): Wi-Fi, Bluetooth and low-power radio as an unmanaged parallel network
 - [`extended-ot-xot-scope.md`](extended-ot-xot-scope.md): scoping the security program by what can affect the physical process
 - [`ot-soc-operating-models.md`](ot-soc-operating-models.md): separate, hybrid and converged OT SOC models, building blocks and staffing
+- [`secure-by-demand-ot-procurement.md`](secure-by-demand-ot-procurement.md): procurement criteria, vendor questions, SBOM and lifecycle commitments
+- [`secure-connectivity-principles.md`](secure-connectivity-principles.md): the eight NCSC connectivity principles and an isolation plan
+- [`risk-based-vulnerability-management.md`](risk-based-vulnerability-management.md): prioritization by exploitation, exposure, safety and outage windows
+- [`definitive-ot-architecture-record.md`](definitive-ot-architecture-record.md): one living record of assets, connectivity and third parties
+- [`mitre-attack-for-ics.md`](mitre-attack-for-ics.md): mapping detection coverage without chasing every technique

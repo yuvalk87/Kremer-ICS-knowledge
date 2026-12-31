@@ -12,3 +12,4 @@ Reusable templates for consistent, reviewable knowledge.
 - [`skill/SKILL.md`](skill/SKILL.md): template for a new Agent Skill in [`skills/`](../skills/)
 
 Copy a template into the relevant section and replace every placeholder. Do not leave invented examples in a submitted entry.
+- [`ot-tabletop-exercise-template.md`](ot-tabletop-exercise-template.md): fill-in OT tabletop exercise: roles, injects, decision log, after action and follow-up

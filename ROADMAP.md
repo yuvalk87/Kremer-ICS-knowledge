@@ -1,6 +1,6 @@
 # Roadmap
 
-Current state, 2026-12-31: 77 reviewed entries. Public milestone target: 100 entries, reached by closing real gaps rather than splitting entries. Stabilization work, licence, metadata normalization, source strengthening, glossary sorting and link checks, is part of reaching that milestone.
+Current state, 2026-12-31: 100 reviewed entries. The 100-entry milestone was reached by closing real gaps rather than splitting entries, after stabilization work on licence, metadata, sources, glossary and links. A public announcement is a separate maintainer decision and has not been made.
 
 ## Phase 1: Foundation
 
@@ -42,7 +42,8 @@ Current state, 2026-12-31: 77 reviewed entries. Public milestone target: 100 ent
 - [x] Industrial-communications troubleshooting skill (layered physical/parameters/protocol/application diagnosis)
 - [x] Code-review skill (`review-control-code`): specification trace, PLCopen subset, semantic checks, verdict and proving tests
 - [x] Family-comparison and control-network-architecture skills
-- [ ] More skills: historian analysis, obsolescence assessment, OT backup/restore audit
+- [x] Obsolescence assessment skill
+- [ ] More skills: historian analysis, OT backup/restore audit
 
 ## Phase 4: Community
 
@@ -58,6 +59,6 @@ Current state, 2026-12-31: 77 reviewed entries. Public milestone target: 100 ent
 - [x] Strengthen single-source OT entries with independent government or standards sources
 - [x] Replace signed vendor links and mixed country-site links with stable global manufacturer pages where available
 - [x] Sort and expand the glossary for architecture, topology, redundancy and control-system families
-- [ ] Add 23 gap-closing entries across industrial communications, OT cybersecurity, standards, HMI/SCADA, case studies, AI, templates and skills
+- [x] Add 23 gap-closing entries across industrial communications, OT cybersecurity, standards, HMI/SCADA, case studies, AI, templates and skills (100 entries reached 2026-12-31)
 - [ ] Add an automated pre-push quality check for internal links, English-only content, duplicate IDs, missing paths and required metadata
 - [ ] Publish review and maintenance policy before the 100-entry announcement

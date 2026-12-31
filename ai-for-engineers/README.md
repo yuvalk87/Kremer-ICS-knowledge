@@ -23,3 +23,5 @@ AI may propose. A qualified engineer defines the boundaries, reviews the result 
 - [`control-system-migration-with-ai.md`](control-system-migration-with-ai.md): logic mapping and equivalence testing during migration
 - [`ai-assisted-code-generation-and-review.md`](ai-assisted-code-generation-and-review.md): specification-first AI code generation, PLCopen rule review and semantic failure-state checks
 - [`secure-integration-of-ai-in-ot.md`](secure-integration-of-ai-in-ot.md): authority classes, data risk, governance, testing, drift monitoring and kill switch
+- [`evaluating-ai-output-for-engineering.md`](evaluating-ai-output-for-engineering.md): verifying AI claims against primary sources, UNVERIFIED marking and engineer approval
+- [`rag-over-plant-documentation.md`](rag-over-plant-documentation.md): corpus control, permissions, citations and on-premises boundaries

@@ -24,3 +24,5 @@ Each entry must identify the standard edition it discusses and link to the publi
 - [`isa-95-plant-integration.md`](isa-95-plant-integration.md): ISA 95 levels 0-4 and enterprise-control integration
 - [`iec-61511-functional-safety.md`](iec-61511-functional-safety.md): IEC 61511 SIS, SIL, LOPA and proof testing
 - [`iec-61131-3-plc-programming-and-iec-61499.md`](iec-61131-3-plc-programming-and-iec-61499.md): IEC 61131-3 POUs and languages (2025 edition), PLCopen safety restrictions, IEC 61499 event-driven blocks and operating modes
+- [`nist-sp-800-82-in-practice.md`](nist-sp-800-82-in-practice.md): OT architecture, overlays and the CSF manufacturing profile in practice
+- [`iec-62439-network-redundancy.md`](iec-62439-network-redundancy.md): RSTP, MRP, PRP and HSR as standards, recovery classes and selection

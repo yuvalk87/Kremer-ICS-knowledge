@@ -47,6 +47,8 @@ Skill names are lowercase with hyphens, verb-first where possible, and describe 
 | [`compare-control-system-families`](compare-control-system-families/SKILL.md) | Choosing between control system families or preparing a migration shortlist | Neutral evidence-based comparison: fit, migration path, lifecycle, local skills, trade-offs, no winner ranking |
 | [`review-control-network-architecture`](review-control-network-architecture/SKILL.md) | Designing or auditing control network topology, redundancy and traffic separation | Findings by failure consequence, recovery versus grace time, single points, proof-test plan |
 
+| [`assess-obsolescence`](assess-obsolescence/SKILL.md) | Spares, upgrade timing or lifecycle planning for installed components | Per-component obsolescence register verified against manufacturer lifecycle sources, with risk ratings and options |
+
 ## Quality rules
 
 - One skill, one task. If a skill needs two unrelated workflows, split it.

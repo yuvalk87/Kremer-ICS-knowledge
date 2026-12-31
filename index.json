@@ -621,6 +621,168 @@
       "section": "skills",
       "type": "agent-skill",
       "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "ethernet-ip-and-cip-security",
+      "path": "industrial-communications/ethernet-ip-and-cip-security.md",
+      "title": "EtherNet/IP and CIP Security",
+      "section": "industrial-communications",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "opc-ua-architecture-and-modelling",
+      "path": "industrial-communications/opc-ua-architecture-and-modelling.md",
+      "title": "OPC UA architecture and information modelling",
+      "section": "industrial-communications",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "ethernet-apl-and-foundation-fieldbus",
+      "path": "industrial-communications/ethernet-apl-and-foundation-fieldbus.md",
+      "title": "Ethernet-APL and FOUNDATION Fieldbus",
+      "section": "industrial-communications",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "hart-wirelesshart-and-hart-ip",
+      "path": "industrial-communications/hart-wirelesshart-and-hart-ip.md",
+      "title": "HART, WirelessHART and HART-IP",
+      "section": "industrial-communications",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "profibus-commissioning-and-migration",
+      "path": "industrial-communications/profibus-commissioning-and-migration.md",
+      "title": "PROFIBUS commissioning and migration to PROFINET",
+      "section": "industrial-communications",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "secure-by-demand-ot-procurement",
+      "path": "ot-cybersecurity/secure-by-demand-ot-procurement.md",
+      "title": "Secure by Demand: OT product procurement",
+      "section": "ot-cybersecurity",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "secure-connectivity-principles",
+      "path": "ot-cybersecurity/secure-connectivity-principles.md",
+      "title": "Secure connectivity principles for OT",
+      "section": "ot-cybersecurity",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "risk-based-vulnerability-management",
+      "path": "ot-cybersecurity/risk-based-vulnerability-management.md",
+      "title": "Risk-based vulnerability management in OT",
+      "section": "ot-cybersecurity",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "definitive-ot-architecture-record",
+      "path": "ot-cybersecurity/definitive-ot-architecture-record.md",
+      "title": "The definitive OT architecture record",
+      "section": "ot-cybersecurity",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "mitre-attack-for-ics",
+      "path": "ot-cybersecurity/mitre-attack-for-ics.md",
+      "title": "MITRE ATT&CK for ICS",
+      "section": "ot-cybersecurity",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "nist-sp-800-82-in-practice",
+      "path": "standards/nist-sp-800-82-in-practice.md",
+      "title": "NIST SP 800-82 in practice",
+      "section": "standards",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "iec-62439-network-redundancy",
+      "path": "standards/iec-62439-network-redundancy.md",
+      "title": "IEC 62439 network redundancy",
+      "section": "standards",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "historian-architecture-and-security",
+      "path": "hmi-scada/historian-architecture-and-security.md",
+      "title": "Historian architecture and security",
+      "section": "hmi-scada",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "unified-namespace-and-sparkplug",
+      "path": "hmi-scada/unified-namespace-and-sparkplug.md",
+      "title": "Unified Namespace and Sparkplug",
+      "section": "hmi-scada",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "alarm-lifecycle-isa-18-2-implementation",
+      "path": "hmi-scada/alarm-lifecycle-isa-18-2-implementation.md",
+      "title": "Alarm lifecycle implementation per ISA-18.2",
+      "section": "hmi-scada",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "triton-trisis-defensive-lessons",
+      "path": "case-studies/triton-trisis-defensive-lessons.md",
+      "title": "TRITON / TRISIS: defensive lessons",
+      "section": "case-studies",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "ukraine-2015-defensive-lessons",
+      "path": "case-studies/ukraine-2015-defensive-lessons.md",
+      "title": "Ukraine 2015 power outage: defensive lessons",
+      "section": "case-studies",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "oldsmar-water-treatment-lessons",
+      "path": "case-studies/oldsmar-water-treatment-lessons.md",
+      "title": "Oldsmar water treatment: defensive lessons",
+      "section": "case-studies",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "bp-texas-city-process-safety-lessons",
+      "path": "case-studies/bp-texas-city-process-safety-lessons.md",
+      "title": "BP Texas City: process safety lessons",
+      "section": "case-studies",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "evaluating-ai-output-for-engineering",
+      "path": "ai-for-engineers/evaluating-ai-output-for-engineering.md",
+      "title": "Evaluating AI output for engineering work",
+      "section": "ai-for-engineers",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "rag-over-plant-documentation",
+      "path": "ai-for-engineers/rag-over-plant-documentation.md",
+      "title": "RAG over plant documentation",
+      "section": "ai-for-engineers",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "ot-tabletop-exercise-template",
+      "path": "templates/ot-tabletop-exercise-template.md",
+      "title": "OT tabletop exercise template",
+      "section": "templates",
+      "last_reviewed": "2026-12-31"
+    },
+    {
+      "id": "skill-assess-obsolescence",
+      "path": "skills/assess-obsolescence/SKILL.md",
+      "title": "Assess control-system obsolescence",
+      "section": "skills",
+      "type": "agent-skill",
+      "last_reviewed": "2026-12-31"
     }
   ]
 }

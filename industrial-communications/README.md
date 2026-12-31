@@ -23,3 +23,8 @@ Entries should distinguish protocol facts from vendor-specific implementation gu
 - [`opc-ua-security-in-practice.md`](opc-ua-security-in-practice.md): application, user and transport security, certificates, discovery and authorization
 - [`profinet-design-diagnostics-and-security.md`](profinet-design-diagnostics-and-security.md): device identity, conformance classes, topology, diagnostics, PROFIsafe and security boundary
 - [`control-network-topologies-and-redundancy.md`](control-network-topologies-and-redundancy.md): star, ring and dual-path topologies, MRP, PRP, HSR, RSTP and recovery time versus grace time
+- [`ethernet-ip-and-cip-security.md`](ethernet-ip-and-cip-security.md): CIP messaging, CIP Safety/Sync, DLR and CIP Security profiles, TLS/DTLS and migration
+- [`opc-ua-architecture-and-modelling.md`](opc-ua-architecture-and-modelling.md): information modelling, companion specifications and Historical Access
+- [`ethernet-apl-and-foundation-fieldbus.md`](ethernet-apl-and-foundation-fieldbus.md): FOUNDATION H1/HSE, function blocks, Ethernet-APL, 10BASE-T1L and 2-WISE
+- [`hart-wirelesshart-and-hart-ip.md`](hart-wirelesshart-and-hart-ip.md): HART FSK, WirelessHART mesh, gateways and HART-IP security
+- [`profibus-commissioning-and-migration.md`](profibus-commissioning-and-migration.md): DP/PA installation, acceptance testing, diagnostics and staged migration to PROFINET
