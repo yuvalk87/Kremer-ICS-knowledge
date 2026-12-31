@@ -21,7 +21,7 @@ Confusing these layers produces classic mistakes. A valid application certificat
 
 ### Security policies and message modes
 
-Endpoints advertise a security policy, which defines the cryptographic algorithms, and a message security mode: none, sign, or sign and encrypt. A server that still offers a none endpoint for convenience offers a downgrade path around every other control. Deprecated policies with known weaknesses should be disabled, not merely unused, because a client, an attacker or a misconfiguration can still select them. The engineering rule is simple: enumerate the endpoints a server exposes, keep only the strongest policy the connected clients genuinely support, require signing as a minimum where the data matters, and require encryption where credentials, recipes, logic or commercially sensitive process data cross less trusted networks.
+Endpoints advertise a security policy, which defines the cryptographic algorithms, and a message security mode: none, sign, or sign and encrypt. A server that still offers a none endpoint for convenience offers a downgrade path around every other control. Deprecated policies with known weaknesses, such as Basic128Rsa15 and Basic256, should be disabled, not merely unused, because a client, an attacker or a misconfiguration can still select them. The engineering rule is simple: enumerate the endpoints a server exposes, keep only the strongest policy the connected clients genuinely support, require signing as a minimum where the data matters, and require encryption where credentials, recipes, logic or commercially sensitive process data cross less trusted networks.
 
 ### Certificates are configuration, with a lifecycle
 

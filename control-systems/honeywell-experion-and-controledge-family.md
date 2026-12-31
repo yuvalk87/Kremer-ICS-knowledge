@@ -9,17 +9,17 @@
 
 ## Summary
 
-Honeywell's process family is defined by a long installed-base tail. Experion PKS is the current process knowledge system: controllers, operator stations, alarm and asset functions on fault-tolerant Ethernet, with Safety Manager as the integrated safety platform and ControlEdge controllers covering PLC and unit-level roles. Behind it sits one of the largest legacy estates in the industry, TDC 2000, TDC 3000 and TotalPlant Solution (TPS) systems that in many plants still run production. Honeywell's migration strategy is therefore staged evolution: add Experion above the legacy network, replace stations, then controllers and I/O in phases, preserving graphics, control strategies and field wiring as long as possible. The engineering question is rarely whether to migrate, but in which order, and what risk each year of delay carries.
+Honeywell's process family is defined by a long installed-base tail. Experion PKS is the current process knowledge system: controllers, operator stations, alarm and asset functions on fault-tolerant Ethernet, with Safety Manager as the integrated safety platform and ControlEdge controllers covering PLC and unit-level roles. Behind it sits a long-lived legacy estate, TDC 2000, TDC 3000 and TotalPlant Solution (TPS) systems that in many plants still run production. Honeywell's migration strategy is therefore staged evolution: add Experion above the legacy network, replace stations, then controllers and I/O in phases, preserving graphics, control strategies and field wiring as long as possible. The engineering question is rarely whether to migrate, but in which order, and what risk each year of delay carries.
 
 ## Key concepts
 
 ### Experion PKS
 
-Experion Process Knowledge System unifies control, safety integration, operator interface and asset data on a common platform. The C300 is the established process controller generation, engineered in the Experion environment with a common database so that points, alarms, graphics and trends stay consistent. Fault Tolerant Ethernet (FTE) is the control network architecture, designed so a single network or switch failure does not interrupt control communication. Newer Experion releases add virtualization and modular I/O concepts; verify exact release capabilities in Honeywell release documentation before designing around them.
+Experion Process Knowledge System unifies control, safety integration, operator interface and asset data on a common platform. The C300 is the established process controller generation, engineered in the Experion environment with a common database so that points, alarms, graphics and trends stay consistent. Fault Tolerant Ethernet (FTE) is the control network architecture, designed so a single network or switch failure does not interrupt control communication. Newer Experion releases may add virtualization and modular I/O concepts; verify exact release capabilities in Honeywell release documentation before designing around them.
 
 ### ControlEdge
 
-ControlEdge is the controller family below and beside the DCS: ControlEdge PLC for packaged and unit applications tightly integrated with Experion, ControlEdge RTU for remote assets, and ControlEdge HC900 for unit process applications combining analog control with safety functions. The design intent is one engineering and operations environment across DCS and PLC areas, so a package skid does not become a foreign island with its own alarm philosophy.
+ControlEdge is the controller family below and beside the DCS: ControlEdge PLC for packaged and unit applications tightly integrated with Experion, ControlEdge RTU for remote assets, and ControlEdge HC900 for unit process applications combining analog control with safety functions within its manufacturer-stated SIL 2 scope; it is not a substitute for a SIL 3 safety platform. The design intent is one engineering and operations environment across DCS and PLC areas, so a package skid does not become a foreign island with its own alarm philosophy.
 
 ### Safety Manager
 
@@ -33,7 +33,7 @@ TDC 3000 and TPS estates use the Local Control Network (LCN) with stations and a
 
 - Staged, on-process migration paths that protect graphics, strategies and field wiring investment.
 - Integrated control and safety operation with a certified SIL 3 safety platform.
-- Deep process-industry installed base, particularly refining and petrochemicals, with corresponding service organization.
+- Installed-base depth and service coverage must be verified for the specific industry segment and region.
 - ControlEdge closes the gap between DCS and package PLC engineering environments.
 
 ## Weaknesses and limits
@@ -69,9 +69,11 @@ TDC 3000 and TPS estates use the Local Control Network (LCN) with stations and a
 
 - Specific end-of-support dates for TDC, TPS and Experion components were not verified here and are deliberately not stated; obtain them per node from Honeywell lifecycle services.
 - Release-specific features such as HIVE configurations must be verified against the exact Experion release being bought.
+- Audit note (2026-12-31): Experion PKS architecture, C300, TDC/TPS LCN/UCN/HPM/EHPM, ELCN, C300PM and ControlEdge RTU/HC900 details are summarized here; only Safety Manager, FTE and PLC-migration sources are cited in this entry, so verify the rest against current Honeywell documentation.
 
 ## Sources
 
 - Honeywell, Safety Manager product page: QMR architecture, SIL 1-3 platform, Experion integration. https://process.honeywell.com/us/en/products/process-automation/safety-systems/safety-manager
 - Honeywell, Safety Manager product information note: 2oo4D architecture, SafeNet, universal safety I/O. https://prod-edam.honeywell.com/content/dam/honeywell-edam/pmt/hps/products/pas/safety-systems/safety-manager/PIN-Safety-Manager.pdf?download=false
+- Honeywell, Fault Tolerant Ethernet (FTE) for Experion PKS: multiple communication paths and single-fault tolerance. https://process.honeywell.com/us/en/products/process-automation/distributed-control-systems-dcs/experion-pks/infrastructure/fault-tolerant-ethernet
 - Honeywell, third-party PLC migration brochure: ControlEdge PLC and unit operations controller with Experion. https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc-list-migration/Brochure-PLC-Migration.pdf

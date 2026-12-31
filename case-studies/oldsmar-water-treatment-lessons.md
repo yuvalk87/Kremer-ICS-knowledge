@@ -3,7 +3,7 @@
 - **Area:** case studies / OT cybersecurity
 - **Scope:** Defensive lessons from the February 2021 incident at a U.S. drinking water treatment facility in Oldsmar, Florida, as described in the joint advisory cited below, focused on remote access, setpoint change monitoring, and independent physical and process limits.
 - **Reviewer:** Kremer ICS Academy
-- **Date or period:** 5 February 2021; joint advisory issued 11 February 2021
+- **Date or period:** 5 February 2021; joint advisory issued 11 February 2021, and its current text also records the FBI position quoted below
 - **Industry:** Drinking water treatment
 - **System or process:** Supervisory control and data acquisition (SCADA) system used in a water treatment process, including chemical dosing of sodium hydroxide
 - **Last reviewed:** 2026-12-31
@@ -15,7 +15,7 @@ On 5 February 2021, unidentified actors obtained unauthorized access to the SCAD
 
 The advisory states that the actors likely accessed the system by exploiting cybersecurity weaknesses, including poor password security and an outdated operating system. Early information indicated it was possible that desktop sharing software, such as TeamViewer, may have been used to gain unauthorized access, although this could not be confirmed at the time. Onsite response included the Pinellas County Sheriff's Office, the U.S. Secret Service, and the Federal Bureau of Investigation.
 
-One point must be stated exactly, because press coverage often stated more. Through the course of the investigation, the FBI was not able to confirm that this incident was initiated by a targeted cyber intrusion. This entry therefore does not describe the event as a confirmed targeted attack on the water supply, does not attribute it to any actor, and does not treat the possible use of desktop sharing software as established fact. What is established is unauthorized access to a treatment SCADA system, a dangerous setpoint change, and detection and correction by attentive personnel.
+One point must be stated exactly, because press coverage often stated more. The current text of the advisory states that, through the course of the investigation, the FBI was not able to confirm that this incident was initiated by a targeted cyber intrusion. Readers should not assume that sentence was in the original February 2021 release; it is the position recorded in the advisory as it now stands. This entry therefore does not describe the event as a confirmed targeted attack on the water supply, does not attribute it to any actor, and does not treat the possible use of desktop sharing software as established fact. What is established is unauthorized access to a treatment SCADA system, a dangerous setpoint change, and detection and correction by attentive personnel.
 
 ## Why it matters
 

@@ -15,17 +15,17 @@ Emerson sells two distributed control systems with different home industries. De
 
 ### DeltaV architecture
 
-DeltaV is an integrated DCS: controllers, I/O, operator stations, engineering tools, alarm management and historian interfaces from one configuration database. Controller and I/O lines continue to evolve, including newer controller introductions; verify the exact controller, its redundancy options and its software-version compatibility in Emerson documentation before designing. DeltaV SIS is the associated safety system, sharing engineering concepts while executing safety logic independently.
+Emerson describes DeltaV as an integrated DCS: controllers, I/O, operator stations, engineering tools, alarm management and historian interfaces from one configuration database. Controller and I/O lines continue to evolve, including newer controller introductions; verify the exact controller, its redundancy options and its software-version compatibility in Emerson documentation before designing. DeltaV SIS is the associated safety system, sharing engineering concepts while executing safety logic independently.
 
 ### Electronic marshalling and CHARMs
 
-A CHARM (characterization module) is a single-channel component that gives one field signal its I/O type: analog in or out, thermocouple, RTD, discrete in or out and other types. Field wiring lands on CHARM terminal blocks anywhere, CHARMs connect through CHARM I/O cards (CIOC), and each channel is electronically marshalled to a controller in software. Emerson's stated consequences are no marshalling cabinet cross-wiring, late binding of I/O references during commissioning, and the ability to change a signal type by changing the CHARM and its assignment rather than re-terminating cables. Distributed CHARMs place compact enclosures closer to field devices. For migration, CHARM panels can replace legacy I/O in existing cabinets, moving field wires a short distance instead of re-pulling home runs.
+A CHARM (characterization module) is a single-channel component that gives one field signal its I/O type: analog in or out, thermocouple, RTD, discrete in or out and other types. Field wiring lands on CHARM terminal blocks anywhere, CHARMs connect through CHARM I/O cards (CIOC), and each channel is electronically marshalled to a controller in software. Emerson's stated consequences are no marshalling cabinet cross-wiring, late binding of I/O references during commissioning, and the ability to change a signal type by changing the CHARM and its assignment rather than re-terminating cables. Distributed CHARMs place compact enclosures closer to field devices. For migration, Emerson offers CHARM migration panels intended to replace legacy I/O in existing cabinets, moving field wires a short distance instead of re-pulling home runs; feasibility depends on cabinet condition and wiring inspection.
 
 The engineering trade is real: flexibility moves from copper to configuration. Channel assignment, CHARM type inventory and software documentation discipline become the marshalling cabinet, and must be managed with the same rigor.
 
 ### Ovation architecture
 
-Ovation is Emerson's DCS for power and water operations: generation, renewables, water and wastewater, and related infrastructure. It includes controllers and modular I/O, operator HMI, enterprise data aggregation across sites, and application content for turbine and plant equipment. Ovation 4.0, announced in 2024, moved the platform toward a software-defined architecture with updated HMI and integration of renewable SCADA functions. Fleet standardization across multiple units or sites is a common Ovation pattern, which makes configuration governance across sites part of the engineering scope.
+Ovation is Emerson's DCS for power and water operations: generation, renewables, water and wastewater, and related infrastructure. It includes controllers and modular I/O, operator HMI, enterprise data aggregation across sites, and application content for turbine and plant equipment. Ovation 4.0, announced in 2024, moved the platform toward a software-defined architecture with updated HMI and integration of renewable SCADA functions. Where fleet standardization across multiple units or sites is chosen, configuration governance across sites becomes part of the engineering scope.
 
 ### Industry split as architecture
 
@@ -34,7 +34,7 @@ The DeltaV/Ovation split means libraries, faceplates, application templates and 
 ## Strengths
 
 - Electronic marshalling reduces marshalling-cabinet wiring and supports late I/O changes and in-cabinet legacy I/O replacement.
-- Single-database DCS integration for alarms, graphics, trends and control in DeltaV.
+- Emerson-stated single-database DCS integration for alarms, graphics, trends and control in DeltaV; verify scope for the exact release.
 - Ovation application depth for power and water, including fleet and multi-site data aggregation.
 - Migration tooling and panels aimed at replacing legacy I/O without new cabinets where space allows.
 
@@ -71,10 +71,12 @@ The DeltaV/Ovation split means libraries, faceplates, application templates and 
 
 - Controller capacities, release numbers beyond Ovation 4.0's announcement, and end-of-support dates were not verified here per component and are deliberately not stated.
 - Savings figures in vendor migration material are vendor examples, not guarantees; this entry does not rely on them.
+- Audit note (2026-12-31): DeltaV SIS scope and multi-site Ovation aggregation details are summarized without a direct primary source cited in this entry; verify against current Emerson documentation.
 
 ## Sources
 
 - Emerson, DeltaV Electronic Marshalling product page: CHARM single-channel I/O and software assignment. https://www.emerson.com/en/automation-systems/distributed-control-systems-dcs/deltav-distributed-control-system/deltav-controllers-io/deltav-electronic-marshalling
+- Emerson, DeltaV Distributed CHARMs: compact enclosures placing CHARMs closer to field devices. https://www.emerson.com/en/automation-systems/distributed-control-systems-dcs/deltav-distributed-control-system/deltav-controllers-io/deltav-distributed-charms
 - Emerson, DeltaV controllers and I/O overview. https://www.emerson.com/en/automation-systems/distributed-control-systems-dcs/deltav-distributed-control-system/deltav-controllers-io
 - Emerson, Ovation distributed control system product page: power and water positioning. https://www.emerson.com/en/automation-systems/distributed-control-systems-dcs/ovation-distributed-control-system
 - Emerson, Ovation 4.0 announcement, July 2024: software-defined architecture for power and water. https://www.emerson.com/en/corporate/news/2024/07-new-ovation-automation-platform-software-defined-architecture

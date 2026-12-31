@@ -33,6 +33,8 @@ HART commands fall into universal commands (supported by every device, such as r
 Diagnostics are useless if nobody can reach them. Typical paths are:
 
 - **HART-capable analogue I/O** in a DCS or PLC, passing HART data to an asset management system (AMS) while control continues on 4-20 mA.
+- **HART multiplexer** on conventional analogue I/O, polling devices for an asset system where the I/O itself is not HART-capable.
+- **Handheld communicator** as secondary master for local configuration and diagnostics; useful for field work, not a substitute for central collection.
 - **WirelessHART** (IEC 62591, part of HART 7): battery devices and adapters form a self-organizing, channel-hopping mesh in the 2.4 GHz band with AES-128 security, reporting through a gateway. It carries the same HART commands and device model, and is mainly used for monitoring and asset management rather than fast closed-loop control.
 
 
@@ -77,6 +79,9 @@ A device diagnostic says something about the measurement chain; a process alarm 
 ## Common mistakes
 
 - Installing HART devices on non-HART I/O with no multiplexer or asset system, so diagnostics exist in the field and are never seen.
+- Routing every device diagnostic to the operator alarm list, flooding the console until both diagnostics and process alarms are ignored.
+- Missing or mismatched device descriptions (DD/EDD, DTM, FDI) in the host, so a device appears to have no diagnostics centrally while a handheld shows them.
+- Leaving a device in function check or fixed-output mode after maintenance, so the loop returns to service on a simulated or frozen value.
 
 ## Limits and open questions
 
@@ -85,7 +90,7 @@ A device diagnostic says something about the measurement chain; a process alarm 
 
 ## Sources
 
-- FieldComm Group, HART technology and WirelessHART material, including "Expanding the Possibilities: WirelessHART". https://www.FieldCommgroup.org/sites/default/files/imce_files/technology/documents/WirelessHart_Expanding_Possibilities_bro_Rev3.3.pdf
+- FieldComm Group, HART technology and WirelessHART material, including "Expanding the Possibilities: WirelessHART". https://www.fieldcommgroup.org/sites/default/files/imce_files/technology/documents/WirelessHart_Expanding_Possibilities_bro_Rev3.3.pdf
 - FieldComm Group, "From Temperature Measurement to Ethernet Field Assets" (HART-IP, device status and diagnostics). https://www.fieldcommgroup.org/posts/temperature-measurement-ethernet-field-assets
 - NAMUR NE 107, "Self-Monitoring and Diagnosis of Field Devices", and NAMUR NE 43, "Standardisation of the Signal Level for the Failure Information of Digital Transmitters" (recommendations; status categories summarized, no text reproduced).
 - Honeywell, "Field Device Manager" product information (NE 107 harmonization, EDDL device descriptions, HART host access paths). https://prod-edam.honeywell.com/content/dam/honeywell-edam/pmt/hps/products/pas/experion-pks/instrument-asset-management/EP03-480-530-Field-Device-Manager-Product-Information-Note.pdf

@@ -2,7 +2,7 @@
 
 - **Area:** HMI-SCADA
 - **Scope:** Alarm systems presented to operators in process industries (continuous, batch and discrete), including alarms from the basic process control system (BPCS), packaged equipment and other systems shown to the operator. Design of safety instrumented systems (SIS) themselves is out of scope and governed by functional-safety standards.
-- **Standard or source edition:** ANSI/ISA-18.2-2016, *Management of Alarm Systems for the Process Industries*, with ISA technical reports TR18.2.1–TR18.2.7. IEC 62682 is the international counterpart. Note: ISA has initiated work on an identical national adoption of a newer IEC 62682 edition; verify the current edition before contractual use.
+- **Standard or source edition:** ANSI/ISA-18.2-2016, *Management of Alarm Systems for the Process Industries*, with ISA technical reports TR18.2.1–TR18.2.8. IEC 62682 is the international counterpart. Note: ISA has initiated work on an identical national adoption of IEC 62682:2025; verify the current edition before contractual use.
 - **Last reviewed:** 2026-12-23
 - **Confidence:** high for lifecycle, definitions and work processes; medium for numeric targets, which must be set in the site alarm philosophy.
 - **Reviewer:** Kremer ICS Academy

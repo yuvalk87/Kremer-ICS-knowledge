@@ -2,7 +2,7 @@
 
 - **Area:** HMI-SCADA
 - **Scope:** Operator displays for process automation (continuous, batch and discrete) in DCS/SCADA systems. Covers design philosophy and display practice; alarm-system management itself is covered by ISA-18.2 and the companion entry `alarm-management.md`.
-- **Standard or source edition:** ANSI/ISA-101.01-2015, *Human Machine Interfaces for Process Automation Systems*; supporting guidance ISA-TR101.02-2019, *HMI Usability and Performance*. Note: ISA has initiated work on a national adoption related to IEC 63303:2024; verify the current edition before contractual use.
+- **Standard or source edition:** ANSI/ISA-101.01-2015, *Human Machine Interfaces for Process Automation Systems*; supporting guidance ISA-TR101.02-2019, *HMI Usability and Performance*. Note: ISA has initiated work on a national adoption with modifications of IEC 63303:2024 (project initiated August 2024); verify the current edition before contractual use.
 - **Last reviewed:** 2026-12-23
 - **Confidence:** high for lifecycle and design principles; medium for specific layout choices, which belong in the site HMI philosophy and style guide.
 - **Reviewer:** Kremer ICS Academy

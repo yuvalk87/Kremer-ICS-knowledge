@@ -15,7 +15,7 @@ When a single feedback loop is structurally too slow or blind, the remedy is str
 
 ### Cascade
 
-The primary (outer) controller output becomes the setpoint of a faster secondary (inner) loop, classic examples being temperature over steam flow and composition over tray temperature. Requirements: the secondary must respond clearly faster than the primary, commonly three to five times or more, and must actually respond to the manipulated variable. Disturbances entering the secondary are corrected before reaching the primary PV.
+The primary (outer) controller output becomes the setpoint of a faster secondary (inner) loop, classic examples being temperature over steam flow and composition over tray temperature. Requirements: the secondary must respond clearly faster than the primary (a common rule of thumb is three to five times or more; it is not a standard requirement) and must actually respond to the manipulated variable. Disturbances entering the secondary are corrected before reaching the primary PV.
 
 Implementation discipline: tune and verify the secondary first in local setpoint, then the primary with the secondary in cascade; clamp and track the primary output when the secondary is in manual, local or saturated, so transfer is bumpless and windup cannot accumulate; define behaviour on secondary measurement failure.
 

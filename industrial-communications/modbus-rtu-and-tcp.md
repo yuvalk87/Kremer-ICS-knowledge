@@ -3,7 +3,7 @@
 - **Area:** communications
 - **Scope:** Engineering practice for Modbus serial (RTU/ASCII) and Modbus/TCP: data model, addressing, byte and word order, timing and timeouts, common faults, and security limits. Physical-layer rules are in [`physical-layer-and-network-design.md`](physical-layer-and-network-design.md); protocol selection is in [`protocol-comparison.md`](protocol-comparison.md).
 - **Standard or source edition:** Modbus Organization specifications as cited. Device behaviour, register maps and supported function codes vary by vendor and firmware; the device manual is authoritative for its own map.
-- **Last reviewed:** 2026-12-23
+- **Last reviewed:** 2026-12-31
 - **Confidence:** high for protocol principles and failure modes; medium for device-level behaviour, which is implementation-dependent.
 - **Reviewer:** Kremer ICS Academy
 
@@ -23,7 +23,7 @@ The classic model has four data tables: coils (read/write bits), discrete inputs
 
 ### Addressing: the offset trap
 
-On the wire, addresses are zero-based offsets within a table. Documentation often uses reference notation with a table prefix and one-based numbering, for example holding register 40001 meaning offset 0. Mixing the two conventions shifts every value by one register. Serial server addresses run from 1 to 247, with 0 reserved for broadcast writes that receive no response. Every addressing decision, table, offset convention and unit identifier must be recorded in the interface document and verified against live values with known process states before commissioning.
+On the wire, addresses are zero-based offsets within a table. Documentation often uses reference notation with a table prefix and one-based numbering, for example holding register 40001 meaning offset 0. Mixing the two conventions shifts every value by one register. Serial server addresses run from 1 to 247, with 0 reserved for broadcast writes that receive no response and 248 to 255 reserved. Every addressing decision, table, offset convention and unit identifier must be recorded in the interface document and verified against live values with known process states before commissioning.
 
 ### Byte and word order
 
@@ -39,7 +39,7 @@ An exception response means the server received a valid request and refused it: 
 
 ### Security limits
 
-Classic Modbus has no authentication, no encryption and no authorisation. Any client that can reach a server can read, and usually write. Write access is control access and must be engineered as such: segmentation so only named clients can reach servers, read-only gateways or data diodes where only monitoring is needed, write allow-lists where the gateway or device supports them, and monitoring for unexpected clients and write function codes. Modbus/TCP Security adds TLS with X.509 certificates and role information on a separate port (802); it protects only where devices support it and it is enabled and certificate-managed. A mixed network still needs segmentation for the classic part. Never expose classic Modbus/TCP to untrusted networks.
+Classic Modbus has no authentication, no encryption and no authorisation. Any client that can reach a server can read, and usually write. Write access is control access and must be engineered as such: segmentation so only named clients can reach servers, read-only gateways or data diodes where only monitoring is needed, write allow-lists where the gateway or device supports them, and monitoring for unexpected clients and write function codes. Modbus/TCP Security adds TLS 1.2 or newer with mutual X.509 certificate authentication on a separate port (802), and a client-certificate role that a server can use for authorisation where that function is implemented; role-based authorisation is not a guarantee of every implementation; it protects only where devices support it and it is enabled and certificate-managed. A mixed network still needs segmentation for the classic part. Never expose classic Modbus/TCP to untrusted networks.
 
 ## Practical guidance
 

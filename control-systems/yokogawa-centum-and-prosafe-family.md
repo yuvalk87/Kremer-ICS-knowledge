@@ -15,11 +15,11 @@ Yokogawa's family is built around continuity. CENTUM VP is the integrated produc
 
 ### CENTUM VP architecture
 
-CENTUM VP consists of field control stations (FCS) executing regulatory and sequence control, human interface stations (HIS) for operation, engineering stations, and I/O subsystems terminating field wiring. Yokogawa describes CENTUM VP as the eighth generation of the CENTUM series in its system overview documentation, following generations that include CENTUM CS 1000 and CS 3000. Current releases continue the R-series line; verify the exact release, its Windows platform support and its compatibility matrix before planning an upgrade, because operator-station operating-system support often drives the refresh cycle.
+CENTUM VP consists of field control stations (FCS) executing regulatory and sequence control, human interface stations (HIS) for operation, engineering stations, and I/O subsystems terminating field wiring. A Yokogawa system overview from 2011 (TI 33K01A10-50E) described CENTUM VP as the eighth generation of the CENTUM series, following generations that include CENTUM CS 1000 and CS 3000; generation counting in later Yokogawa material differs, so do not present the 2011 description as the current generation claim. Current releases continue the R-series line; verify the exact release, its Windows platform support and its compatibility matrix before planning an upgrade, because operator-station operating-system support often drives the refresh cycle.
 
 ### Vnet/IP control network
 
-Vnet/IP is a dual-redundant, IEEE 802.3 based control network operating at 1 Gbps, developed by Yokogawa for CENTUM and ProSafe-RS communication and standardized in the IEC 61784-2 family for process industry communication profiles. It carries control communication between FCS, HIS and safety stations with deterministic behaviour and built-in measures against spoofing, falsification and denial of service from devices on the network, including the requirement for dedicated interface cards in PCs that join control communication. A general-purpose PC connected to the network cannot simply speak control protocol to a controller, which is a meaningful architectural security property, though it does not replace segmentation, patching and monitoring of the supervisory layer.
+Vnet/IP is a dual-redundant, IEEE 802.3 based control network operating at 1 Gbps, developed by Yokogawa for CENTUM and ProSafe-RS communication and standardized in the IEC 61784-2 family for process industry communication profiles. It carries control communication between FCS, HIS and safety stations with deterministic behaviour. Yokogawa documents built-in countermeasures against spoofing, falsification and denial of service, including dedicated interface cards in PCs that join control communication; that raises the bar for a general-purpose PC on the network, but it is a design property, not immunity. Yokogawa security advisory YSAR-26-0002 (2026) describes crafted-packet denial-of-service and, for affected interface-package versions, possible arbitrary program execution, so segmentation, patching and monitoring remain mandatory.
 
 ### ProSafe-RS safety integration
 
@@ -33,8 +33,8 @@ Yokogawa's lifecycle position is that upgrade paths for legacy systems are consi
 
 - Integrated DCS and SIS operation on one control network, with independent safety execution.
 - Long continuity strategy across generations, reducing forced rip-and-replace events.
-- Control network designed with built-in anti-spoofing and access properties, not plain office Ethernet.
-- Strong presence in refining, petrochemical and LNG type process plants.
+- Control network designed with documented anti-spoofing and access properties, not plain office Ethernet; these do not replace patching and segmentation (see YSAR-26-0002).
+- Regional and industry-segment presence and engineering depth must be verified locally before committing.
 
 ## Weaknesses and limits
 
@@ -75,4 +75,5 @@ Yokogawa's lifecycle position is that upgrade paths for legacy systems are consi
 - Yokogawa, CENTUM VP system overview, TI 33K01A10-50E: architecture, generations, ProSafe-RS integration. http://web-material3.yokogawa.com/TI33K01A10-50E.pdf
 - Yokogawa, ProSafe-RS safety instrumented system overview for Vnet/IP, GS 32P01B10-01EN: SIL 3 certification, SCS and engineering stations. https://web-material3.yokogawa.com/GS32P01B10-01EN.pdf
 - Yokogawa, Vnet/IP security features, TI 33Y01B61-01E: dual-redundant 1 Gbps network and built-in countermeasures. https://web-material3.yokogawa.com/TI33Y01B61-01E_001.pdf
-- Yokogawa, ProSafe-RS Lite product page: SIL 2 scope and Vnet/IP integration. https://www.yokogawa.com/solutions/products-and-services/control/control-and-safety-system/
+- Yokogawa, ProSafe-RS Lite product page: SIL 2 scope and Vnet/IP integration. https://www.yokogawa.com/my/solutions/products-and-services/control/control-and-safety-system/safety-instrumented-systems-sis/process-safety-system-prosafe-rs-lite
+- Yokogawa, Security Advisory Report YSAR-26-0002, vulnerabilities in Vnet/IP related products (published 2026-02-13, updated 2026-06-19). https://web-material3.yokogawa.com/1/39281/files/YSAR-26-0002-E.pdf

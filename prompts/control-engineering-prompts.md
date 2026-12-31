@@ -2,7 +2,7 @@
 
 - **Area:** AI / control systems / HMI-SCADA / OT cybersecurity
 - **Scope:** Reusable prompts for a control engineer using a generative AI assistant for design review, documentation, testing and troubleshooting support. Not for direct control of a live process, safety-instrumented design approval, or bypassing site procedures.
-- **Standard or source edition:** NIST AI Risk Management Framework 1.0 (NIST AI 100-1, 2023) and Generative AI Profile (NIST AI 600-1, 2024); ANSI/ISA-101.01-2015 for HMI; ANSI/ISA-18.2-2016 for alarms; IEC 61131-3:2025 for PLC languages; ISA/IEC 62443 series for OT cybersecurity. Confirm the edition required by the project.
+- **Standard or source edition:** NIST AI Risk Management Framework 1.0 (NIST AI 100-1, 2023) and Generative AI Profile (NIST AI 600-1, 2024); ANSI/ISA-101.01-2015 for HMI and ANSI/ISA-18.2-2016 for alarms (ISA has initiated adoption of IEC 63303:2024 and IEC 62682:2025 as their respective successors, so confirm which edition applies); IEC 61131-3:2025 for PLC languages; ISA/IEC 62443 series for OT cybersecurity. Confirm the edition required by the project.
 - **Last reviewed:** 2026-12-31
 - **Confidence:** medium — prompt patterns are professional guidance, not a standard requirement; AI tool behaviour and data terms change quickly.
 - **Reviewer:** Kremer ICS Academy

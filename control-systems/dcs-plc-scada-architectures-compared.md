@@ -15,7 +15,7 @@ DCS, PLC and SCADA are not three competing answers to the same question. A DCS a
 
 ### What a DCS actually is
 
-A distributed control system is an integrated platform: controllers, I/O, operator stations, engineering tools, alarm handling, historian interfaces and a common configuration database are designed, tested and sold as one system. Control is distributed across redundant controllers near the process, while configuration and operation feel centralized. Its historical home is continuous process industry: refining, chemicals, power, pulp and paper, where thousands of analog loops, regulatory control blocks, faceplates and alarm management matter more than microsecond logic.
+A distributed control system is an integrated platform: controllers, I/O, operator stations, engineering tools, alarm handling, historian interfaces and a common configuration database are designed, tested and sold as one system. Control is distributed across redundant controllers near the process, while configuration and operation feel centralized. Its historical home is continuous process industry: refining, chemicals, power, pulp and paper, where large numbers of analog loops, regulatory control blocks, faceplates and alarm management matter more than microsecond logic.
 
 The strength is integration. A loop, its alarm, its trend, its graphic and its interlock references come from one database, so a tag renamed once is renamed everywhere. The weakness is the same integration: expansion, third-party integration and partial replacement are constrained by one vendor's roadmap, release train and licensing.
 
@@ -23,7 +23,7 @@ The strength is integration. A loop, its alarm, its trend, its graphic and its i
 
 A programmable logic controller began as a rugged, deterministic logic solver for discrete manufacturing: scan inputs, execute logic in a fixed order, write outputs, repeat. Modern PLC platforms also do analog PID, motion, safety-rated logic and batch sequencing, which is why the boundary with DCS has blurred. The architecture is usually assembled rather than bought whole: controller, I/O families, network, HMI or SCADA package and historian are chosen separately and integrated by the project.
 
-The strength is flexibility and cost per point, especially for packaged units, utilities, material handling and machine control. The weakness appears at scale: when hundreds of loops, alarms and graphics are assembled from separate tools, consistency depends on project standards and discipline, not on the platform. Nothing forces the alarm database, the HMI tag list and the controller program to agree.
+The strength is flexibility and cost per point, especially for packaged units, utilities, material handling and machine control. The weakness appears at scale: when many loops, alarms and graphics are assembled from separate tools, consistency depends on project standards and discipline, not on the platform. Nothing forces the alarm database, the HMI tag list and the controller program to agree.
 
 ### What SCADA is, and is not
 
@@ -41,7 +41,7 @@ Design the hybrid deliberately: decide which system owns each loop, each alarm a
 
 - **Control character:** dense analog regulatory control with cascade, ratio and advanced structures favours a DCS-style integrated database. Fast discrete sequencing, motion and machine safety favour PLC platforms.
 - **Failure behaviour:** ask what keeps running when the operator station, the server, the network segment and the controller each fail. The answer matters more than the brochure architecture diagram.
-- **Determinism and scan:** interlocked machinery may need single-digit millisecond, jitter-controlled scans. Process loops rarely do; a 250 ms to 1 s controller scan is normal and often preferable.
+- **Determinism and scan:** interlocked machinery may need single-digit millisecond, jitter-controlled scans. Process loops rarely do; controller scans in the hundreds of milliseconds to about a second are typical examples in process service, not a standard requirement; size the scan from loop dynamics and vendor data.
 - **Scale and lifecycle:** count I/O, loops, alarms and graphics, then ask who maintains them in year fifteen, what a controller failure costs in spares and downtime, and how upgrades are staged without a full shutdown.
 - **Integration burden:** every protocol converter, tag mapping table and duplicated alarm list is permanent maintenance. Price it, do not just draw it.
 
@@ -78,4 +78,3 @@ Whatever the path, freeze a functional specification from the running plant, not
 
 - International Society of Automation (ISA), ISA 95 enterprise-control system integration and functional hierarchy concepts. https://www.isa.org/standards-and-publications/isa-standards/isa-95-standard
 - National Institute of Standards and Technology (NIST), SP 800-82 Rev. 3, Guide to Operational Technology (OT) Security, ICS architecture descriptions. https://csrc.nist.gov/pubs/sp/800/82/r3/final
-- Control Engineering, coverage of DCS, PLC and SCADA convergence and selection practice. https://www.controleng.com/

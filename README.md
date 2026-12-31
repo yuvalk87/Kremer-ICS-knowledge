@@ -4,13 +4,13 @@
 
 Control at a different standard · Kremer ICS Academy
 
-**Current status:** 100 reviewed entries, the 100-entry milestone reached on 2026-12-31 by closing real gaps rather than splitting entries. Counts by area: control systems 22, OT cybersecurity 16, Agent Skills 14, industrial communications 11, standards 8, HMI/SCADA 8, case studies 8, AI for engineers 6, templates 5, prompts 1 and resources 1. The glossary is maintained separately and is not counted as an entry.
+**Current status:** 100 entries, the 100-entry milestone reached on 2026-12-31 by closing real gaps rather than splitting entries. Counts by area: control systems 22, OT cybersecurity 16, Agent Skills 14, industrial communications 11, standards 8, HMI/SCADA 8, case studies 8, AI for engineers 6, templates 5, prompts 1 and resources 1. The glossary is maintained separately and is not counted as an entry.
 
 ## Why this repository exists
 
 Control and OT engineers repeatedly search for the same standards, templates, failure patterns and practical explanations. Each person asks an AI tool, checks the answer, builds a document, and the knowledge disappears into a private chat or folder.
 
-This repository turns that repeated work into cumulative, reviewed knowledge. An engineer, or an AI agent working for one, can start from verified material instead of starting from zero.
+This repository turns that repeated work into cumulative, reviewed knowledge. An engineer, or an AI agent working for one, can start from structured, source-referenced material instead of starting from zero — and must still verify claims against the cited primary sources before relying on them.
 
 ## What belongs here
 

@@ -19,7 +19,7 @@ System 800xA is an extended automation platform: AC 800M controllers execute con
 
 ### Freelance
 
-Freelance is a compact DCS: process stations such as AC 700F, AC 800F and AC 900F class controllers, an integrated engineering and operations environment, and licensing scaled by I/O count. ABB positions it for small to medium process applications where full 800xA scope is not justified but DCS behaviour, integrated alarming, trending and formulation functions are still wanted. It is a separate line from 800xA, not a small edition of it; engineering tools, libraries and upgrade trains differ.
+Freelance is a compact DCS: process stations such as AC 700F, AC 800F and AC 900F class controllers, with an integrated engineering and operations environment. Licensing terms are not stated here; obtain them from ABB for the exact configuration. ABB positions it for small to medium process applications where full 800xA scope is not justified but DCS behaviour, integrated alarming, trending and formulation functions are still wanted. It is a separate line from 800xA, not a small edition of it; engineering tools, libraries and upgrade trains differ.
 
 ### AC500
 
@@ -33,7 +33,7 @@ ABB publishes evolution paths from heritage systems toward 800xA, Freelance or A
 
 - Line for each scale: integrated plant DCS, compact DCS and PLC platform under one vendor.
 - 800xA integration of process, electrical and safety information in one operations environment.
-- Published evolution paths for a very large heritage installed base.
+- ABB-published evolution paths for its heritage installed base; feasibility depends on the exact heritage system.
 - AC500 variants cover safety and harsh-environment PLC applications.
 
 ## Weaknesses and limits
@@ -69,9 +69,11 @@ ABB publishes evolution paths from heritage systems toward 800xA, Freelance or A
 
 - Release numbers, support horizons and heritage end-of-support dates were not verified here per component and are deliberately not stated.
 - I/O counts and controller capacities depend on exact variants; verify against current datasheets.
+- Audit note (2026-12-31): AC 800M/S800 detail, the heritage-system list, evolution-path specifics, high-integrity variants, long-term-support versions and AC500 integration into 800xA are summarized here without direct primary sources for each claim; verify against current ABB documentation.
 
 ## Sources
 
 - ABB, System 800xA DCS product page: process, electrical, safety and telecoms integration positioning. https://new.abb.com/control-systems/system-800xa/800xa-dcs
+- ABB, AC500 PLC product family: AC500, AC500-eCo, AC500-S safety and AC500-XC extreme-condition variants, IEC 61131-3 editors. https://help.plc.abb.com/plc_product_family.html
 - ABB, Freelance 2024 product page: PROFINET support, Ethernet-APL integration, Module Type Package, OPC UA / NAMUR Open Architecture support and Windows 11 operation. https://www.abb.com/global/en/areas/automation/control-systems/freelance/system/freelance-2024
 - ABB, Freelance Engineering product page: integrated engineering for Freelance controllers and operator stations, IEC 61131-3 languages, AC 700F and AC 900F scope. https://www.abb.com/global/en/areas/automation/control-systems/freelance/engineering

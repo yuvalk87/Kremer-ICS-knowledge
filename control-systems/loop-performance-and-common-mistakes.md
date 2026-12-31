@@ -9,7 +9,7 @@
 
 ## Summary
 
-Loop performance decays silently: valves wear, sensors drift, process conditions move, and settings that were right at commissioning stop being right. Plants that measure loop health find that a large share of loops add variability instead of removing it, and many sit in manual. This entry covers what to measure, how to read trends honestly, and the common configuration mistakes to check before any retuning programme.
+Loop performance decays silently: valves wear, sensors drift, process conditions move, and settings that were right at commissioning stop being right. Plants that measure loop health commonly find loops that add variability instead of removing it, and loops sitting in manual; the share varies by plant and must be measured, not assumed. This entry covers what to measure, how to read trends honestly, and the common configuration mistakes to check before any retuning programme.
 
 ## Key concepts
 

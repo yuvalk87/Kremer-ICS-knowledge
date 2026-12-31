@@ -98,7 +98,6 @@ When the output saturates or the final element cannot move, integral action must
 
 ## Sources
 
-- International Society of Automation (ISA), "How to Control a Process With Long Dead Time", ISA article. https://www-prod.isa.org/web/acom/article/how-to-control-a-process-with-long-dead-time
 - International Society of Automation (ISA), "Why You Should Decrease PID Gain and Reset Time for Pipeline and Inline Control" (Tip #78, from *101 Tips for a Successful Automation Career*). https://www.isa.org/web/acom/article/tip-78-decrease-the-pid-gain-and-reset-time-for-pipeline-and-inline-control
 - Greg McMillan, "Best practices for PID", *Control Global*, 2018-12-17. https://www.controlglobal.com/control/loop-control/article/11304417/best-practices-for-pid
-- American National Standards Institute (ANSI), "ANSI/ISA 5.1-2024: Instrumentation Symbols & Identification" (tagging reference). https://blog.ansi.org/ansi/ansi-isa-5-1-2024-instrumentation-symbols/
+- American National Standards Institute (ANSI), "ANSI/ISA-5.1-2024: Instrumentation and Control Symbols and Identification" (tagging reference; title corrected in audit 2026-12-31). https://blog.ansi.org/ansi/ansi-isa-5-1-2024-instrumentation-symbols/

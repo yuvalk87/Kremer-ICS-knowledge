@@ -35,9 +35,9 @@ Rationalisation succeeds or fails in the room. Practice that works:
 
 The master alarm database is the controlled source; configuration is derived from it, ideally by import or bulk engineering tools rather than manual retyping, which manufactures discrepancies between the rationalised design and the running system. Design details that decide daily performance:
 
-- **Deadbands and on/off delays** engineered per signal type against normal variability. Published starting points exist per measurement class (flow, level, pressure, temperature), and ASM-cited studies found large alarm-load reductions from delays combined with configuration cleanup — but starting points are tuned to the process, not copied blindly.
+- **Deadbands and on/off delays** engineered per signal type against normal variability. Published starting points exist per measurement class (flow, level, pressure, temperature), and delays combined with configuration cleanup are reported in the cited practice literature to reduce alarm load — but starting points are tuned to the process, not copied blindly, and no universal reduction figure is claimed here.
 - **State-based suppression by design** for known operating states: low-flow alarms when the pump is stopped, unit alarms when the unit is shut down, batch-phase-dependent presentation. Designed, documented and tested logic, not operator improvisation.
-- **Consistent state indication:** unacknowledged, acknowledged, return-to-normal, shelved, suppressed-by-design and out-of-service states distinguishable by more than colour alone, since a significant share of operators has colour-vision deficiency. Priority presentation stays consistent between alarm lists and graphics.
+- **Consistent state indication:** unacknowledged, acknowledged, return-to-normal, shelved, suppressed-by-design and out-of-service states distinguishable by more than colour alone, since some operators have colour-vision deficiency. Priority presentation stays consistent between alarm lists and graphics.
 - **Navigation and context:** one action from alarm to its graphic and its response procedure; filtering that lets an operator see the significant alarms during a flood instead of the chronological torrent.
 
 ### Implementation, operation and maintenance habits
@@ -85,5 +85,6 @@ Performance targets — annunciated rate per operator position, flood frequency,
 
 ## Sources
 
+- International Society of Automation (ISA), ANSI/ISA-18.2-2016, *Management of Alarm Systems for the Process Industries* (catalogue entry). https://www.isa.org/standards/catalog?delta=20&start=5
 - Siemens, *Setting a New Standard in Alarm Management: How to Follow the ISA-18.2 Alarm Management Standard*, white paper, 2021 (vendor publication). https://assets.new.siemens.com/siemens/assets/api/uuid:234f1026-298f-49dc-8961-0c5223c38588/white-paper-alarm-management-2021-final.pdf?trk=article-ssr-frontend-pulse_little-text-block
 - Weiss, R. A. (Honeywell Process Solutions / ASM Consortium), *Operator Effectiveness by Design*, Chemeca 2008. https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/white-papers/October%201%202008%20-%20Operator%20Effectiveness%20by%20Design.pdf

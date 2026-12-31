@@ -62,7 +62,7 @@ Comprehensive frameworks such as NIST SP 800-82 and ISA/IEC 62443 are essential 
 
 ### Attackers increasingly know what to do once inside
 
-Reaching an OT network used to be different from being able to use it; deliberate physical impact required rare expertise. That gap is closing. Dragos cites late-2026 attacks on European supermarket refrigeration controllers, reached through internet-facing devices with end-of-life firmware and default passwords, where attackers switched evaporators to defrost and spoiled food at scale. No zero-day and no AI were needed; the devices were exposed and the attackers knew which settings to change. Those controllers are not plant PLCs, but they control a physical process a business depends on, which is precisely the xOT point.
+Reaching an OT network used to be different from being able to use it; deliberate physical impact required rare expertise. That gap is closing. Dragos cites late-2026 attacks on European supermarket refrigeration controllers, reached through internet-facing devices with end-of-life firmware and default passwords, where attackers switched evaporators to defrost and spoiled food at scale. Dragos states that no zero-day and no AI were needed; public reporting points to exposed controllers, weak or default credentials and outdated or end-of-life firmware, but it does not by itself prove that no zero-day was involved. Treat the "no zero-day" point as Dragos' assessment, not as an established negative. Those controllers are not plant PLCs, but they control a physical process a business depends on, which is precisely the xOT point.
 
 AI accelerates the IT side of the same problem. With roughly 70 percent of OT-related incidents originating in the IT environment by figures Dragos cites, faster IT intrusion shrinks the window to stop an attacker before the OT boundary. Credential-driven access, already the most common way in, is exactly the work automated tooling does well.
 
@@ -117,6 +117,5 @@ Field experience, not a standard requirement: the systems that fall outside the 
 - Dragos, "OT Cybersecurity Quick Start Guide for IT Professionals", updated December 2026. Vendor guidance; the xOT framing is a vendor term and is used here as a scoping lens, not as a standard. https://hub.dragos.com/guide/ot-cs-quick-start-guide
 - Cybersecurity and Infrastructure Security Agency (CISA), "Foundations for OT Cybersecurity: Asset Inventory Guidance for Owners and Operators". Independent guidance on inventory scope, taxonomy by function and criticality, and lifecycle management. https://www.cisa.gov/resources-tools/resources/foundations-ot-cybersecurity-asset-inventory-guidance-owners-and-operators
 - National Institute of Standards and Technology (NIST), *Guide to Operational Technology (OT) Security*, SP 800-82 Rev. 3, 2023. Independent scope definition covering ICS, building automation, transportation, physical access and physical environment systems. https://csrc.nist.gov/pubs/sp/800/82/r3/final
-- SANS Institute, "The Five ICS Cybersecurity Critical Controls", 2022.
-- NIST SP 800-82 Rev. 3, "Guide to Operational Technology (OT) Security", 2023.
-- ISA/IEC 62443 series, security for industrial automation and control systems.
+- SANS Institute, "The Five ICS Cybersecurity Critical Controls", 2022. Cited without a URL here; verify the current edition before citing clause-level detail.
+- ISA/IEC 62443 series, security for industrial automation and control systems. Cited without a URL here; see the ISA 62443 series page for current parts and editions.

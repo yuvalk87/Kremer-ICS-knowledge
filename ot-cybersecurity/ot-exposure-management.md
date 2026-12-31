@@ -31,7 +31,7 @@ More than 12 percent of organizations in the research had OT assets communicatin
 
 ### Remote access tool sprawl
 
-Connectivity risk is not only direct internet exposure. Claroty's earlier research, cited in the report, found 55 percent of organizations running four or more remote access tools in the OT environment and 33 percent running six or more. Most of these tools were not enterprise-grade: 79 percent of organizations had more than two non-enterprise-grade remote access tools installed on OT devices. Every additional tool is another account store, another update cycle nobody owns, and another path that bypasses the one controlled front door. Consolidation is a security control, not housekeeping.
+Connectivity risk is not only direct internet exposure. Claroty's earlier research (September 2024, cited in the 2025 report) found 55 percent of organizations running four or more remote access tools in the OT environment and 33 percent running six or more. Most of these tools were not enterprise-grade: 79 percent of organizations had more than two non-enterprise-grade remote access tools installed on OT devices. Every additional tool is another account store, another update cycle nobody owns, and another path that bypasses the one controlled front door. Consolidation is a security control, not housekeeping.
 
 ### Why CVSS alone misleads in OT
 
@@ -88,4 +88,4 @@ Field experience, not a standard requirement: the funnel argument is what gets e
 
 - Claroty Team82, "State of CPS Security 2025: OT Exposures", 2025. https://claroty.com/resources/reports/state-of-cps-security-ot-exposures-2025
 - CISA, Known Exploited Vulnerabilities Catalog. https://www.cisa.gov/known-exploited-vulnerabilities-catalog
-- ISA/IEC 62443 series, security for industrial automation and control systems.
+- ISA/IEC 62443 series, security for industrial automation and control systems. Cited without a URL here; verify current parts and editions with ISA.

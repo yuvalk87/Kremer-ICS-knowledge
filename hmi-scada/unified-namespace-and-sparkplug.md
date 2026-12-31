@@ -2,7 +2,7 @@
 
 - **Area:** HMI-SCADA
 - **Scope:** The Unified Namespace (UNS) pattern for plant data, MQTT as its usual transport, and Eclipse Sparkplug as the standardised payload and session model on top of MQTT. It covers information-model design and governance, and where the pattern fits or does not fit operational technology (OT). It is not a product evaluation.
-- **Standard or source edition:** Eclipse Sparkplug 3.0.0 specification (Eclipse Foundation, 2022). UNS itself is an architectural pattern, not a standard; the UNS material cited here is a vendor webinar and is marked as a commercial secondary source.
+- **Standard or source edition:** Eclipse Sparkplug 3.0.0 specification (Eclipse Foundation, 2022), also published as ISO/IEC 20237:2023. UNS itself is an architectural pattern, not a standard; the UNS material cited here is a vendor webinar and is marked as a commercial secondary source.
 - **Last reviewed:** 2026-12-31
 - **Confidence:** high for Sparkplug's defined mechanisms; medium for UNS design guidance, which comes largely from vendor and practitioner literature rather than a neutral standard.
 - **Reviewer:** Kremer ICS Academy
@@ -44,7 +44,7 @@ Sparkplug, maintained by the Eclipse Foundation, removes the choices MQTT leaves
 
 - **Fixed topic namespace:** `spBv1.0/<group_id>/<message_type>/<edge_node_id>[/<device_id>]`, where the group is typically a site or area, the edge node is the gateway or controller holding the MQTT connection, and devices sit behind it. The equipment hierarchy lives in metric names inside the payload, not in ever-deepening topic trees.
 - **Typed payload:** metrics are published with name, data type and value in a Protocol Buffers encoding, so consumers do not guess types or parse ad-hoc text.
-- **Birth and death certificates:** on connecting, an edge node publishes NBIRTH listing every node metric, then DBIRTH for each device; data messages (NDATA/DDATA) then carry changes only. Death messages (NDEATH/DDEATH), delivered through the MQTT last-will mechanism, tell consumers immediately that values are stale. A primary host application publishes its own STATE so edge nodes know whether the host is listening.
+- **Birth and death certificates:** on connecting, an edge node publishes NBIRTH listing every node metric, then DBIRTH for each device; data messages (NDATA/DDATA) then carry changes only. The node death message (NDEATH) is delivered through the MQTT last-will mechanism, and a device death message (DDEATH) is published by the still-connected edge node when a device becomes unavailable; both tell consumers that values are stale. A primary host application publishes its own STATE so edge nodes know whether the host is listening.
 - **Session discipline:** sequence numbers and birth/death sequence tracking let consumers detect missed messages and request a rebirth — a fresh full state — instead of silently drifting from reality.
 
 The result is state awareness that plain MQTT lacks: a SCADA or UNS consumer can discover what exists, trust the types, and know the moment data stops being live. The limits are equally defined: Sparkplug models metrics and state, not rich equipment semantics, batch context or engineering metadata; that context must come from the UNS information model around it. Implementations also differ by version — the 3.0 STATE message changed topic and payload versus 2.2 — so edge and host versions must be checked as a pair.

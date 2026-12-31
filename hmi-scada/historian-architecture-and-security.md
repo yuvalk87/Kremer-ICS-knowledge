@@ -9,7 +9,7 @@
 
 ## Summary
 
-The historian is the most connected system in the plant: it collects from every control network, serves operations, engineering, quality, maintenance and management, and is usually the first OT system the enterprise and the cloud ask to reach. That position makes it both the best source of operational truth and the most attractive bridge into OT. Historian architecture is therefore boundary engineering: collect without burdening control, replicate outward through a DMZ instead of opening inward paths, authenticate every user and application with least privilege, back up as if ransomware were scheduled, and put an asset model over the tag list so consumers query equipment, not cryptic point names.
+The historian is typically one of the most connected systems in the plant: it collects from control networks, serves operations, engineering, quality, maintenance and management, and is often an early OT system that enterprise and cloud consumers ask to reach. That position makes it both the best source of operational truth and the most attractive bridge into OT. Historian architecture is therefore boundary engineering: collect without burdening control, replicate outward through a DMZ instead of opening inward paths, authenticate every user and application with least privilege, back up as if ransomware were scheduled, and put an asset model over the tag list so consumers query equipment, not cryptic point names.
 
 ## Key concepts
 

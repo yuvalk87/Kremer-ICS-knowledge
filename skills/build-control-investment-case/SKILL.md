@@ -15,7 +15,7 @@ description: Build or review an auditable business case for control-system inves
 
 Produce a business case a plant manager and a finance reviewer can audit: defined alternatives compared over a defined study period, every benefit tied to a baseline and a measurement method, every cost priced over the lifecycle, and safety, compliance and cyber-risk duties stated openly instead of hidden inside an invented saving. The method behind this skill is the repository entry [`control-system-investment-business-case.md`](../../control-systems/control-system-investment-business-case.md); the fill-in document is [`templates/control-investment-business-case.md`](../../templates/control-investment-business-case.md). Load both before starting.
 
-The core rule: monetize what can be measured credibly, quantify what cannot be priced credibly, and describe the rest explicitly. The stance is pro-investment and pro-evidence at the same time: good measurement is what makes a good control-system investment approvable, because it turns engineering conviction into numbers a finance reviewer can sign.
+The core rule: monetize what can be measured credibly, quantify what cannot be priced credibly, and describe the rest explicitly. The stance is pro-evidence, not pro-investment: good measurement is what makes a sound control-system investment approvable — and what exposes an unsound one — because it turns engineering conviction into numbers a finance reviewer can sign.
 
 ## When to use this skill
 
@@ -157,8 +157,7 @@ Fictional, anonymized numbers in thousand currency units (kCU), invented for ari
 - [`iec-61511-functional-safety.md`](../../standards/iec-61511-functional-safety.md): functional-safety boundary; required integrity is not a payback variable
 - [`iec-62443.md`](../../standards/iec-62443.md): IACS security lifecycle obligations to price, not value-engineer out
 - Kneifel, J. and Webb, D., National Institute of Standards and Technology, "Life Cycle Costing Manual for the Federal Energy Management Program", NIST Handbook 135, 2025 edition. https://nvlpubs.nist.gov/nistpubs/hb/2025/NIST.HB.135e2025.pdf
-- U.S. Department of Energy, Advanced Manufacturing Office eGuide, "Step 4.1 Measure, monitor and analyze performance metrics". https://www1.eere.energy.gov/manufacturing/eguide/iso_step_4_1.html
-- International Organization for Standardization, "ISO 50001 - Energy management". https://www.iso.org/iso-50001-energy-management.html
+- International Organization for Standardization, "ISO 50001:2018 - Energy management systems" (current edition; the withdrawn 2011 edition still referenced by some older guidance must not be cited as current). https://www.iso.org/iso-50001-energy-management.html
 - International Electrotechnical Commission, "IEC 61511-1:2016", public catalogue entry. https://webstore.iec.ch/en/publication/24241
 - ISA Global Cybersecurity Alliance, "Security of Industrial Automation and Control Systems: An Overview of ISA/IEC 62443 Standards", Quick Start Guide. https://isagca.org/hubfs/2023%20ISA%20Website%20Redesigns/ISAGCA/PDFs/ISAGCA%20Quick%20Start%20Guide.pdf
 - Stouffer, K. et al., National Institute of Standards and Technology, "Guide to Operational Technology (OT) Security", NIST SP 800-82 Rev. 3, September 2023. https://csrc.nist.gov/pubs/sp/800/82/r3/final

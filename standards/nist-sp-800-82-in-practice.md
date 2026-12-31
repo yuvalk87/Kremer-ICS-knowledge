@@ -26,7 +26,7 @@ The guide is organised so different readers can enter at different points:
 
 ### The OT overlay: baselines, not a shopping list
 
-An overlay tailors a generic control catalogue to a specific context. The SP 800-82 overlay starts from the SP 800-53B low, moderate and high baselines and adjusts them for OT: some controls and enhancements are added because OT consequences demand them, a small number are removed where high-impact OT systems typically cannot satisfy them as written, and many controls receive OT discussion explaining how to implement them without endangering the process.
+An overlay tailors a generic control catalogue to a specific context. The SP 800-82 overlay starts from the SP 800-53B low, moderate and high baselines and adjusts them for OT: some controls and enhancements are added because OT consequences demand them, a small number are removed, including privacy-baseline-only controls, and many controls receive OT discussion explaining how to implement them without endangering the process.
 
 Three rules keep the overlay honest in practice:
 
@@ -77,7 +77,7 @@ Do not map a baseline mechanically to a security level: "moderate" is not "SL2".
 
 ## Limits and open questions
 
-- Rev. 4 is in draft as of this review; when final, section structure and CSF alignment will change, and this entry must be re-reviewed.
+- Rev. 4 is in draft as of this review (initial public draft released 2026-09-21, comments closed 2026-11-30); when final, section structure and CSF alignment will change, and this entry must be re-reviewed.
 - The Manufacturing Profile is an initial public draft (2025); subcategory guidance may be revised before final publication.
 - SP 800-82 is U.S. government guidance. Sector regulation, national law and customer requirements elsewhere may impose different or additional obligations.
 - Neither document replaces process hazard analysis, functional-safety standards or site procedures where safety and security controls interact.

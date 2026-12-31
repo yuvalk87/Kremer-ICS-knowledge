@@ -18,7 +18,7 @@ Good tuning is a stated objective met robustly across the operating range, not a
 Decide before tuning which matters most for this loop:
 
 - **Disturbance rejection** (usually the real requirement) versus setpoint tracking.
-- **Robustness:** stability margins that survive gain and dead-time changes across rates and operating points. Gain margin around 2 or more and phase margin roughly 30-60 degrees are common design targets; peak sensitivity Ms below about 1.7-2.0 is another robustness language.
+- **Robustness:** stability margins that survive gain and dead-time changes across rates and operating points. Gain margin around 2 or more and phase margin roughly 30-60 degrees are common rule-of-thumb design targets, not standard requirements; peak sensitivity Ms below about 1.7-2.0 is another robustness language. Validate margins on the actual loop.
 - **Valve movement:** aggressive tuning that dithers the valve buys small PV improvement with wear, air consumption and interaction with neighbouring loops.
 - **Coordination:** some loops should deliberately be slower than neighbours (for example averaging level) to avoid exporting variability.
 
@@ -41,7 +41,7 @@ Derivative harms when:
 - it acts on error instead of PV, causing setpoint kick;
 - it is unfiltered, or so small it brings the noise cost without the phase benefit.
 
-Practical rules: derivative on PV, always with its filter, sized in relation to the small lags or a fraction of apparent dead time, and verified by trend: PV variability and valve travel should both improve, or derivative comes back off. Many well-run plants use PI on most loops and reserve PID for lag-dominant, clean-measurement loops.
+Practical rules: derivative on PV, always with its filter, sized in relation to the small lags or a fraction of apparent dead time, and verified by trend: PV variability and valve travel should both improve, or derivative comes back off. PI is often sufficient; reserve PID for lag-dominant, clean-measurement loops where trend evidence shows benefit.
 
 ### Saturation, windup and mode behaviour
 

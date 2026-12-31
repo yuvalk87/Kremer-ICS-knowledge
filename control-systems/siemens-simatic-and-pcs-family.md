@@ -9,7 +9,7 @@
 
 ## Summary
 
-Siemens runs two related but distinct worlds under the SIMATIC name. The factory-automation world is built on S7 controllers engineered in TIA Portal, with PROFINET as the field network. The process world is built on PCS 7 and PCS neo, distributed control systems that share a hardware basis derived from the S7-400 lineage and ET 200 distributed I/O. Confusing these worlds is the most common planning error: TIA Portal is not a DCS replacement, and PCS neo is not simply a newer version of PCS 7. The second planning fact is lifecycle: the S7-300 generation has formally entered its spare-parts phase, so any plant still expanding on it is building on a closing door.
+Siemens runs two related but distinct worlds under the SIMATIC name. The factory-automation world is built on S7 controllers engineered in TIA Portal, with PROFINET as the field network. The process world is built on PCS 7 and PCS neo, distributed control systems that share a hardware basis derived from the S7-400 lineage and ET 200 distributed I/O. Confusing these worlds is a common planning error: TIA Portal is not a DCS replacement, and PCS neo is not simply a newer version of PCS 7. The second planning fact is lifecycle: the S7-300 generation has formally entered its spare-parts phase, so any plant still expanding on it is building on a closing door.
 
 ## Key concepts
 
@@ -18,13 +18,13 @@ Siemens runs two related but distinct worlds under the SIMATIC name. The factory
 - **S7-300 and ET 200M** are the legacy modular line. Siemens set the phase-out announcement (milestone PM400) for 1 October 2023 and type discontinuation (PM410) for 1 October 2025. After PM410, components are available only as spare parts or repair, in spare-part quantities; plant expansions and new investments can no longer be supplied from this line. Final discontinuation (PM490) is not planned before ten years after PM400, and Siemens explicitly does not guarantee that horizon for every assembly.
 - **S7-400** is the rack-based line that historically underpins PCS 7 process control, including redundant H configurations. Its lifecycle is governed by the PCS 7 release strategy rather than by the S7-300 playbook; do not assume S7-300 dates apply to it. Verify status per article number.
 - **S7-1200** is the compact line for small and medium machines, with an integrated PROFINET interface and engineering in TIA Portal.
-- **S7-1500** is the current modular line: integrated PROFINET IO, additional interfaces on larger CPUs for network separation, fail-safe F variants that run standard and safety programs on one controller, and redundant R/H variants whose CPUs connect to I/O stations over a PROFINET ring. Siemens names S7-1500 with ET 200MP as the functional replacement for S7-300 in factory automation, and ET 200SP HA for process automation contexts.
+- **S7-1500** is the current modular line: integrated PROFINET IO, additional interfaces on larger CPUs for network separation, fail-safe F variants that run standard and safety programs on one controller, and redundant R/H variants whose CPUs connect to I/O stations over a PROFINET ring. For S7-300 replacement Siemens names S7-1500 with ET 200MP in factory automation, and S7-400 with ET 200SP HA in process automation; do not read the second pairing as S7-1500 with ET 200SP HA.
 
 ### PCS 7 and PCS neo
 
 PCS 7 is the established process DCS: engineering station with CFC and SFC chart engineering, block libraries such as the Advanced Process Library, operator stations, alarm and archive functions, and controllers from the S7-400 family with ET 200 distributed I/O. PCS 7 V9 moved the hardware basis to PROFINET down to field level with ET 200SP HA I/O.
 
-PCS neo, introduced in 2019, is a web-based DCS: engineering and operation in a browser workbench, a central object-oriented data model, and concurrent multi-user engineering. Siemens built it on the PCS 7 V9 hardware and application architecture, so controllers and I/O come from the same family, and sells both systems side by side. Moving from PCS 7 to PCS neo is therefore a system migration project with tool support, not a version upgrade, and functional parity must be checked feature by feature for the exact versions involved rather than assumed.
+PCS neo, introduced in 2019, is a web-based DCS: engineering and operation in a browser workbench, a central object-oriented data model, and concurrent multi-user engineering. Siemens built it on the PCS 7 V9 hardware and application architecture, so controllers and I/O come from the same family, and sells both systems side by side. Siemens describes the move from PCS 7 to PCS neo as a tool-supported switch; for planning, budgeting and testing it should still be treated as a system migration project rather than a routine version upgrade, and functional parity must be checked feature by feature for the exact versions involved rather than assumed.
 
 ### Network and engineering
 
@@ -38,7 +38,7 @@ Fail-safe variants exist across the lines: F-CPUs in the S7 families for machine
 
 - One vendor spanning machine control to process DCS, with a shared PROFINET and ET 200 ecosystem.
 - Published, milestone-based lifecycle policy; the S7-300 dates above are stated by Siemens itself, which makes spares planning concrete.
-- Deep installed base and integrator skills in most industrial regions.
+- Installed-base depth and integrator skills must be verified for the specific region and line; do not assume them from the brand.
 - Redundant controller options in both the PLC world (S7-1500R/H) and the process world.
 
 ## Weaknesses and limits
@@ -74,6 +74,7 @@ Fail-safe variants exist across the lines: F-CPUs in the S7 families for machine
 
 - Lifecycle dates for S7-400 components, PCS 7 versions and S7-1200 generations were not verified here per article number and are deliberately not stated. Check the Siemens Industry Support entry for each installed article.
 - Capacity figures, scan performance and redundancy behaviour depend on exact CPU and firmware; verify against current datasheets.
+- Audit note (2026-12-31): S7-1200 positioning, PCS 7 CFC/SFC and Advanced Process Library details, SIMATIC Manager scope and safety-integration scope are summarized here without a direct primary source cited in this entry; verify against current Siemens documentation before relying on them.
 
 ## Sources
 

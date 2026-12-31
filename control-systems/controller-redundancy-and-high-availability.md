@@ -9,7 +9,7 @@
 
 ## Summary
 
-Controller redundancy buys continued control through a controller failure. It does not buy protection against bad logic, bad measurements, shared power, shared networks or shared configuration errors, which are the failures that actually stop plants. A redundant pair that has never been forced to transfer, whose standby has silently fallen behind, or whose both halves run the same faulty download is not high availability; it is two copies of the same risk. Redundancy earns its cost when the failure it covers is credible, the transfer is bumpless and tested, and the common causes are engineered out.
+Controller redundancy buys continued control through a controller failure. It does not buy protection against bad logic, bad measurements, shared power, shared networks or shared configuration errors, which are common-cause failures that duplication alone does not remove. A redundant pair that has never been forced to transfer, whose standby has silently fallen behind, or whose both halves run the same faulty download is not high availability; it is two copies of the same risk. Redundancy earns its cost when the failure it covers is credible, the transfer is bumpless and tested, and the common causes are engineered out.
 
 ## Key concepts
 
@@ -73,6 +73,5 @@ A redundant system must be proof-tested on a schedule: force transfer, verify bu
 
 ## Sources
 
-- International Electrotechnical Commission (IEC), IEC 61511 functional safety for the process industry, boundary between basic control and safety systems. https://webstore.iec.ch/en/publication/5527
-- International Society of Automation (ISA), automation and control system reliability and redundancy practice resources. https://www.isa.org/
+- International Electrotechnical Commission (IEC), IEC 61511-1:2016, functional safety: safety instrumented systems for the process industry sector, boundary between basic control and safety systems. https://webstore.iec.ch/en/publication/24241
 - National Institute of Standards and Technology (NIST), SP 800-82 Rev. 3, Guide to Operational Technology (OT) Security, availability and architecture considerations. https://csrc.nist.gov/pubs/sp/800/82/r3/final

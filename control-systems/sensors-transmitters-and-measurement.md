@@ -9,7 +9,7 @@
 
 ## Summary
 
-A controller can only be as good as its measurement. In practice, most measurement error comes not from transmitter calibration but from the primary element, its installation and its configuration. This entry treats measurement as a chain (process connection, sensor, transmitter, signal, scaling, filtering) and gives checks for each link before anyone blames tuning.
+A controller can only be as good as its measurement. In practice, measurement error often comes not from transmitter calibration alone but from the primary element, its installation and its configuration; check the whole chain before assuming the transmitter is at fault. This entry treats measurement as a chain (process connection, sensor, transmitter, signal, scaling, filtering) and gives checks for each link before anyone blames tuning.
 
 ## Key concepts
 

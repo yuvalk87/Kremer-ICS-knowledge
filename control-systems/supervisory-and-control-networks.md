@@ -41,7 +41,7 @@ Engineering stations are the most powerful computers in the plant and should be 
 
 ### Traffic engineering inside the segments
 
-Separation is necessary and not sufficient. Within each segment, cyclic control traffic should not compete with bulk transfers. Managed switches with quality-of-service queues, multicast control so cyclic publisher traffic does not flood every port, broadcast storm protection, and port security against unknown devices are ordinary engineering, not advanced features. Address planning belongs in the same discipline: documented subnets per area and function, no overlapping ranges between package systems, and a register that survives staff changes. Half of all "network problems" in plants are undocumented addresses, duplicated IPs and switch configurations nobody recorded.
+Separation is necessary and not sufficient. Within each segment, cyclic control traffic should not compete with bulk transfers. Managed switches with quality-of-service queues, multicast control so cyclic publisher traffic does not flood every port, broadcast storm protection, and port security against unknown devices are ordinary engineering, not advanced features. Address planning belongs in the same discipline: documented subnets per area and function, no overlapping ranges between package systems, and a register that survives staff changes. Undocumented addresses, duplicated IPs and unrecorded switch configurations are a recurring cause of plant "network problems"; the share varies by site and is not quantified here.
 
 ### Failure behaviour, stated in advance
 
@@ -74,5 +74,6 @@ For each segment, write down what the plant does when it fails. Control network 
 ## Sources
 
 - International Society of Automation (ISA), ISA 95 enterprise-control system integration and functional hierarchy. https://www.isa.org/standards-and-publications/isa-standards/isa-95-standard
-- International Electrotechnical Commission (IEC), IEC 62443 series, zones and conduits concepts for industrial automation and control systems. https://webstore.iec.ch/en/publication/7029
+- International Electrotechnical Commission (IEC), IEC TS 62443-1-1:2009, terminology, concepts and models for IACS security (zones and conduits concepts). https://webstore.iec.ch/en/publication/7029
+- International Electrotechnical Commission (IEC), IEC 62443-3-2:2020, security risk assessment for system design. https://webstore.iec.ch/en/publication/30727
 - National Institute of Standards and Technology (NIST), SP 800-82 Rev. 3, Guide to Operational Technology (OT) Security, network architecture guidance. https://csrc.nist.gov/pubs/sp/800/82/r3/final

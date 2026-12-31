@@ -3,7 +3,7 @@
 - **Area:** resources
 - **Scope:** public GitHub repositories related to industrial control system security and industrial automation
 - **Standard or source edition:** repository descriptions checked on GitHub
-- **Last reviewed:** 2026-12-23
+- **Last reviewed:** 2026-12-31
 - **Confidence:** medium
 - **Reviewer:** Kremer ICS Academy
 
@@ -15,11 +15,11 @@ Other public repositories already collect ICS security tools, writeups and indus
 
 | Repository | What it contains | Use it for | Caution |
 | --- | --- | --- | --- |
-| [hslatman/awesome-industrial-control-system-security](https://github.com/hslatman/awesome-industrial-control-system-security) | Curated list of resources related to industrial control system security | Finding standards, guidance, research and community resources | A link list, not reviewed engineering guidance |
+| [hslatman/awesome-industrial-control-system-security](https://github.com/hslatman/awesome-industrial-control-system-security) | Curated list of resources related to industrial control system security, including offensive tooling | Finding standards, guidance, research and community resources | Includes exploitation frameworks, password brute-force tools and links to malware research (for example TRITON/TRISIS); not reviewed engineering guidance. Use only with authorization and in a lab |
 | [ITI/ICS-Security-Tools](https://github.com/ITI/ICS-Security-Tools) | Tools, tips and techniques for exploring ICS security | Understanding the security-tool landscape | Some material is offensive-security oriented; use only with authorization and in a lab |
-| [awesome-industrial/awesome-industrial-automation](https://github.com/awesome-industrial/awesome-industrial-automation) | Open-source software, protocols, standards and resources for industrial automation, PLCs, SCADA, IIoT and Industry 4.0 | Discovering open-source automation projects | Small and young list; verify maintenance and license before use |
-| [neutrinoguy/awesome-ics-writeups](https://github.com/neutrinoguy/awesome-ics-writeups) | Collection of writeups on ICS and SCADA security | Learning how researchers analyze ICS security topics | Writeups vary in quality and may describe offensive techniques |
-| [cyber-ranger/awesome-ot-security](https://github.com/cyber-ranger/awesome-ot-security) | Collection of resources and tools related to OT security | Additional OT-security reading | Small list; verify currency before relying on it |
+| [awesome-industrial/awesome-industrial-automation](https://github.com/awesome-industrial/awesome-industrial-automation) | Open-source software, protocols, standards and resources for industrial automation, PLCs, SCADA, IIoT and Industry 4.0 | Discovering open-source automation projects | Young list (created November 2026) with a small community; verify maintenance, provenance and license before use |
+| [neutrinoguy/awesome-ics-writeups](https://github.com/neutrinoguy/awesome-ics-writeups) | Collection of ICS/SCADA hacking and exploitation writeups, vendor blogs, talks and CTF material | Learning how researchers analyze ICS security topics | Explicitly exploitation-oriented in places; quality varies and no license is stated. Defensive reading only, with authorization for any hands-on use |
+| [cyber-ranger/awesome-ot-security](https://github.com/cyber-ranger/awesome-ot-security) | Largely empty outline of OT-security topics with only a few links | Little beyond a topic skeleton | Stub-like and rarely updated; do not treat as a curated collection or rely on it as a source |
 
 ## How this repository differs
 
@@ -31,4 +31,4 @@ Star counts, maintenance status and repository contents change. Check each repos
 
 ## Sources
 
-- GitHub repository pages linked above, checked 2026-12-23
+- GitHub repository pages linked above, checked 2026-12-31. Descriptions above reflect what each repository contained on that date; contents, licenses and maintenance change without notice here.

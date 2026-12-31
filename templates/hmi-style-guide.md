@@ -124,5 +124,5 @@ Colour is reserved for meaning. Record the full palette; anything not listed is 
 
 ## Sources
 
-- International Society of Automation (ISA), ANSI/ISA-101.01-2015, *Human Machine Interfaces for Process Automation Systems*.
+- International Society of Automation (ISA), ANSI/ISA-101.01-2015, *Human Machine Interfaces for Process Automation Systems*. https://www.isa.org/standard/isa-101-01 — confirm the edition the project requires; ISA has initiated adoption of IEC 63303:2024 as the successor to ISA-101.01.
 - Rockwell Automation, *Process HMI Style Guide*, publication PROCES-WP023A-EN-P, May 2019. Vendor starting point for a site style guide; obtain the current edition from Rockwell Automation.

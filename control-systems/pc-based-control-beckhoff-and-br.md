@@ -75,10 +75,12 @@ Automation Studio is B&R's integrated engineering environment covering controlle
 
 - Cycle-time, axis-count and performance figures depend on exact hardware and configuration and are deliberately not stated as guarantees here.
 - Operating-system options and runtime licensing change; verify against current manufacturer documentation.
+- Audit note (2026-12-31): EtherCAT launch year and open-standard status, frames-processed-on-the-fly behaviour, EtherCAT Terminals IP20 / Box IP67 ratings, TwinSAFE scope, Automation Studio coverage and X20 family scope are summarized here without direct primary sources for each claim; verify against current Beckhoff and B&R documentation.
 
 ## Sources
 
-- Beckhoff Information System, TwinCAT 3 documentation: engineering environment, IEC 61131-3 PLC programming, device integration and configuration activation. https://infosys.beckhoff.com/content/1033/el6090/2584719371.html?id=3586332871732189461
+- Beckhoff Information System, EL6090 display terminal documentation with TwinCAT 3 startup example (not a general TwinCAT 3 reference). https://infosys.beckhoff.com/content/1033/el6090/2584719371.html?id=3586332871732189461
+- B&R Industrial Automation, about us: B&R as ABB's global center for machine and factory automation. https://www.br-automation.com/en-gb/about-us/
 - Beckhoff, TwinCAT 3 MATLAB / Simulink manual: integration of MATLAB and Simulink algorithms into TwinCAT 3. https://download.beckhoff.com/download/Document/automation/twincat3/MATLAB_Simulink_EN.pdf
 - B&R Industrial Automation, X20SL8101 SafeLOGIC controller: POWERLINK, openSAFETY, Automation Studio and SafeDESIGNER requirements, SIL 3 and PL e scope. https://www.br-automation.com/en/products/safety-technology/x20-system/cpus/x20sl8101/
 - B&R Industrial Automation, Ethernet POWERLINK certification test procedure: POWERLINK and openSAFETY device integration in Automation Studio. https://www.br-automation.com/fileadmin/POWERLINK-Certification_Test_Procedure_V1.2.5-EN-dd1066d7.pdf

@@ -7,6 +7,8 @@
 - **Confidence:** medium
 - **Reviewer:** Kremer ICS Academy
 
+> **Currency warning (audit, 2026-12-31):** the figures in this entry describe 2024 activity as reported by Dragos in 2025. A later Dragos Year in Review covering 2025 has since been published, with materially higher global ransomware counts. Do not present the numbers below as the current landscape; check the latest Dragos Year in Review and update this entry before operational or board use.
+
 ## Summary
 
 Industrial sites in the Middle East face three overlapping pressures at once: state-linked groups interested in energy, water and telecommunications; ransomware crews that have learned industrial victims pay to restart production; and hacktivists who increasingly borrow the tools of both. The entry points reported again and again are not exotic. They are internet-reachable PLCs, VPN gateways and firewalls, default or weak credentials, and remote access that was never hardened. The defensive answer is equally unglamorous: know what is exposed, segment it, watch the control network with protocol-aware monitoring, control remote access, and rehearse an OT-specific response. Regional regulators are moving in the same direction, so building these controls is both a security and a compliance decision.
@@ -103,5 +105,5 @@ Field experience, not a standard requirement: in regional plants the recurring f
 
 - Dragos, "2025 OT Cybersecurity Action Guide: Middle East", 2025. https://hub.dragos.com/year-in-review-action-guide-2025-middle-east
 - Dragos, "2025 OT/ICS Cybersecurity Report" (Year in Review), 2025. https://www.dragos.com/ot-cybersecurity-year-in-review
-- SANS Institute, "The Five ICS Cybersecurity Critical Controls", 2022.
-- Saudi National Cybersecurity Authority, "Operational Technology Cybersecurity Controls (OTCC-1:2022)".
+- SANS Institute, "The Five ICS Cybersecurity Critical Controls", 2022. Cited without a URL in the source guide; verify the current edition before citing clause-level detail.
+- Saudi National Cybersecurity Authority, "Operational Technology Cybersecurity Controls (OTCC-1:2022)". Cited without a URL here; verify the current NCA edition before compliance use.

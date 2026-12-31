@@ -3,7 +3,7 @@
 - **Area:** standards
 - **Scope:** Batch and procedure-oriented manufacturing in the process industries — specialty chemicals, pharmaceuticals, food and beverage, consumer products and similar operations where the same equipment must make different products repeatably. This entry is an orientation and design guide; it does not replace the purchased standard text, a validated recipe, or site operating procedures.
 - **Standard or source edition:** ISA-88 series as listed by ISA: ISA-88.00.01-2010 (Part 1, models and terminology), ISA-88.00.02-2001 (Part 2, data structures and guidelines for languages), ISA-88.00.03-2003 (Part 3, general and site recipe models and representation), ISA-88.00.04-2006 (Part 4, batch production records), plus ISA-TR88.00.02-2022 (machine and unit states) and ISA-TR88.95.01-2008 (using ISA-88 and ISA-95 together). The IEC counterpart is IEC 61512; IEC lists IEC 61512-1:2026, edition 2, replacing the 1997 first edition. ISA and IEC editions are not automatically identical — cite the exact document and year in a specification.
-- **Last reviewed:** 2026-12-23
+- **Last reviewed:** 2026-12-31
 - **Confidence:** high
 - **Reviewer:** Kremer ICS Academy
 
@@ -15,7 +15,7 @@ ISA-88 (often called S88) solves one structural problem: in batch production, pr
 
 ### Physical model
 
-The physical model structures the plant as a hierarchy: enterprise, site, area, process cell, unit, equipment module, and control module. A process cell groups equipment needed to make a batch; a unit carries out major processing activities, typically holding one batch at a time; an equipment module groups control modules for a minor activity; a control module is the lowest level, such as a sensor, valve or motor. The 2010 ISA revision made the hierarchy more flexible: a process cell may contain equipment or control modules directly alongside its units (for shared equipment), and a unit may contain control modules directly. The IEC 2026 second edition of Part 1 revises the model further, including generic and recipe-aware equipment modules; check which model a project or vendor platform implements before mapping tags to it.
+The physical model structures the plant as a hierarchy: enterprise, site, area, process cell, unit, equipment module, and control module. A process cell groups equipment needed to make a batch; a unit carries out major processing activities, typically holding one batch at a time; an equipment module groups control modules for a minor activity; a control module is the lowest level, such as a sensor, valve or motor. The 2010 ISA revision made the hierarchy more flexible: a process cell may contain equipment or control modules directly alongside its units (for shared equipment), and a unit may contain control modules directly. The IEC 2026 second edition of Part 1 revises the model further, including generic and recipe-aware equipment modules and removal of the lower levels of the role-based equipment model; check which model a project or vendor platform implements before mapping tags to it.
 
 ### Procedural model
 
@@ -36,7 +36,7 @@ A recipe typically contains a header (identification, version, status, approvals
 
 ### States and commands
 
-Procedural elements and equipment move through states, driven by commands and by completion or fault conditions. The commonly implemented state set includes idle, running, complete, holding / held, restarting, stopping / stopped, aborting / aborted, and pausing / paused, with exact names and transitions defined by the standard edition, technical report or platform in use. ISA-TR88.00.02-2022 gives a machine-and-unit-states implementation example and is the basis commonly associated with PackML in discrete and packaging equipment. Every phase and unit needs defined hold, stop, abort and restart behaviour, and operators must be trained on the differences before an abnormal situation.
+Procedural elements and equipment move through states, driven by commands and by completion or fault conditions. The commonly implemented state set includes idle, running, complete, holding / held, restarting, stopping / stopped, aborting / aborted, and pausing / paused, with exact names and transitions defined by the standard edition, technical report or platform in use. ISA-TR88.00.02-2022, the machine-and-unit-states implementation example known as PackML in discrete and packaging equipment, defines its own state model; do not confuse its states with ISA-88 phase states. Every phase and unit needs defined hold, stop, abort and restart behaviour, and operators must be trained on the differences before an abnormal situation.
 
 ### Control activity model and batch records
 

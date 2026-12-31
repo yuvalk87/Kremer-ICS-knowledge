@@ -269,4 +269,5 @@ Verification conclusion:
 ## Sources
 
 - Repository method entry: [`control-system-investment-business-case.md`](../control-systems/control-system-investment-business-case.md).
+- NIST Handbook 135 (2025 edition), *Life Cycle Costing Manual*: NPV, life-cycle cost and payback method basis. https://doi.org/10.6028/NIST.HB.135e2025
 - Site finance policy, vendor lifecycle notices and project evidence must be cited in the completed case; no generic cost or benefit figure is supplied by this template.

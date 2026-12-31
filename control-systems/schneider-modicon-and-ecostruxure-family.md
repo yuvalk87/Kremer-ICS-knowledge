@@ -15,7 +15,7 @@ Schneider Electric's Modicon family is a PAC architecture built around native Et
 
 ### M580 and M340
 
-The Modicon M580 ePAC is Schneider's Ethernet-centric controller for large, networked and redundant applications, including hot-standby redundancy and M580 Safety variants for safety applications. The Modicon M340 is the mid-range PAC for compact process and infrastructure control. Both use X80 form-factor modules, and X80 I/O can serve locally in the controller rack or remotely in Ethernet I/O drops, which is what makes staged migration practical: the I/O layer can often remain while the CPU and communications change.
+The Modicon M580 ePAC is Schneider's Ethernet-centric controller for large, networked and redundant applications, including hot-standby redundancy and M580 Safety variants for safety applications. The Modicon M340 is the mid-range PAC for compact process and infrastructure control. Both use X80 form-factor modules locally in the controller rack. X80 remote racks (Ethernet I/O drops) are an M580 or Quantum Ethernet I/O architecture, not an M340 one; do not assume an M340 supports the same Ethernet remote drop. That distinction is what makes staged migration practical on M580: the I/O layer can often remain while the CPU and communications change.
 
 ### Engineering: Control Expert and Process Expert
 
@@ -27,11 +27,11 @@ Native Ethernet is the architectural centre: controller backbones, Ethernet I/O 
 
 ### Lifecycle discipline
 
-Schneider publishes lifecycle status per product reference, including end-of-commercialization and end-of-service dates on official product pages. Status therefore differs between references inside one family: a CPU, a communication module and an I/O card each carry their own dates. Family-level statements about M340 or Quantum being simply discontinued are not reliable; the audit unit is the exact reference installed, checked on the manufacturer's product page.
+Schneider publishes lifecycle status per product reference on official product pages, including end-of-commercialization and end-of-service dates where stated for that reference; verify each reference rather than assuming dates are published for all of them. Status therefore differs between references inside one family: a CPU, a communication module and an I/O card each carry their own dates. Family-level statements about M340 or Quantum being simply discontinued are not reliable; the audit unit is the exact reference installed, checked on the manufacturer's product page.
 
 ## Strengths
 
-- Shared X80 I/O platform across M340 and M580 enables controller-first migration with I/O retention.
+- Shared X80 I/O platform across M340 and M580 enables controller-first migration with I/O retention, subject to the remote-drop architecture limits above.
 - One engineering tool spans current and legacy ranges, with built-in conversion paths.
 - Native Ethernet architecture with strong Modbus heritage for device integration.
 - Process Expert provides DCS-style object engineering without a separate DCS platform.
@@ -69,10 +69,11 @@ Schneider publishes lifecycle status per product reference, including end-of-com
 
 - Specific end-of-commercialization and service dates for individual M340, Quantum, Premium and Momentum references were not verified here and are deliberately not stated.
 - Redundancy, safety and capacity figures depend on exact CPU references; verify against current datasheets.
+- Audit note (2026-12-31): Modbus TCP / EtherNet/IP device integration and fieldbus-module scope are summarized without a direct primary source cited in this entry; verify per reference.
 
 ## Sources
 
 - Schneider Electric, EcoStruxure Control Expert product range: common software for M340, M580, Premium, Momentum and Quantum, conversion tools. https://www.se.com/us/en/product-range/548-ecostruxure-control-expert-unity-pro/
 - Schneider Electric, PAC programmable automation controllers: M580, M340 and X80 module positioning. https://www.se.com/us/en/product-subcategory/3950-pacs/
 - Schneider Electric, Modicon X80 I/Os product range: common modules for M580 and M340, Ethernet I/O architecture. https://www.se.com/us/en/product-range/61938-modicon-x80-i-os/
-- Schneider Electric, FAQ on migrating M340 or Premium project data to M580 in Control Expert. https://www.se.com/us/en/faqs/FAQ000275623/
+- Schneider Electric, EcoStruxure Process Expert for AVEVA System Platform: object-oriented process engineering and libraries. https://www.se.com/be/en/product-range/55570689-ecostruxure-process-expert-for-aveva-system-platform/

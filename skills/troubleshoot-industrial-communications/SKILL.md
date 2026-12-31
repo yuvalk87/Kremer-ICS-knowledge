@@ -9,7 +9,7 @@ description: Diagnose industrial communication faults layer by layer - physical 
 - **Scope:** Diagnose industrial communication faults layer by layer - physical medium, parameters, protocol, application - and produce a ranked-cause report with safe next tests.
 - **Last reviewed:** 2026-12-23
 - **Reviewer:** Kremer ICS Academy
-- **Confidence:** high
+- **Confidence:** high as professional guidance and method; site facts, product capabilities and standard editions must be verified against primary sources at use time
 
 ## Purpose
 
@@ -38,7 +38,7 @@ Anonymize first: generic device names, no site name, no real addresses or asset 
 ## Workflow
 
 1. **Classify the symptom.** One device, one segment, everything behind one switch or gateway, or everything. The shape of the outage points at the layer: a single device suggests its cable, address or configuration; a whole segment suggests termination, power, a repeater or a switch; intermittent faults correlated with machine starts suggest noise, grounding or marginal signal levels.
-2. **Physical layer first.** Cable type and route, connector assembly, damaged or waterlogged sections, shield bonding, separation from power cables. On RS-485: exactly two terminators at the physical ends, powered if active, stubs within profile limits, polarity verified per vendor manual, biasing at one point only, loading within budget. On Ethernet copper: channel within 100 m, correct pairs, link speed and duplex as expected. On fibre: type, wavelength and connector match, optical budget, dirty or damaged end faces. On RS-232: straight versus null-modem wiring, flow-control agreement, length and ground-potential differences.
+2. **Physical layer first.** Cable type and route, connector assembly, damaged or waterlogged sections, shield bonding, separation from power cables. On RS-485: terminators at the two physical ends of the segment (exactly two in the usual topology), powered if active, stubs within profile limits, polarity verified per vendor manual, biasing at one point only unless fail-safe receivers make external bias unnecessary, loading within budget. On conventional four-pair Ethernet copper: channel within 100 m (single-pair and other profiles have their own limits — check the profile, do not apply 100 m universally), correct pairs, link speed and duplex as expected. On fibre: type, wavelength and connector match, optical budget, dirty or damaged end faces. On RS-232: straight versus null-modem wiring, flow-control agreement, length and ground-potential differences.
 3. **Parameters second.** Read back and compare every participant: address or name uniqueness, baud rate, parity, stop bits, data format, IP address, subnet mask, gateway, device profile and description-file version. A replaced spare with factory defaults is a parameter fault until proven otherwise.
 4. **Protocol layer third.** Master/client configuration, polling list and timeouts, register or data-map correctness including scaling and word order, cyclic versus acyclic load, multicast behaviour and switch configuration (IGMP, VLANs, redundancy state), gateway mapping and its failure behaviour. Check whether engineering traffic or a misbehaving client can starve control traffic.
 5. **Application layer last.** Data quality flags, stale-value handling, HMI and historian interpretation, alarm rationalisation on communication diagnostics. Confirm the process symptom is really communication, not a frozen sensor or a stopped device reporting honestly.
@@ -70,7 +70,7 @@ Confidence: high / medium / low, and why
 - RS-485 terminators missing, duplicated, mid-segment, or unpowered when the end device is switched off.
 - Reversed A/B polarity between vendors whose labels mean opposite things.
 - Star wiring or long stubs on a shared serial pair, working at low rate and failing after a rate increase.
-- Ethernet copper channel over 100 m, or a damaged pair that links at low speed and drops under load.
+- Conventional four-pair Ethernet copper channel over 100 m, or a damaged pair that links at low speed and drops under load.
 - Duplicate IP address or device name after fitting a spare with factory defaults.
 - Unmanaged switch with no counters, hiding which port is generating errors.
 - Gateway holding last values silently, so operators trust stale data.

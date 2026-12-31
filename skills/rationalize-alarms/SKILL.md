@@ -9,7 +9,7 @@ description: Rationalize an alarm list or alarm database extract using ISA 18.2 
 - **Scope:** Rationalize an alarm list or alarm database extract using ISA 18.2 lifecycle principles, producing a reviewed alarm table with justified priorities, setpoints, deadbands and operator actions. Use for alarm floods, nuisance alarms, or preparing an alarm database cleanup.
 - **Last reviewed:** 2026-12-23
 - **Reviewer:** Kremer ICS Academy
-- **Confidence:** high
+- **Confidence:** high as professional guidance and method; site facts, product capabilities and standard editions must be verified against primary sources at use time
 
 ## Purpose
 
@@ -103,3 +103,4 @@ Expected output summary: 6 alarms recommended for reclassification or removal wi
 - [`alarm-philosophy-and-rationalization.md`](../../templates/alarm-philosophy-and-rationalization.md): fill-in philosophy, priority matrix and rationalization record
 - [`isa-101-hmi-design.md`](../../hmi-scada/isa-101-hmi-design.md): presenting alarms so abnormal states stand out
 - [`management-of-change-and-bypasses.md`](../../control-systems/management-of-change-and-bypasses.md): approving alarm changes and controlling bypasses
+- International Society of Automation (ISA), ANSI/ISA-18.2-2016, *Management of Alarm Systems for the Process Industries*; benchmark figures above are commonly cited ISA-18.2/EEMUA 191 guidance, to be adopted through the site alarm philosophy, not quoted as clause requirements. Confirm the edition the project requires (ISA has initiated adoption of IEC 62682:2025). https://www.isa.org/web/acom/article/revised-isa-alarm-management-standard-approved-by

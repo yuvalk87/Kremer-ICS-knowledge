@@ -9,7 +9,7 @@ description: Structure the defensive response to a suspected OT cyber incident o
 - **Scope:** Structure the defensive response to a suspected OT cyber incident or unexplained control-system behavior - timeline, evidence preservation, containment options, recovery and lessons learned.
 - **Last reviewed:** 2026-12-23
 - **Reviewer:** Kremer ICS Academy
-- **Confidence:** high
+- **Confidence:** high as professional guidance and method; site facts, product capabilities and standard editions must be verified against primary sources at use time
 
 ## Purpose
 
@@ -38,7 +38,7 @@ Never request credentials, real addresses, or raw logs containing site identifie
 
 1. **Stabilize and scope.** Confirm the process is in a safe state and safety systems are unaffected. Define the affected scope: which systems show symptoms, which are known clean, which are unknown. Unknown is a category, not a failure.
 2. **Build the timeline.** Every event with timestamp and source: first anomaly, operator actions, system messages, remote sessions, changes. Mark gaps explicitly. Synchronize clocks mentally: note which systems may disagree on time.
-3. **Separate facts, reports and assumptions.** Label each timeline entry. "The HMI froze" is a fact; "we were hacked" is an assumption until evidence supports it. Most OT anomalies are still equipment, software or human causes; keep those hypotheses alive alongside cyber ones.
+3. **Separate facts, reports and assumptions.** Label each timeline entry. "The HMI froze" is a fact; "we were hacked" is an assumption until evidence supports it. Equipment, software and human causes explain many OT anomalies; keep those hypotheses alive alongside cyber ones until evidence separates them.
 4. **Preserve evidence before fixing.** Before restarts or rebuilds, capture what is cheap to capture: photographs of screens, exported logs, historian extracts, controller program uploads compared against known-good backups. Note what was already lost to earlier restarts without blame.
 5. **Frame containment options.** For each option (isolate a zone, disable remote access, disconnect a workstation, keep running with monitoring) state: what it protects, what production or safety function it affects, and who must approve. Containment that blinds operators or defeats protection needs the responsible engineer's explicit decision.
 6. **Plan recovery from known-good.** Restore from verified backups, change credentials that may have been exposed, verify controller logic against known-good copies before restart, and define heightened monitoring for the first days back. See [`backup-restore-recovery.md`](../../ot-cybersecurity/backup-restore-recovery.md).
@@ -106,3 +106,4 @@ Expected output summary: scope limited to one HMI station, controllers and safet
 - [`stuxnet-defensive-lessons.md`](../../case-studies/stuxnet-defensive-lessons.md): removable media, engineering-station trust, deceived displays and logic verification
 - [`ot-security-program-priorities.md`](../../ot-cybersecurity/ot-security-program-priorities.md): response readiness, defensible architecture and monitoring coverage
 - [`operator-stations-servers-and-time-synchronization.md`](../../hmi-scada/operator-stations-servers-and-time-synchronization.md): clock discipline deciding whether event order across devices can be trusted
+- NIST SP 800-61 Rev. 3, "Incident Response Recommendations and Considerations for Cybersecurity Risk Management" (2025): preparation, detection, response, recovery and continuous improvement framing. https://csrc.nist.gov/pubs/sp/800/61/r3/final

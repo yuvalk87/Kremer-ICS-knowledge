@@ -76,7 +76,7 @@ What a human engineer must verify before any selection
 - Ranking families in the abstract, as if one family were best for every plant.
 - Comparing a DCS, a PLC and a SCADA package as if they were the same layer.
 - Accepting lifecycle, redundancy or security claims from brochures or memory instead of the manufacturer's current official source.
-- Ignoring migration gravity: conversion, retesting, retraining and shutdown windows usually cost more than hardware.
+- Ignoring migration gravity: conversion, retesting, retraining and shutdown windows can cost more than the hardware; estimate them explicitly instead of assuming either way.
 - Assuming local support exists because the vendor has an office in the country.
 - Letting a weighted scorecard bury a single disqualifying weakness.
 - Treating integrated safety displays as merged safety and control lifecycles.

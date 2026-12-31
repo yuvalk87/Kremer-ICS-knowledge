@@ -15,8 +15,8 @@ The Logix family is one control architecture sold at several sizes. ControlLogix
 
 ### Controller lines
 
-- **ControlLogix** is the modular chassis platform. Current generations include the 5580 line, and older 5570 and earlier generations are still widely installed. Newer controller introductions continue the line; verify the exact generation, its safety scope and its firmware support before designing. Redundant controller configurations are a ControlLogix feature, including network topologies such as device-level ring and parallel redundancy protocol for high-availability applications, depending on controller, communication module and firmware version.
-- **CompactLogix** is the compact platform. The 5380 line uses Studio 5000 as its common development environment, manages integrated motion over EtherNet/IP, and is scalable to SIL 3 / PLe safety certification in its safety variants. The 5370 generation remains installed in large numbers and uses the same programming software and network protocol as other Logix controllers.
+- **ControlLogix** is the modular chassis platform. The 5580 line and older 5570 and earlier generations are widely installed, and newer controller introductions continue the line; verify the exact generation, its safety scope and its firmware support before designing. Redundant controller configurations are a ControlLogix feature, including network topologies such as device-level ring and parallel redundancy protocol for high-availability applications, depending on controller, communication module and firmware version.
+- **CompactLogix** is the compact platform. The 5380 line uses Studio 5000 as its common development environment, manages integrated motion over EtherNet/IP, and is scalable to SIL 3 / PL e safety certification in its safety variants, depending on architecture (for example 1oo1 versus 1oo2); verify the exact safety scope in the safety manual. The 5370 generation remains installed in large numbers and uses EtherNet/IP and the Logix programming model, but software support is version-dependent: Logix Designer versions 39 and later do not support CompactLogix 5370, Compact GuardLogix 5370, ControlLogix 5570 or GuardLogix 5570 controllers, so the engineering-software version must be checked before assuming an older controller can still be programmed.
 - **GuardLogix and Compact GuardLogix** are the safety controller variants, engineered in the same environment, with safety I/O families such as FLEX 5000 safety modules.
 - **PlantPAx** is not a controller but a defined process system: Logix process controllers, a process object library with faceplates, operator and historian software, and system releases that specify tested combinations. Buying PlantPAx means accepting that release discipline; assembling the same parts outside a system release means owning the integration testing yourself.
 
@@ -36,7 +36,7 @@ Rockwell publishes lifecycle status per catalog number in four states: Active, A
 
 - One engineering model and tag-based programming across controller sizes, easing code reuse and staff training.
 - Strong discrete, motion and machine-safety heritage, with process capability through PlantPAx system releases.
-- EtherNet/IP device ecosystem is broad, especially in North American installed bases.
+- EtherNet/IP device ecosystem breadth and local skills must be verified for the specific region and generation.
 - Published per-catalog lifecycle states make obsolescence planning explicit.
 
 ## Weaknesses and limits
@@ -72,10 +72,13 @@ Rockwell publishes lifecycle status per catalog number in four states: Active, A
 
 - Specific lifecycle dates for individual controller generations were not verified here against the manufacturer's lifecycle search and are deliberately not stated.
 - Motion axis counts, I/O capacities and redundancy behaviour depend on exact controller and firmware; verify against current datasheets.
+- Audit note (2026-12-31): legacy-network (ControlNet, DeviceNet, DH+), SLC 500 / PLC-5 migration and CIP Security availability statements are summarized without a direct primary source cited in this entry; verify per catalog number and firmware.
 
 ## Sources
 
 - Rockwell Automation, FLEX 5000 I/O modules: EtherNet/IP connectivity, controller compatibility and redundancy topologies. https://www.rockwellautomation.com/en-us/products/hardware/i-o/5094-flex-5000-i-o.html
 - Rockwell Automation, CompactLogix 5380 controllers and Compact 5000 I/O system overview. https://www.rockwellautomation.com/en-us/products/hardware/programmable-controllers/compactlogix-5380-controllers.html
 - Rockwell Automation, safety programmable controllers: ControlLogix, GuardLogix and CompactLogix lines. https://www.rockwellautomation.com/en-us/products/hardware/safety-products/safety-controllers.html
-- Rockwell Automation, PlantPAx distributed control system selection guide, publication PROCES-SG003. https://literature.rockwellautomation.com/idc/groups/literature/documents/sg/proces-sg003_-en-p.pdf
+- Rockwell Automation, PlantPAx Distributed Control System Selection Guide, publication PROCES-SG001 (PROCES-SG003 is the Endress+Hauser integration document, not the selection guide). https://literature.rockwellautomation.com/idc/groups/literature/documents/sg/proces-sg001_-en-p.pdf
+- Rockwell Automation, legacy product support and lifecycle states: Active, Active Mature, End of Life, Discontinued. https://www.rockwellautomation.com/en-se/capabilities/industrial-maintenance-support/modernization/legacy-product-support.html
+- Rockwell Automation, ControlLogix / GuardLogix controller specifications, including Logix Designer version support limits for 5370/5570 generations. https://literature.rockwellautomation.com/idc/groups/literature/documents/pm/1756-pm015_-en-p.pdf

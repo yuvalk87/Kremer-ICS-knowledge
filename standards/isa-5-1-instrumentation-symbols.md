@@ -3,13 +3,13 @@
 - **Area:** standards
 - **Scope:** Identification and graphic symbols for instrumentation and control functions on P&IDs, loop diagrams, functional diagrams and related engineering documents in process industries. This entry teaches how to read and specify tags and symbols; it does not replace the purchased standard or the project legend sheet.
 - **Standard or source edition:** ANSI/ISA-5.1-2024, *Instrumentation and Control — Symbols and Identification*, which supersedes the 2022 edition and retitles the standard from *Instrumentation Symbols and Identification*. Companion guidance moved to ISA-TR5.1.02-2024 (identification system guidelines) and ISA-TR5.1.03-2024 (graphic symbol guidelines). Many operating plants still cite the 2009 edition on their legends; always cite the edition a project actually uses.
-- **Last reviewed:** 2026-12-23
+- **Last reviewed:** 2026-12-31
 - **Confidence:** high
 - **Reviewer:** Kremer ICS Academy
 
 ## Summary
 
-ISA-5.1 is the grammar of the P&ID. It answers three questions for every bubble on a drawing: what variable is involved, what function is performed, and where the function lives — field, panel / control room, shared display/control system such as a DCS or SCADA, computer function, or PLC. A tag such as `FIC-101` is therefore not an arbitrary asset name: the first letter names the measured or initiating variable, the succeeding letters name the functions, and the number ties every element of one loop together. When tags, symbols and signal lines follow one cited edition and one project legend, a reader can move from P&ID to loop diagram, instrument index, datasheet, DCS database and field nameplate without translation. When they do not, every handover becomes guesswork.
+ISA-5.1 is the grammar of the P&ID. It answers three questions for every bubble on a drawing: what variable is involved, what function is performed, and where the function lives — field, panel / control room, shared display/control system such as a DCS or SCADA, computer function, or PLC / alternate system. A tag such as `FIC-101` is therefore not an arbitrary asset name: the first letter names the measured or initiating variable, the succeeding letters name the functions, and the number ties every element of one loop together. When tags, symbols and signal lines follow one cited edition and one project legend, a reader can move from P&ID to loop diagram, instrument index, datasheet, DCS database and field nameplate without translation. When they do not, every handover becomes guesswork.
 
 ## Key concepts
 
@@ -27,7 +27,7 @@ A functional identification is built as:
 
 ### Symbols: shape is function class, line is location/access
 
-In the long-established ISA-5.1 symbol set, the bubble shape tells the class of function and a horizontal line (or its absence) tells location and operator accessibility. A plain circle is a discrete instrument; a circle inscribed in a square is shared display / shared control (DCS/SCADA function); a diamond is a computer / software function; a square-based symbol with a PLC convention denotes programmable logic control. No line generally means field-mounted; a solid line means main control-room / panel location normally accessible to the operator; a dashed line means behind the panel or otherwise not normally accessible. Exact symbol forms, including newer symbols added in 2024 and the loop-diagram symbol table, must be taken from the cited edition — do not redraw them from memory into a project legend.
+In the long-established ISA-5.1 symbol set, the bubble shape tells the class of function and a horizontal line (or its absence) tells location and operator accessibility. A plain circle is a discrete instrument; a circle inscribed in a square is shared display / shared control (DCS/SCADA, in newer editions described as the basic process control system); a hexagon is a computer / software function; and a diamond inscribed in a square denotes a programmable logic controller function in the classic symbol set and, in editions from 2009 onward, a safety instrumented system or alternate control system — the project legend must state which meaning applies. No line generally means field-mounted; a solid line means a primary location normally accessible to the operator; a double line means an auxiliary location normally accessible; and a dashed line means not normally accessible, for example behind a panel. Exact symbol forms, including newer symbols added in 2024 and the loop-diagram symbol table, must be taken from the cited edition — do not redraw them from memory into a project legend.
 
 ### Signal lines
 

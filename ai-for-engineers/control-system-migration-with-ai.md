@@ -2,7 +2,7 @@
 
 - **Area:** AI / control systems
 - **Scope:** Migrating control logic between vendors or generations of PLC, DCS or SCADA platforms, with AI used for inventory, logic mapping, code translation drafts and test generation. It covers like-for-like migration and migration with deliberate improvements; it does not cover safety-system migration, which must follow the IEC 61511 lifecycle, or process redesign.
-- **Standard or source edition:** IEC 61131-3:2025 (programming languages) and IEC 61131-10:2019 (PLC open XML exchange format); IEC 62381:2024 (FAT, FIT, SAT and SIT for process-industry automation systems); IEC 61511-1:2016+A1:2017 where safety functions are affected; ANSI/ISA-5.1-2024 for identification. Vendor manuals for the specific source and target platforms remain the authority for block behaviour.
+- **Standard or source edition:** IEC 61131-3:2025 (programming languages) and IEC 61131-10:2019 (PLC open XML exchange format); IEC 62381:2024 (FAT, optional FIT, SAT and SIT for process-industry automation systems); IEC 61511-1:2016+A1:2017 where safety functions are affected; ANSI/ISA-5.1-2024 for identification. Vendor manuals for the specific source and target platforms remain the authority for block behaviour.
 - **Last reviewed:** 2026-12-23
 - **Confidence:** medium — the standards references are authoritative, but migration method is professional practice that must be adapted to the platforms, contract and shutdown window of each project.
 - **Reviewer:** Kremer ICS Academy

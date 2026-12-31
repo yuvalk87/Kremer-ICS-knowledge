@@ -2,7 +2,7 @@
 
 - **Area:** OT cybersecurity
 - **Scope:** How to organize continuous OT monitoring and response: the three operating models (separate on-premises OT SOC, hybrid IT-OT SOC, converged managed SOC), the building blocks each model needs, the implementation challenges that actually stall programs, and where AI and automation help without endangering the process. Defensive only.
-- **Standard or source edition:** Honeywell, "Operational Technology: Security Operations Centre" (2026), a report focused on India's power, manufacturing, oil and gas, transport and utilities sectors, drawing on Honeywell GARD data and cited industry surveys. Guidance here is paraphrased and synthesized; figures should be cited to Honeywell or its cited sources, not to this entry.
+- **Standard or source edition:** Honeywell and the Data Security Council of India (DSCI), "Operational Technology: Security Operations Centre" (2025), a report focused on India's power, manufacturing, oil and gas, transport and utilities sectors, drawing on Honeywell data and cited industry surveys. Guidance here is paraphrased and synthesized; figures should be cited to DSCI-Honeywell or its cited sources, not to this entry.
 - **Last reviewed:** 2026-12-31
 - **Confidence:** medium
 - **Reviewer:** Kremer ICS Academy
@@ -63,7 +63,7 @@ The report's challenge list reads like a field diary:
 
 ### AI and automation: augmentation with guardrails
 
-AI helps where OT SOCs are weakest: analyst scarcity and alert volume. The report points to simulation-based training that accelerates OT upskilling, anomaly detection that distinguishes process fluctuation from genuine attack, alert prioritization by operational criticality so an anomaly on a safety PLC outranks noise, and correlation that merges IDS alerts with engineering logs and maintenance events to separate benign work from malicious action. A cited 2025 survey found 59 percent of respondents reporting SOC efficiency moderately or significantly boosted by AI.
+AI helps where OT SOCs are weakest: analyst scarcity and alert volume. The report points to simulation-based training that accelerates OT upskilling, anomaly detection that distinguishes process fluctuation from genuine attack, alert prioritization by operational criticality so an anomaly on a safety PLC outranks noise, and correlation that merges IDS alerts with engineering logs and maintenance events to separate benign work from malicious action. A 2025 Splunk survey cited in the report found 59 percent of respondents reporting SOC efficiency moderately or significantly boosted by AI; that figure is Splunk survey data, not a Honeywell measurement.
 
 The guardrail is the same as elsewhere in OT: AI may read, correlate and recommend; people approve actions that affect the process. Automated containment belongs only where operations has pre-approved the action, its bounds and its rollback.
 
@@ -113,16 +113,15 @@ Field experience, not a standard requirement: the model matters less than the in
 
 ## Limits and open questions
 
-- This entry synthesizes one vendor report focused on India, including its regulatory framework (CEA Directions 2021, NCIIPC, CERT-In). The operating models and challenges generalize; the compliance mapping does not transfer directly to other jurisdictions.
-- Honeywell sells OT security products and services, including SOC offerings. Weigh model recommendations against your own staffing, regulatory and site constraints.
-- Several figures are cited from third-party surveys and Honeywell data with limited methodology detail in the report. Verify before using them in a business case.
+- This entry synthesizes one vendor-linked report (DSCI-Honeywell, 2025) focused on India, including its regulatory framework (CEA Directions 2021, NCIIPC, CERT-In). The operating models and challenges generalize; the compliance mapping does not transfer directly to other jurisdictions.
+- Honeywell sells OT security products and services, including SOC offerings, and DSCI is an industry body; treat model recommendations as vendor-linked guidance, not neutral standard text. Weigh model recommendations against your own staffing, regulatory and site constraints.
+- Several figures are cited from third-party surveys (for example the 59 percent AI-efficiency figure, from a Splunk survey) and Honeywell data with limited methodology detail in the report. Verify before using them in a business case.
 - The report's three-tier vision of sectoral SOCs, regional nodes and a national fusion centre is a policy proposal for India, not an established structure elsewhere.
 
 ## Sources
 
-- Honeywell, "Operational Technology: Security Operations Centre", 2026. Vendor guide with an India-focused regulatory context; operating-model options are treated as options to evaluate, not as a recommendation. https://www.honeywell.com/us/en/insights/white-papers/comprehensive-ot-soc-guide
+- Honeywell and Data Security Council of India (DSCI), "Operational Technology: Security Operations Centre", 2025. Vendor-linked report with an India-focused regulatory context; operating-model options are treated as options to evaluate, not as a recommendation. https://www.dsci.in/files/content/knowledge-centre/2025/Honeywell-Report.pdf
 - National Institute of Standards and Technology (NIST), *Guide to Operational Technology (OT) Security*, SP 800-82 Rev. 3, 2023. Independent guidance on OT monitoring, incident response and safeguards under performance, reliability and safety constraints. https://csrc.nist.gov/pubs/sp/800/82/r3/final
 - National Cyber Security Centre (NCSC), "Secure connectivity principles for operational technology", Principle 6: Limit the impact of compromise. Independent guidance on segmentation, boundary controls and limiting compromise impact. https://www.ncsc.gov.uk/collection/operational-technology/secure-connectivity/principle-6
-- ISA/IEC 62443 series, security for industrial automation and control systems.
-- NIST SP 800-82 Rev. 3, "Guide to Operational Technology (OT) Security", 2023.
-- SANS Institute, "The Five ICS Cybersecurity Critical Controls", 2022.
+- ISA/IEC 62443 series, security for industrial automation and control systems. Cited without a URL here; verify current parts and editions with ISA.
+- SANS Institute, "The Five ICS Cybersecurity Critical Controls", 2022. Cited without a URL here; verify the current edition before citing clause-level detail.

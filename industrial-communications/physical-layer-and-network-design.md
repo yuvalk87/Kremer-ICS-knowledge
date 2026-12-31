@@ -3,7 +3,7 @@
 - **Area:** communications
 - **Scope:** Practical design and fault-finding principles for the physical and link layers under industrial protocols: RS-232, RS-485, Ethernet copper and fibre, addressing, managed switches, and migration from serial links to Ethernet. Protocol selection itself is covered in [`protocol-comparison.md`](protocol-comparison.md).
 - **Standard or source edition:** Organisation publications as cited. Cable, connector and device limits vary by profile and product; design from the current specification and the device manual, not from headline numbers.
-- **Last reviewed:** 2026-12-23
+- **Last reviewed:** 2026-12-31
 - **Confidence:** high for principles and failure modes; medium for numeric limits, which are implementation-dependent.
 - **Reviewer:** Kremer ICS Academy
 
@@ -23,7 +23,7 @@ Every standard leaves a few choices open: addresses or device names, data rate, 
 
 ### RS-232: point to point, short, still everywhere
 
-RS-232 (TIA-232) is a single-ended, full-duplex, point-to-point interface between two devices. Its practical reach is short, on the order of 15 m with ordinary cable, and it supports exactly two stations. Wiring depends on device type: data terminal equipment to data communication equipment uses a straight cable, while terminal-to-terminal links need transmit and receive crossed (null-modem), with hardware flow-control lines (RTS/CTS) or software flow control (XON/XOFF) agreed on both ends. Baud rate, data bits, parity, stop bits and flow control must be identical on both sides. Because it is single-ended, referenced to a common ground, it is sensitive to ground-potential differences and noise; that, not speed, is usually why it fails in plants. Its remaining roles are configuration ports, packaged equipment and legacy instruments, often reached through serial-to-Ethernet gateways that must themselves be engineered and secured.
+RS-232 (TIA-232) is a single-ended, full-duplex, point-to-point interface between two devices. Its practical reach is short, commonly on the order of 15 m with ordinary cable and subject to cable capacitance and data rate, and it supports exactly two stations. Wiring depends on device type: data terminal equipment to data communication equipment uses a straight cable, while terminal-to-terminal links need transmit and receive crossed (null-modem), with hardware flow-control lines (RTS/CTS) or software flow control (XON/XOFF) agreed on both ends. Baud rate, data bits, parity, stop bits and flow control must be identical on both sides. Because it is single-ended, referenced to a common ground, it is sensitive to ground-potential differences and noise; that, not speed, is usually why it fails in plants. Its remaining roles are configuration ports, packaged equipment and legacy instruments, often reached through serial-to-Ethernet gateways that must themselves be engineered and secured.
 
 ### RS-485: differential multidrop bus
 
@@ -39,7 +39,7 @@ RS-485 (TIA-485) is a balanced differential interface: the signal is the voltage
 
 ### Ethernet: switched, full duplex, managed
 
-Modern industrial Ethernet is switched and full duplex: each device has a point-to-point link to a switch port, collisions belong to the hub era, and the switch is part of the control system design. Twisted-pair copper links are limited to a 100 m channel; beyond that, or between buildings and cabinets with differing earth potentials, fibre is the correct medium, with connector type, single-mode versus multimode, wavelength and optical budget matched at both ends. Fibre also breaks ground loops and is immune to electromagnetic interference, which often matters more than distance.
+Modern industrial Ethernet is switched and full duplex: each device has a point-to-point link to a switch port, collisions belong to the hub era, and the switch is part of the control system design. Common twisted-pair copper Ethernet links are limited to a 100 m channel (the applicable limit depends on the Ethernet type and cabling category); beyond that, or between buildings and cabinets with differing earth potentials, fibre is the correct medium, with connector type, single-mode versus multimode, wavelength and optical budget matched at both ends. Fibre also breaks ground loops and is immune to electromagnetic interference, which often matters more than distance.
 
 Managed industrial switches provide the features control networks need: port diagnostics and error counters, link speed and duplex control, VLAN segmentation, multicast management (for example IGMP snooping where the protocol uses multicast), redundancy protocols such as RSTP or ring protocols, port mirroring for diagnosis, SNMP or equivalent health monitoring, redundant power and no moving parts. An unmanaged office switch in a control network removes diagnostics exactly where they are needed and adds an undocumented failure point.
 
@@ -87,7 +87,7 @@ Migration is rarely a cable swap. A sound sequence is: inventory every serial li
 ## Limits and open questions
 
 - This entry does not give per-profile numeric tables for length, loading or stub limits; those belong to the current profile specification and device manuals.
-- Wireless industrial communication, single-pair Ethernet and Ethernet-APL are covered only in passing in [`protocol-comparison.md`](protocol-comparison.md); they deserve dedicated entries.
+- WirelessHART, HART-IP and Ethernet-APL are covered in [`hart-wirelesshart-and-hart-ip.md`](hart-wirelesshart-and-hart-ip.md) and [`ethernet-apl-and-foundation-fieldbus.md`](ethernet-apl-and-foundation-fieldbus.md); other wireless and single-pair Ethernet variants are not covered in depth here.
 - Time synchronisation design (NTP, PTP and protocol-specific methods) is planned coverage, not covered here.
 
 ## Sources

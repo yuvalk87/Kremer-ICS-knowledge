@@ -4,7 +4,7 @@
 - **Scope:** Operator station and server architectures, thin clients, virtualization in OT, backup and recovery of supervisory computers, and NTP versus PTP time synchronization for events, historians and sequence-of-events records.
 - **Standard or source edition:** IEEE 1588 precision time protocol; NTP per IETF RFC 5905. Supervisory architecture guidance follows common OT practice and the sources cited below.
 - **Last reviewed:** 2026-12-31
-- **Confidence:** high
+- **Confidence:** high for NTP/PTP accuracy classes; medium for station and server architecture practice, which is professional guidance rather than a standard requirement
 - **Reviewer:** Kremer ICS Academy
 
 ## Summary
@@ -41,7 +41,7 @@ PTP, IEEE 1588, is a different mechanism: hardware timestamping at the network i
 
 ### Clock drift, jumps and the historian
 
-Unsynchronized device clocks drift by seconds to minutes per month, and the damage is subtle: cause appears after effect in the event list, batch phases misalign between units, and historian data from two systems cannot be merged. Worse than drift is the jump, when a device finally synchronizes and its clock steps, creating duplicated or missing intervals in trends and records. Configure synchronization to slew rather than step where the platform allows, alarm on loss of synchronization and on excessive offset, and monitor offset as a health value, not as a one-time commissioning check. Timestamp at the source where the device supports it, and record timestamp quality with the value, so later analysis knows which times were trustworthy.
+Unsynchronized device clocks can drift by seconds or more per month depending on oscillator quality, and the damage is subtle: cause appears after effect in the event list, batch phases misalign between units, and historian data from two systems cannot be merged. Worse than drift is the jump, when a device finally synchronizes and its clock steps, creating duplicated or missing intervals in trends and records. Configure synchronization to slew rather than step where the platform allows, alarm on loss of synchronization and on excessive offset, and monitor offset as a health value, not as a one-time commissioning check. Timestamp at the source where the device supports it, and record timestamp quality with the value, so later analysis knows which times were trustworthy.
 
 ## Practical guidance
 

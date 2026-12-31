@@ -2,8 +2,8 @@
 
 - **Area:** standards
 - **Scope:** Integration between enterprise/business systems and manufacturing operations and control systems — the information, activities and transactions that cross that boundary, and activity models inside manufacturing operations management. This entry supports architecture and interface specification; it is not a network design, a cybersecurity standard, or a substitute for the purchased standard text.
-- **Standard or source edition:** ANSI/ISA-95 series (IEC 62264 internationally). ISA lists Part 1 as ANSI/ISA-95.00.01-2025 (IEC 62264-1 Mod), replacing the 2010 edition; Part 2 ANSI/ISA-95.00.02-2018; Part 3 ANSI/ISA-95.00.03-2013; Part 4 ANSI/ISA-95.00.04-2018; Part 5 ANSI/ISA-95.00.05-2018; Part 6 ANSI/ISA-95.00.06-2014; Part 7 ANSI/ISA-95.00.07-2017; Part 8 ANSI/ISA-95.00.08-2020. IEC editions move on their own cycle — for example IEC 62264-2:2026, edition 3, replaces IEC 62264-2:2013 — so cite part, publisher and year.
-- **Last reviewed:** 2026-12-23
+- **Standard or source edition:** ANSI/ISA-95 series (IEC 62264 internationally). ISA lists Part 1 as ANSI/ISA-95.00.01-2025 (IEC 62264-1 Mod), replacing the 2010 edition; Part 2 ANSI/ISA-95.00.02-2018; Part 3 ANSI/ISA-95.00.03-2013; Part 4 ANSI/ISA-95.00.04-2018; Part 5 ANSI/ISA-95.00.05-2018; Part 6 ANSI/ISA-95.00.06-2014; Part 7 ANSI/ISA-95.00.07-2017; Part 8 ANSI/ISA-95.00.08-2020. IEC editions move on their own cycle — for example IEC 62264-2:2026, edition 3, replaces IEC 62264-2:2013 and is not backward compatible with it — so cite part, publisher and year.
+- **Last reviewed:** 2026-12-31
 - **Confidence:** high
 - **Reviewer:** Kremer ICS Academy
 
@@ -17,7 +17,7 @@ ISA-95 gives a plant one shared language for the boundary everyone argues about:
 
 The level model, rooted in the Purdue reference model, classifies functions by activity and time horizon — not by network, vendor or physical location:
 
-| Level | Function | Typical time horizon | Typical systems |
+| Level | Function | Illustrative time horizon (not a standard requirement) | Typical systems |
 | --- | --- | --- | --- |
 | 0 | Physical production process | Continuous / real time | Process, machines, actuators, sensors as physical entities |
 | 1 | Sensing and manipulating the process | Milliseconds to seconds | PLC, DCS controllers, RTU, safety controllers, drives |

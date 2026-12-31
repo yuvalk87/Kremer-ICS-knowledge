@@ -3,7 +3,7 @@
 - **Area:** OT cybersecurity
 - **Scope:** Industrial control system (ICS) architecture and defensive risk analysis in process, utility and manufacturing environments. This entry explains how to use the Purdue level model as an analysis tool; it does not replace a site risk assessment, hazard analysis, vendor documentation or the responsible engineer's judgment, and it contains no site-specific network information.
 - **Standard or source edition:** NIST SP 800-82 Rev. 3 (2023) for OT architecture guidance; ISA/IEC 62443 for zones, conduits and security levels (see [`iec-62443.md`](../standards/iec-62443.md)); Israel National Cyber Directorate (INCD) ICS guidance v1.0 (2020) as a national-guidance cross-check.
-- **Last reviewed:** 2026-12-24
+- **Last reviewed:** 2026-12-31
 - **Confidence:** high
 - **Reviewer:** Kremer ICS Academy
 
@@ -31,7 +31,7 @@ For very small, simple installations a reduced "triangle" view is sometimes used
 
 ### Safety first, then availability and integrity
 
-Office IT usually orders its goals confidentiality, integrity, availability (CIA). In OT the physical process changes the order: safety of people, environment and equipment stands above all three, and availability and integrity of control normally outweigh confidentiality — the shorthand "AIC". Treat AIC as a rule of thumb, not a ranked law. A manipulated setpoint or logic download (integrity) can be worse than a stopped line (availability), and confidentiality still matters: recipes, logic programs and network drawings are reconnaissance material for an attacker. Neither IEC 62443 nor NIST SP 800-82 ranks the three; they require all of them, weighted by consequence per zone.
+Office IT usually orders its goals confidentiality, integrity, availability (CIA). In OT the physical process changes the order: safety of people, environment and equipment stands above all three, and availability and integrity of control normally outweigh confidentiality — the shorthand "AIC". Treat AIC as a rule of thumb, not a ranked law. A manipulated setpoint or logic download (integrity) can be worse than a stopped line (availability), and confidentiality still matters: recipes, logic programs and network drawings are reconnaissance material for an attacker. NIST SP 800-82 Rev. 3 states the typical OT ordering explicitly: security objectives typically prioritize integrity and availability, followed by confidentiality, with safety as an overarching priority. That is a typical ordering, not a licence to drop any of the three; weight them by consequence per zone, and note that a Rev. 4 draft was issued for comment in 2026, so check the current final edition before specification.
 
 ### Why OT defence differs from IT defence
 

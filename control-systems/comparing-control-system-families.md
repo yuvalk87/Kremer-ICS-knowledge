@@ -27,7 +27,7 @@ Evaluate the engineering environment as a twenty-year asset: database integratio
 
 ### Network architecture
 
-Identify the native control network, its redundancy model and recovery behaviour, how legacy segments are bridged, and how the network is segmented and monitored. Check deterministic performance claims against the exact topology proposed, not the technology's theoretical maximum. Verify security capability per controller generation: certificate-based secure communication, signed firmware and role-based access exist on newer generations of most families and cannot be retrofitted by configuration to older ones.
+Identify the native control network, its redundancy model and recovery behaviour, how legacy segments are bridged, and how the network is segmented and monitored. Check deterministic performance claims against the exact topology proposed, not the technology's theoretical maximum. Verify security capability per controller generation: certificate-based secure communication, signed firmware and role-based access may exist on some newer generations and generally cannot be retrofitted by configuration alone to older ones; prove it per generation, not per family.
 
 ### Safety integration
 
@@ -35,7 +35,7 @@ Separate three questions that marketing merges: machine safety, process safety i
 
 ### Lifecycle policy and spares
 
-Every major vendor publishes lifecycle states, but at different granularity: per article number, per catalog number, per reference, or per system release. The evaluation must convert all of them to the same audit unit: each installed and proposed component, its current state, its announced dates, and its named successor. Then price the obligations: spares holding during transition years, last-time buys, repair and exchange terms, operating-system refresh for stations, and engineering-tool version upgrades. A lifecycle policy is only as good as the plant's funded plan to act on it.
+Major vendors publish lifecycle states in differing forms and at different granularity; verify what each vendor actually publishes for the components proposed: per article number, per catalog number, per reference, or per system release. The evaluation must convert all of them to the same audit unit: each installed and proposed component, its current state, its announced dates, and its named successor. Then price the obligations: spares holding during transition years, last-time buys, repair and exchange terms, operating-system refresh for stations, and engineering-tool version upgrades. A lifecycle policy is only as good as the plant's funded plan to act on it.
 
 ### Local skills and support
 
@@ -43,7 +43,7 @@ Verify, do not assume, the local market: vendor service engineers, integrators, 
 
 ### Total cost drivers
 
-Compare twenty-year cost, not panel price: licences and their renewal model, engineering and conversion effort, I/O retention versus replacement, network redesign, spares during coexistence, training, upgrade staging, cybersecurity maintenance, and the cost of the next migration that this decision makes easier or harder. State assumptions explicitly and test sensitivity to shutdown-window availability, which is often the binding constraint.
+Compare life-cycle cost over a stated horizon (for example twenty years), not panel price: licences and their renewal model, engineering and conversion effort, I/O retention versus replacement, network redesign, spares during coexistence, training, upgrade staging, cybersecurity maintenance, and the cost of the next migration that this decision makes easier or harder. State assumptions explicitly and test sensitivity to shutdown-window availability, which is often the binding constraint.
 
 ## Practical guidance
 
@@ -74,4 +74,4 @@ Compare twenty-year cost, not panel price: licences and their renewal model, eng
 - [DCS, PLC and SCADA architectures compared](dcs-plc-scada-architectures-compared.md): category definitions and selection criteria.
 - [Controller redundancy and high availability](controller-redundancy-and-high-availability.md): failure behaviour and proof testing.
 - Manufacturer documentation must be re-checked at evaluation time for the exact generations proposed; the family entries cite the official manufacturer sources used for this repository.
-- Official manufacturer entry points used by the family entries include Siemens Industry Support, https://support.industry.siemens.com/cs/document/109809890/information-about-the-product-phase-out-of-s7-300-et-200m-components?lc=en-ww ; Rockwell Automation PlantPAx selection guide, https://literature.rockwellautomation.com/idc/groups/literature/documents/sg/proces-sg003_-en-p.pdf ; Yokogawa control and safety systems, https://www.yokogawa.com/solutions/products-and-services/control/control-and-safety-system/ ; ABB Freelance 2024, https://www.abb.com/global/en/areas/automation/control-systems/freelance/system/freelance-2024 ; and Beckhoff TwinCAT 3 documentation, https://infosys.beckhoff.com/content/1033/el6090/2584719371.html?id=3586332871732189461 .
+- Official manufacturer entry points used by the family entries include Siemens Industry Support, https://support.industry.siemens.com/cs/document/109809890/information-about-the-product-phase-out-of-s7-300-et-200m-components?lc=en-ww ; Rockwell Automation PlantPAx selection guide, https://literature.rockwellautomation.com/idc/groups/literature/documents/sg/proces-sg001_-en-p.pdf ; Yokogawa control and safety systems, https://www.yokogawa.com/solutions/products-and-services/control/control-and-safety-system/ ; ABB Freelance 2024, https://www.abb.com/global/en/areas/automation/control-systems/freelance/system/freelance-2024 ; and Beckhoff EL6090 / TwinCAT 3 startup documentation, https://infosys.beckhoff.com/content/1033/el6090/2584719371.html?id=3586332871732189461 .

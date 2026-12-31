@@ -9,11 +9,11 @@ description: Diagnose a misbehaving PID control loop and produce a ranked-cause 
 - **Scope:** Diagnose a misbehaving PID control loop and produce a ranked-cause health report with safe next tests.
 - **Last reviewed:** 2026-12-23
 - **Reviewer:** Kremer ICS Academy
-- **Confidence:** high
+- **Confidence:** high as professional guidance and method; site facts, product capabilities and standard editions must be verified against primary sources at use time
 
 ## Purpose
 
-Find out *why* a loop performs badly before anyone touches tuning constants. Most "tuning problems" are measurement, valve, process or configuration problems. This skill produces a loop health report that ranks the likely causes, states the evidence for each, and proposes the smallest safe test that separates them.
+Find out *why* a loop performs badly before anyone touches tuning constants. Many apparent "tuning problems" turn out to be measurement, valve, process or configuration problems, so check those before retuning. This skill produces a loop health report that ranks the likely causes, states the evidence for each, and proposes the smallest safe test that separates them.
 
 ## When not to use this skill
 

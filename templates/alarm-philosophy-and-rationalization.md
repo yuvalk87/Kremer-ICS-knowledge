@@ -34,7 +34,7 @@ Priority is derived from consequence of no response and time available to respon
 | Minor deviation, recoverable |  |  |  |
 
 - Number of priorities and names:
-- Target configured distribution (for example about 80/15/5 low/medium/high):
+- Target annunciated-alarm priority distribution (for example about 80/15/5 low/medium/high, per commonly cited ISA-18.2/EEMUA 191 guidance; the configured-alarm distribution is a separate design check, not the same number):
 - Presentation of each priority on lists and graphics (colour, shape, text, sound):
 
 ## 4. Performance targets, per operator position
@@ -44,11 +44,6 @@ Adopt or adapt commonly cited ISA-18.2 / EEMUA 191 guidance after workload asses
 | Metric | Site target | Measurement method | Review cadence | Owner |
 | --- | --- | --- | --- | --- |
 | Average annunciated alarms per 10 min / hour / day |  |  |  |  |
-
-## Sources
-
-- International Society of Automation (ISA), ANSI/ISA-18.2, *Management of Alarm Systems for the Process Industries*. Obtain the current edition from ISA.
-- Repository entries: [`alarm-management.md`](../hmi-scada/alarm-management.md) and [`alarm-performance-metrics-and-audit.md`](../hmi-scada/alarm-performance-metrics-and-audit.md).
 | Peak alarms in any 10 minutes |  |  |  |  |
 | Time in flood (>10 alarms in 10 min) |  |  |  |  |
 | Top-10 alarm contribution |  |  |  |  |
@@ -100,3 +95,8 @@ Acceptance test for every kept alarm: defined consequence, feasible action withi
 | Date | Decision | Basis | Approver |
 | --- | --- | --- | --- |
 |  |  |  |  |
+
+## Sources
+
+- International Society of Automation (ISA), ANSI/ISA-18.2, *Management of Alarm Systems for the Process Industries*. Obtain the current edition from ISA and confirm which edition the project requires: ANSI/ISA-18.2-2016 is the cited edition here, and ISA has initiated adoption of IEC 62682:2025 as its successor.
+- Repository entries: [`alarm-management.md`](../hmi-scada/alarm-management.md) and [`alarm-performance-metrics-and-audit.md`](../hmi-scada/alarm-performance-metrics-and-audit.md).

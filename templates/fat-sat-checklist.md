@@ -112,7 +112,7 @@ Record every exception to this checklist, its risk, its approver and its expiry 
 
 ## Sources
 
-- International Society of Automation (ISA), "ISA-95 Standards for Enterprise-Control System Integration" (system levels used to scope interfaces and historian tests). https://www.isa.org/standards/isa-95-series-of-standards
+This checklist is engineering guidance, not a FAT/SAT standard; no single standard cited here prescribes its full contents. Contract, site procedures and vendor documentation govern acceptance.
+
 - OPC Foundation, "OPC Unified Architecture — Part 4: Services", section 7.38 StatusCode (quality verification during HMI/historian tests). https://reference.opcfoundation.org/specs/OPC-10000-4/7.38
-- Occupational Safety and Health Administration (OSHA), "1910.119 — Process safety management of highly hazardous chemicals" (pre-startup safety review and management of change context for acceptance and bypass control). https://www.osha.gov/node/45918
-- FieldComm Group, HART technology material (smart device configuration and diagnostics checks at SAT). https://www.fieldcommgroup.org/posts/temperature-measurement-ethernet-field-assets
+- Occupational Safety and Health Administration (OSHA), "1910.119 — Process safety management of highly hazardous chemicals" (pre-startup safety review and management of change context for acceptance and bypass control; U.S. regulation for processes with highly hazardous chemicals — context only, apply the equivalent local law and site procedures). https://www.osha.gov/node/45918

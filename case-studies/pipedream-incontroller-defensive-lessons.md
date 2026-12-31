@@ -25,7 +25,7 @@ This case also shows the value of disclosure before use. Because the capability 
 
 Confirmed in the cited public analyses and government alert:
 
-- The framework targeted specific controller families and OPC UA servers, with components for discovery, interaction and persistence, and was assessed as adaptable to additional vendors.
+- The framework targeted specific controller families and OPC UA servers, with components for discovery and interaction, and was assessed as adaptable to additional vendors.
 - It relied substantially on native protocol functionality and on configurations such as weak or default credentials and insufficiently secured OPC UA deployments.
 - Public guidance emphasized removing internet exposure of control devices, strong and unique credentials, segmentation, and monitoring for unusual controller interactions.
 
@@ -47,6 +47,7 @@ Attribution, intended targets and whether the capability was ever used after dis
 
 ## Sources
 
+- U.S. Department of Energy, Cybersecurity and Infrastructure Security Agency (CISA), National Security Agency (NSA) and Federal Bureau of Investigation (FBI), "APT Cyber Tools Targeting ICS/SCADA Devices", Joint Cybersecurity Advisory AA22-103A, 13 April 2022 (cited by identifier; see also the Mandiant analysis below, which references the same alert).
 - Dragos, *PIPEDREAM: CHERNOVITE's Emerging Malware Targeting Industrial Control Systems*, whitepaper, 2022. https://hub.dragos.com/hubfs/116-Whitepapers/Dragos_ChernoviteWP_v2b.pdf
 - Mandiant, "INCONTROLLER: New State-Sponsored Cyber Attack Tools Target Multiple Industrial Control Systems", 2022. https://cloud.google.com/blog/topics/threat-intelligence/incontroller-state-sponsored-ics-tool
 - National Institute of Standards and Technology (NIST), *Guide to Operational Technology (OT) Security*, SP 800-82 Rev. 3, 2023. https://doi.org/10.6028/NIST.SP.800-82r3

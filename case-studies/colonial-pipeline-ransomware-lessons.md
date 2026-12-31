@@ -29,8 +29,8 @@ Confirmed in the joint advisory and official statements:
 
 Widely reported in public sources after the advisory:
 
-- A legacy virtual private network account that was no longer actively used, protected by a password without multi-factor authentication, provided initial access.
-- Ransom was paid, and a substantial portion was later recovered by law enforcement.
+- A legacy virtual private network profile that was not intended to be in use, protected by a password without multi-factor authentication, was believed by the operator to have provided initial access, according to its chief executive's congressional testimony in June 2021.
+- Ransom was paid, and a substantial portion was later recovered by law enforcement, as announced by the U.S. Department of Justice in June 2021.
 
 Interpretation for engineers: the decisive weaknesses were not exotic. They were account lifecycle management, remote access discipline, and the absence of a rehearsed answer to the question of how long the plant can run, and how it decides to run, when business systems are gone.
 
@@ -50,5 +50,8 @@ The joint advisory is deliberately limited, and some operational details rest on
 
 ## Sources
 
+- U.S. Senate Committee on Homeland Security and Governmental Affairs, hearing on the Colonial Pipeline cyberattack, 8 June 2021, S. Hrg. 117-429 (operator testimony on the legacy VPN profile and single-factor authentication; cited by hearing identifier).
+
 - Cybersecurity and Infrastructure Security Agency (CISA) and Federal Bureau of Investigation (FBI), "DarkSide Ransomware: Best Practices for Preventing Business Disruption from Ransomware Attacks", Joint Cybersecurity Advisory AA21-131A, 11 May 2021. https://www.ic3.gov/CSA/2021/210520.pdf
+- U.S. Department of Justice, "Department of Justice Seizes $2.3 Million in Cryptocurrency Paid to the Ransomware Extortionists Darkside", 7 June 2021 (63.7 of approximately 75 bitcoins seized). https://www.justice.gov/usao-ndca/pr/department-justice-seizes-23-million-cryptocurrency-paid-ransomware-extortionists
 - National Institute of Standards and Technology (NIST), *Guide to Operational Technology (OT) Security*, SP 800-82 Rev. 3, 2023. https://doi.org/10.6028/NIST.SP.800-82r3

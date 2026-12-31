@@ -14,7 +14,7 @@ Technical terms for control systems, OT and industrial cybersecurity. English on
 | Common-cause failure | Failure of redundant elements from a shared cause, such as power, network, software or environment |
 | Conduit | Controlled communication path between security zones (IEC 62443) |
 | Control loop | Sensor, controller and final element working to keep a process variable at its setpoint |
-| Control network | Network carrying controller-to-controller, controller-to-I/O or safety-related control traffic with deterministic and availability requirements |
+| Control network | Network carrying controller-to-controller, controller-to-I/O or safety-related control traffic, often with deterministic timing and high-availability requirements |
 | Dead time | Delay between a controller output change and the first measurable process response |
 | Device Level Ring (DLR) | EtherNet/IP ring topology for device-level network resilience |
 | Distributed control system (DCS) | Control system architecture commonly used in process plants |
@@ -59,7 +59,7 @@ Technical terms for control systems, OT and industrial cybersecurity. English on
 | Safety instrumented function (SIF) | Instrumented function that brings a process to a safe state on demand |
 | Safety instrumented system (SIS) | Independent protection system implementing one or more safety instrumented functions |
 | Safety integrity level (SIL) | Discrete level (1-4) of risk reduction provided by a safety instrumented function |
-| Security level (SL) | IEC 62443 measure of protection strength: target (SL-T), capability (SL-C) and achieved (SL-A) |
+| Security level (SL) | IEC 62443 measure of protection strength, SL 0 (no specific requirements) through SL 4: target (SL-T), capability (SL-C) and achieved (SL-A) |
 | Sequence of events (SOE) | Time-ordered record of discrete changes used to reconstruct trips and first-out causes |
 | Setpoint | Desired value of a controlled process variable |
 | Site acceptance test (SAT) | Testing of an installed system at site before handover |

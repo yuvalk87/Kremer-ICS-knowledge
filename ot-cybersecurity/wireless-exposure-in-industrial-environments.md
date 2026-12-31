@@ -23,22 +23,22 @@ Treating each sighting as an anomaly produces a reactive cycle: find a device, r
 
 The second half of 2025 data shows gradual improvement with large gaps remaining:
 
-- WPA3 adoption rose by roughly eight percentage points over the previous period, to about 18 percent of observed networks including transitional mode, driven mostly by operating system defaults and hardware refresh rather than deliberate programs.
+- Nozomi reported WPA3 adoption rising by roughly eight percentage points over the previous period, to about 18 percent of observed networks including transitional mode, driven mostly by operating system defaults and hardware refresh rather than deliberate programs. (Vendor-sample figure; not independently verified in this audit.)
 - About 14 percent of observed networks still used open or legacy security modes such as WPA or WPA/WPA2 mixed configurations. WPA2 remained dominant.
-- Roughly 30 percent of networks used mixed or transitional modes that support multiple standards on one SSID. Compatibility has a cost: multicast and broadcast traffic is encrypted with the weakest common cipher, so legacy clients drag down protection for everyone.
-- About 68 percent of observed networks operated without Management Frame Protection (802.11w), improved from 83 percent in the previous period but still a large majority. About 31 percent advertised optional MFP; almost none mandated it.
+- Nozomi reported roughly 30 percent of observed networks using mixed or transitional modes that support multiple standards on one SSID. Compatibility has a cost: multicast and broadcast traffic is encrypted with the weakest common cipher, so legacy clients drag down protection for everyone.
+- About 68 percent of observed networks operated without Management Frame Protection (802.11w), still a large majority. Nozomi reported about 31 percent advertising optional MFP and almost none mandating it, improved from 83 percent without MFP in the previous period. (Vendor-sample figures.)
 
 Without MFP, management frames are unauthenticated, which leaves networks open to deauthentication disruption and access point impersonation without breaking encryption. A plant can therefore run modern encryption and still lose wireless availability or be steered onto a rogue access point by an attacker in the car park.
 
 ### Shared passwords are the de facto authentication
 
-Nearly all observed wireless networks relied on pre-shared key authentication: 97.7 percent PSK, 2 percent open, and enterprise authentication such as 802.1X in only 0.3 percent of deployments. Where 802.1X existed, it often covered only some segments or coexisted with PSK networks, diluting its value.
+Nearly all observed wireless networks relied on pre-shared key authentication: Nozomi reported 97.7 percent PSK, 2 percent open, and enterprise authentication such as 802.1X in only 0.3 percent of observed Wi-Fi networks. Note the denominator: some secondary summaries misstate this as a share of organizations. Where 802.1X existed, it often covered only some segments or coexisted with PSK networks, diluting its value.
 
 A shared key removes accountability. It is written on whiteboards, shared with contractors, embedded in devices, and almost never rotated, because rotating it means touching every client. Once exposed, it enables silent re-entry and lateral movement, and there is no per-user revocation when a person leaves. In operational terms, PSK turns wireless access into a permanent, anonymous credential.
 
 ### Low-power industrial radio is in scope too
 
-IEEE 802.15.4 networks carrying Zigbee, WirelessHART, ISA100 and 6LoWPAN operate inside industrial environments, frequently without centralized oversight or a clear owner. In Nozomi's end-of-2025 distribution, Zigbee accounted for about 47 percent of observed 802.15.4 protocol activity, WirelessHART about 13 percent and ISA100 about 11 percent. These networks carry process data, so their integrity matters, yet they are often commissioned by an instrument vendor and never entered into the asset inventory. Published vulnerabilities in coordinator and stack behavior show that unauthenticated or malformed radio traffic can disrupt such networks when they are left unmonitored.
+IEEE 802.15.4 networks carrying Zigbee, WirelessHART, ISA100 and 6LoWPAN operate inside industrial environments, frequently without centralized oversight or a clear owner. In Nozomi's end-of-2025 distribution, Zigbee accounted for about 47 percent of observed 802.15.4 protocol activity, WirelessHART about 13 percent and ISA100 about 11 percent. (Vendor-sample distribution; not independently verified in this audit.) These networks carry process data, so their integrity matters, yet they are often commissioned by an instrument vendor and never entered into the asset inventory. Published vulnerabilities in coordinator and stack behavior show that unauthenticated or malformed radio traffic can disrupt such networks when they are left unmonitored.
 
 ### Mobility breaks static inventory
 
@@ -48,7 +48,7 @@ Static inventories therefore decay quickly for wireless. Incident response, fore
 
 ### Wireless in the wider threat picture
 
-The same report's telemetry puts wireless in context. The most common MITRE ATT&CK technique in raised alerts was Adversary-in-the-Middle at 26.5 percent, followed by Brute Force at 10.2 percent and Default Credentials at 5.81 percent. Wireless weaknesses feed exactly these techniques: impersonation, credential guessing and shared-key reuse. Nozomi's recommendation section singles out wireless monitoring as a foundational control rather than a niche capability, because wireless exposure repeatedly acted as a silent enabler across attack stages.
+The same report's telemetry puts wireless in context. Nozomi reported Adversary-in-the-Middle in more than a quarter of raised alerts (26.5 percent in its detailed breakdown), followed by Brute Force at 10.2 percent and Default Credentials at 5.81 percent. The two-decimal figure should be quoted only as Nozomi sample telemetry, not as a general rate. Wireless weaknesses feed exactly these techniques: impersonation, credential guessing and shared-key reuse. Nozomi's recommendation section singles out wireless monitoring as a foundational control rather than a niche capability, because wireless exposure repeatedly acted as a silent enabler across attack stages.
 
 ## Practical guidance
 
@@ -106,5 +106,5 @@ Field experience, not a standard requirement: wireless findings in plants are us
 - Nozomi Networks Labs, "OT/IoT Cybersecurity Trends and Insights", 2025 2H Review, February 2026. Vendor telemetry; treat percentages as sample-specific, not market-wide fact. https://www.nozominetworks.com/ot-iot-cybersecurity-trends-insights-february-2026
 - National Cyber Security Centre (NCSC), "Secure connectivity principles for operational technology", Principle 4: Use standardised and secure protocols. Independent government guidance on secure protocols, boundary brokering and restricting industrial protocols to isolated OT segments. https://www.ncsc.gov.uk/collection/operational-technology/secure-connectivity/principle-4
 - Cybersecurity and Infrastructure Security Agency (CISA), "Internet Exposure Reduction Guidance". Independent guidance on identifying exposed assets, removing unnecessary exposure and securing necessary remote access. https://www.cisa.gov/resources-tools/resources/exposure-reduction
-- IEEE 802.11w, protected management frames.
-- ISA/IEC 62443 series, security for industrial automation and control systems.
+- IEEE 802.11w, protected management frames (now incorporated into IEEE 802.11). Cited without a URL here.
+- ISA/IEC 62443 series, security for industrial automation and control systems. Cited without a URL here; verify current parts and editions with ISA.

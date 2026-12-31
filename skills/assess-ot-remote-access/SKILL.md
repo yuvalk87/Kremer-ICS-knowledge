@@ -9,7 +9,7 @@ description: Assess vendor, integrator or engineer remote access into an OT envi
 - **Scope:** Assess vendor, integrator or engineer remote access into an OT environment against IEC 62443 zones-and-conduits principles, producing a gap list and remediation plan.
 - **Last reviewed:** 2026-12-23
 - **Reviewer:** Kremer ICS Academy
-- **Confidence:** high
+- **Confidence:** high as professional guidance and method; site facts, product capabilities and standard editions must be verified against primary sources at use time
 
 ## Purpose
 
@@ -98,3 +98,4 @@ Expected output summary: verdict refuse until remediated; critical gaps: shared 
 - [`ot-asset-inventory.md`](../../ot-cybersecurity/ot-asset-inventory.md): knowing what a session can reach starts with inventory
 - [`purdue-model-ics-architecture-and-risk.md`](../../ot-cybersecurity/purdue-model-ics-architecture-and-risk.md): Purdue levels, IDMZ termination and adjacent-level conduit rules
 - [`supervisory-and-control-networks.md`](../../control-systems/supervisory-and-control-networks.md): traffic classes and conduit discipline that remote access must not bypass
+- CISA et al., "Primary Mitigations to Reduce Cyber Threats to Operational Technology" (2025): secure remote access with phishing-resistant MFA, least privilege, dormant-account removal and segmentation. https://www.cisa.gov/resources-tools/resources/primary-mitigations-reduce-cyber-threats-operational-technology
