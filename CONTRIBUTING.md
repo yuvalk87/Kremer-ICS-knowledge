@@ -56,4 +56,4 @@ A pull request should explain:
 - Who reviewed it
 - Whether any part is field experience rather than a verified requirement
 
-Maintainers may request stronger sources, narrower claims or removal of sensitive detail before merging.
+Maintainers may request stronger sources, narrower claims or removal of sensitive detail before merging. The review rules, double control and removal process are defined in [`MAINTENANCE.md`](MAINTENANCE.md); `python3 scripts/check_quality.py` must pass before pushing.

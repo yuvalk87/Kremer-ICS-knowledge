@@ -60,6 +60,6 @@ Current state, 2026-12-31: 99 reviewed entries. The repository reached 100 entri
 - [x] Replace signed vendor links and mixed country-site links with stable global manufacturer pages where available
 - [x] Sort and expand the glossary for architecture, topology, redundancy and control-system families
 - [x] Add 23 gap-closing entries across industrial communications, OT cybersecurity, standards, HMI/SCADA, case studies, AI, templates and skills (100 entries reached 2026-12-31)
-- [ ] Add an automated pre-push quality check for internal links, English-only content, duplicate IDs, missing paths and required metadata
+- [x] Add an automated pre-push quality check for internal links, English-only content, duplicate IDs, missing paths and required metadata (`scripts/check_quality.py`)
 - [x] Full internal audit of all entries against primary sources; unverified claims removed or verified, external-repositories entry removed (99 entries, 2026-12-31)
-- [ ] Publish review and maintenance policy before any public announcement
+- [x] Publish review and maintenance policy before any public announcement (`MAINTENANCE.md`)

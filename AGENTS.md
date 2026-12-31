@@ -22,6 +22,7 @@ This repository is a curated knowledge base for control systems, OT and industri
 6. Update `index.json` when adding a major section or entry.
 7. New skills follow `templates/skill/SKILL.md` and the quality bar in `CONTRIBUTING.md`: precise trigger, mandatory inputs, decision points, fixed output format, failure modes, a worked example, and stop/escalation conditions. Generic advice is not a skill.
 8. Write in English only. Never add text in any other language, including glossary translations.
+9. Follow `MAINTENANCE.md`: what is not verified against a primary source does not enter, and what stops being verifiable is removed. Run `python3 scripts/check_quality.py` before pushing; a failing check blocks the push.
 
 ## Engineering safety
 

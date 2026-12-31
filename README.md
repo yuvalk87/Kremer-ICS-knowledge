@@ -55,7 +55,7 @@ Every knowledge entry must state its sources, last review date, applicable scope
 
 **Language rule: English only.** All repository content, including the glossary, is written in English.
 
-See [`CONTRIBUTING.md`](CONTRIBUTING.md) before adding material. AI agents should also read [`AGENTS.md`](AGENTS.md).
+See [`CONTRIBUTING.md`](CONTRIBUTING.md) before adding material, and [`MAINTENANCE.md`](MAINTENANCE.md) for the review and maintenance policy, including the automated quality check (`python3 scripts/check_quality.py`) that must pass before pushing. AI agents should also read [`AGENTS.md`](AGENTS.md).
 
 ## Maintainer
 
