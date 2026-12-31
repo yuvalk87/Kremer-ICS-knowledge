@@ -24,3 +24,8 @@ This section is defensive. Do not add exploit instructions, real site details or
 - [`ot-security-program-priorities.md`](ot-security-program-priorities.md): response readiness, defensible architecture, ICS monitoring, secure access and risk-based vulnerability work
 - [`purdue-model-ics-architecture-and-risk.md`](purdue-model-ics-architecture-and-risk.md): Purdue levels 0-5 and the IDMZ, AIC priorities, risk by layer and transition, adjacent-level conduit rules
 - [`agentic-ai-attacks-on-ot.md`](agentic-ai-attacks-on-ot.md): agentic AI attackers, documented cases, behavioral detection signals and the controls that still work
+- [`middle-east-ot-threat-landscape.md`](middle-east-ot-threat-landscape.md): regional adversaries, ransomware, living-off-the-land techniques and regulation in the Middle East
+- [`ot-exposure-management.md`](ot-exposure-management.md): prioritizing remediation by known exploitation, ransomware linkage and reachability
+- [`wireless-exposure-in-industrial-environments.md`](wireless-exposure-in-industrial-environments.md): Wi-Fi, Bluetooth and low-power radio as an unmanaged parallel network
+- [`extended-ot-xot-scope.md`](extended-ot-xot-scope.md): scoping the security program by what can affect the physical process
+- [`ot-soc-operating-models.md`](ot-soc-operating-models.md): separate, hybrid and converged OT SOC models, building blocks and staffing
