@@ -806,6 +806,13 @@
    "title": "Motor, pump and drive control patterns",
    "section": "control-systems",
    "last_reviewed": "2026-12-31"
+  },
+  {
+   "id": "post-quantum-cryptography-transition",
+   "path": "ot-cybersecurity/post-quantum-cryptography-transition.md",
+   "title": "Cryptographic transition and post-quantum cryptography in OT",
+   "section": "ot-cybersecurity",
+   "last_reviewed": "2027-01-02"
   }
  ]
 }

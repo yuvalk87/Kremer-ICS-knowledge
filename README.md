@@ -4,7 +4,7 @@
 
 Control at a different standard · Kremer ICS Academy
 
-**Current status:** 104 entries. The repository reached 100 entries on 2026-12-31; a full internal audit the same day removed unverified claims, and one entry (external repositories, which linked to offensive-security collections) was removed entirely rather than kept for the count, leaving 99. A first control-logic wave then added five entries (interlocks, control modes, startup/shutdown/recovery, state machines, motor/pump/drive patterns) under the maintenance policy. Counts by area: control systems 27, OT cybersecurity 16, Agent Skills 14, industrial communications 11, standards 8, HMI/SCADA 8, case studies 8, AI for engineers 6, templates 5 and prompts 1. The glossary is maintained separately and is not counted as an entry.
+**Current status:** 105 entries. The repository reached 100 entries on 2026-12-31; a full internal audit the same day removed unverified claims, and one entry (external repositories, which linked to offensive-security collections) was removed entirely rather than kept for the count, leaving 99. A first control-logic wave then added five entries (interlocks, control modes, startup/shutdown/recovery, state machines, motor/pump/drive patterns) under the maintenance policy, and a post-quantum cryptography transition entry followed on 2027-01-02. Counts by area: control systems 27, OT cybersecurity 17, Agent Skills 14, industrial communications 11, standards 8, HMI/SCADA 8, case studies 8, AI for engineers 6, templates 5 and prompts 1. The glossary is maintained separately and is not counted as an entry.
 
 ## Why this repository exists
 

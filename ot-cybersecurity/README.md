@@ -34,3 +34,4 @@ This section is defensive. Do not add exploit instructions, real site details or
 - [`risk-based-vulnerability-management.md`](risk-based-vulnerability-management.md): prioritization by exploitation, exposure, safety and outage windows
 - [`definitive-ot-architecture-record.md`](definitive-ot-architecture-record.md): one living record of assets, connectivity and third parties
 - [`mitre-attack-for-ics.md`](mitre-attack-for-ics.md): mapping detection coverage without chasing every technique
+- [`post-quantum-cryptography-transition.md`](post-quantum-cryptography-transition.md): NIST cryptographic transition timelines, P-256 and Ed25519 disallowed after 2027, inventory, crypto-agility in procurement and migration sequencing for OT
